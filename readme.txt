@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.31
+Stable tag: 2.6.32
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,10 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.32 =
+* FluentAuth 3.2.0 nachgezogen: 143 neue Texte, vor allem die Übersicht der Anwendungspasswörter mit Widerrufen, die Dauer von „Angemeldet bleiben“, die Seite „Über FluentAuth“, die Anmeldung über LinkedIn und die Hinweis-Mails an die Verwaltung, die jetzt selbst übersetzbar sind. 50 Texte sind jetzt Plural-Einträge.
+* **Wichtig beim Einspielen:** Diese Fassung setzt **FluentAuth 3.2.0** voraus. Mit FluentAuth 3.1.1 stünden 51 Texte wieder englisch da. Erst FluentAuth aktualisieren, dann dieses Plugin.
 
 = 2.6.31 =
 * FluentCommunity und FluentMessaging: Das Blockieren eines Mitglieds heißt durchgehend „blockieren“ („Blockiert“, „Blockierung aufheben“) statt mal „blocken“, mal „blockieren“. Der Hinweis vor dem Blockieren sagt jetzt richtig, dass das blockierte Mitglied nicht mehr mit Dir interagieren kann.
