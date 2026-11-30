@@ -7,6 +7,18 @@ sagt, ist beim Weitergeben wertlos.
 Frühere Fassungen liefen nicht öffentlich; diese Liste beginnt mit dem ersten
 veröffentlichten Stand.
 
+## 2.6.32
+
+**FluentAuth 3.2.0 nachgezogen:** 143 neue Texte, vor allem die Übersicht der
+Anwendungspasswörter mit Widerrufen, die Dauer von „Angemeldet bleiben“, die
+Seite „Über FluentAuth“, die Anmeldung über LinkedIn und die Hinweis-Mails an
+die Verwaltung, die jetzt selbst übersetzbar sind. 50 Texte sind jetzt
+Plural-Einträge.
+
+**Wichtig beim Einspielen:** Diese Fassung setzt **FluentAuth 3.2.0** voraus.
+Mit FluentAuth 3.1.1 stünden 51 Texte wieder englisch da. Erst FluentAuth
+aktualisieren, dann dieses Plugin.
+
 ## 2.6.31
 
 **FluentCommunity und FluentMessaging:** Das Blockieren eines Mitglieds heißt
