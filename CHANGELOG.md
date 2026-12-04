@@ -7,6 +7,21 @@ sagt, ist beim Weitergeben wertlos.
 Frühere Fassungen liefen nicht öffentlich; diese Liste beginnt mit dem ersten
 veröffentlichten Stand.
 
+## 2.6.33
+
+**FluentCommunity und Pro 2.17.0 nachgezogen:** 334 neue Texte, vor allem die
+neu gestalteten E-Mails, der Import von LearnDash-Kursen, Antworten auf und
+Freigabe von Kursbewertungen und die Freischaltung je Lektion.
+
+**Verifizierungscode:** Der Schutz davor, dass Handys den Code als
+Telefonnummer verlinken, arbeitet jetzt mit der neuen Code-Box von
+FluentCommunity 2.17 zusammen. Vorher hätte er sie durch den alten Fließtext
+ersetzt.
+
+**Wichtig beim Einspielen:** Diese Fassung setzt **FluentCommunity 2.17.0**
+voraus. Mit FluentCommunity 2.16.0 stünden 41 Texte wieder englisch da, vor
+allem in den E-Mails. Erst FluentCommunity aktualisieren, dann dieses Plugin.
+
 ## 2.6.32
 
 **FluentAuth 3.2.0 nachgezogen:** 143 neue Texte, vor allem die Übersicht der
