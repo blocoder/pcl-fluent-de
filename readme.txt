@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.32
+Stable tag: 2.6.33
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,11 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.33 =
+* FluentCommunity und Pro 2.17.0 nachgezogen: 334 neue Texte, vor allem die neu gestalteten E-Mails, der Import von LearnDash-Kursen, Antworten auf und Freigabe von Kursbewertungen und die Freischaltung je Lektion.
+* Der Schutz davor, dass Handys den Verifizierungscode als Telefonnummer verlinken, arbeitet jetzt mit der neuen Code-Box von FluentCommunity 2.17 zusammen. Vorher hätte er sie durch den alten Fließtext ersetzt.
+* **Wichtig beim Einspielen:** Diese Fassung setzt **FluentCommunity 2.17.0** voraus. Mit FluentCommunity 2.16.0 stünden 41 Texte wieder englisch da, vor allem in den E-Mails. Erst FluentCommunity aktualisieren, dann dieses Plugin.
 
 = 2.6.32 =
 * FluentAuth 3.2.0 nachgezogen: 143 neue Texte, vor allem die Übersicht der Anwendungspasswörter mit Widerrufen, die Dauer von „Angemeldet bleiben“, die Seite „Über FluentAuth“, die Anmeldung über LinkedIn und die Hinweis-Mails an die Verwaltung, die jetzt selbst übersetzbar sind. 50 Texte sind jetzt Plural-Einträge.

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FluentCommunity Pro\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fluent-community-pro\n"
-"POT-Creation-Date: 2026-11-27T13:30:11+01:00\n"
+"POT-Creation-Date: 2026-12-04T21:45:27+01:00\n"
 "PO-Revision-Date: 2026-07-25 15:08+0000\n"
 "Last-Translator: Peter Claus Lamprecht\n"
 "Language-Team: Deutsch\n"
@@ -73,32 +73,36 @@ msgstr "Ungültige Plugin- oder Datei-Mods sind deaktiviert."
 msgid "Schedule date is required to enable notification."
 msgstr "Für die Benachrichtigung ist ein Termin erforderlich."
 
-#: app/Hooks/Handlers/FollowHandler.php:116
+#: app/Hooks/Handlers/FollowHandler.php:120
 msgid "Following"
 msgstr "Ich folge"
 
 #. translators: %1$s is the follower name
-#: app/Hooks/Handlers/FollowHandler.php:161
+#: app/Hooks/Handlers/FollowHandler.php:165
 #, php-format
 msgid "%1$s followed you"
 msgstr "%1$s folgt Dir jetzt"
 
 #. translators: for send email to all followers: %1$s is the feed title, %2$s
 #. is the author name and %3$s space name
-#: app/Hooks/Handlers/FollowHandler.php:264
+#: app/Hooks/Handlers/FollowHandler.php:278
 #, php-format
 msgid "%1$s - %2$s [%3$s]"
 msgstr "%1$s – %2$s [%3$s]"
 
-#: app/Hooks/Handlers/ModerationHandler.php:100
+#: app/Hooks/Handlers/FollowHandler.php:406
+msgid "New post by someone you follow"
+msgstr "Neuer Beitrag von jemandem, dem Du folgst"
+
+#: app/Hooks/Handlers/ModerationHandler.php:103
 msgid "Your post has been sent for review as per community guidelines."
 msgstr "Dein Beitrag geht gemäß den Community-Regeln in die Prüfung."
 
-#: app/Hooks/Handlers/ModerationHandler.php:103
+#: app/Hooks/Handlers/ModerationHandler.php:106
 msgid "Your post contains a restricted word and has been sent for review."
 msgstr "Dein Beitrag enthält ein gesperrtes Wort und geht in die Prüfung."
 
-#: app/Hooks/Handlers/ModerationHandler.php:104
+#: app/Hooks/Handlers/ModerationHandler.php:107
 msgid ""
 "Your first post requires approval from a moderator before it becomes "
 "visible."
@@ -106,15 +110,15 @@ msgstr ""
 "Dein erster Beitrag muss von der Moderation freigegeben werden, bevor er "
 "sichtbar wird."
 
-#: app/Hooks/Handlers/ModerationHandler.php:106
+#: app/Hooks/Handlers/ModerationHandler.php:109
 msgid "Your post has been sent for review as per space guidelines."
 msgstr "Dein Beitrag geht gemäß den Regeln des Forums in die Prüfung."
 
-#: app/Hooks/Handlers/ModerationHandler.php:169
+#: app/Hooks/Handlers/ModerationHandler.php:172
 msgid "Your comment contains a restricted word and has been sent for review."
 msgstr "Dein Kommentar enthält ein gesperrtes Wort und geht in die Prüfung."
 
-#: app/Hooks/Handlers/ModerationHandler.php:170
+#: app/Hooks/Handlers/ModerationHandler.php:173
 msgid ""
 "Your first comment requires approval from a moderator before it becomes "
 "visible."
@@ -122,80 +126,92 @@ msgstr ""
 "Dein erster Kommentar muss von der Moderation freigegeben werden, bevor er "
 "sichtbar wird."
 
-#: app/Hooks/Handlers/ModerationHandler.php:171
+#: app/Hooks/Handlers/ModerationHandler.php:174
 msgid "Your comment has been sent for review as per community guidelines."
 msgstr "Dein Kommentar geht gemäß den Community-Regeln in die Prüfung."
 
 #. translators: %1$s is the comment title
-#: app/Hooks/Handlers/ModerationHandler.php:340
+#: app/Hooks/Handlers/ModerationHandler.php:343
 #, php-format
 msgid "A comment has been automatically flagged for review: %1$s"
 msgstr "Ein Kommentar wurde automatisch zur Prüfung markiert: %1$s"
 
 #. translators: %s is the number of other people
-#: app/Hooks/Handlers/ModerationHandler.php:357
-#: app/Hooks/Handlers/ModerationHandler.php:427
+#: app/Hooks/Handlers/ModerationHandler.php:360
+#: app/Hooks/Handlers/ModerationHandler.php:430
 #, php-format
-msgid " and %s other people"
-msgstr " und %s weitere"
+msgid " and %s other person"
+msgid_plural " and %s other people"
+msgstr[0] " und %s weitere Person"
+msgstr[1] " und %s weitere"
 
 #. translators: %1$s is the user name, %2$s is the comment title
-#: app/Hooks/Handlers/ModerationHandler.php:364
+#: app/Hooks/Handlers/ModerationHandler.php:367
 #, php-format
 msgid "%1$s flagged a comment for your review: %2$s"
 msgstr "%1$s hat einen Kommentar zur Prüfung gemeldet: %2$s"
 
 #. translators: %1$s is the feed title
-#: app/Hooks/Handlers/ModerationHandler.php:411
+#: app/Hooks/Handlers/ModerationHandler.php:414
 #, php-format
 msgid "A post has been automatically flagged for review: %1$s"
 msgstr "Ein Beitrag wurde automatisch zur Prüfung markiert: %1$s"
 
 #. translators: %1$s is the user name, %2$s is the feed title
-#: app/Hooks/Handlers/ModerationHandler.php:434
+#: app/Hooks/Handlers/ModerationHandler.php:437
 #, php-format
 msgid "%1$s flagged a post %2$s for your review"
 msgstr "%1$s hat einen Beitrag %2$s zur Prüfung gemeldet"
 
 #. translators: %1$s is the user name, %2$s is the feed title  and %3$s space
 #. title
-#: app/Hooks/Handlers/ModerationHandler.php:442
+#: app/Hooks/Handlers/ModerationHandler.php:445
 #, php-format
 msgid "%1$s flagged a post %2$s for your review in %3$s"
 msgstr "%1$s hat einen Beitrag %2$s in %3$s zur Prüfung gemeldet"
 
 #. translators: %s is the comment excerpt (max 30 chars)
-#: app/Hooks/Handlers/ModerationHandler.php:643
+#. translators: %s is the start of the comment
+#: app/Hooks/Handlers/ModerationHandler.php:655
+#: app/Services/Emails/ModerationReportEmail.php:88
 #, php-format
 msgid "Comment flagged for review: %s"
 msgstr "Kommentar zur Prüfung gemeldet: %s"
 
-#: app/Hooks/Handlers/ModerationHandler.php:647
+#: app/Hooks/Handlers/ModerationHandler.php:658
+#: app/Services/Emails/ModerationReportEmail.php:160
 msgid "Review the comment"
 msgstr "Kommentar prüfen"
 
 #. translators: %s is the post excerpt (max 30 chars)
-#: app/Hooks/Handlers/ModerationHandler.php:702
+#. translators: %s is the post title or its start
+#: app/Hooks/Handlers/ModerationHandler.php:719
+#: app/Services/Emails/ModerationReportEmail.php:90
 #, php-format
 msgid "Post flagged for review: %s"
 msgstr "Beitrag zur Prüfung gemeldet: %s"
 
-#: app/Hooks/Handlers/ModerationHandler.php:706
+#: app/Hooks/Handlers/ModerationHandler.php:722
+#: app/Services/Emails/ModerationReportEmail.php:160
 msgid "Review the post"
 msgstr "Beitrag prüfen"
 
-#: app/Hooks/Handlers/ModerationHandler.php:780
+#: app/Hooks/Handlers/ModerationHandler.php:793
 msgid "Open moderation reports"
 msgstr "Offene Meldungen"
 
-#: app/Hooks/Handlers/ModerationHandler.php:781
+#: app/Hooks/Handlers/ModerationHandler.php:794
 #: app/Services/Insights/Cards/Moderation/TopReportedCard.php:35
 msgid "Reports"
 msgstr "Meldungen"
 
-#: app/Hooks/Handlers/ModerationHandler.php:783
+#: app/Hooks/Handlers/ModerationHandler.php:796
 msgid "Flagged or pending"
 msgstr "Markiert oder wartend"
+
+#: app/Hooks/Handlers/ModerationHandler.php:816
+msgid "Content flagged for review"
+msgstr "Inhalt zur Prüfung gemeldet"
 
 #: app/Hooks/Handlers/PostVisibilityHandler.php:41
 msgid ""
@@ -265,7 +281,7 @@ msgid "Invalid CRM tag"
 msgstr "Ungültiger CRM-Tag"
 
 #: app/Http/Controllers/CrmProfileController.php:64
-#: app/Services/ModuleTransStrings.php:370
+#: app/Services/ModuleTransStrings.php:371
 msgid "This member is not a contact in FluentCRM."
 msgstr "Dieses Mitglied ist kein Kontakt in FluentCRM."
 
@@ -382,7 +398,7 @@ msgid "Your license key has been successfully deactivated"
 msgstr "Dein Lizenzschlüssel wurde erfolgreich deaktiviert"
 
 #: app/Http/Controllers/ModerationController.php:124
-#: app/Services/CourseReviewService.php:380
+#: app/Services/CourseReviewService.php:394
 msgid "The content you are trying to report could not be found."
 msgstr "Der Inhalt, den Du melden möchtest, wurde nicht gefunden."
 
@@ -391,17 +407,17 @@ msgid "This comment does not belong to the reported post."
 msgstr "Dieser Kommentar gehört nicht zum gemeldeten Beitrag."
 
 #: app/Http/Controllers/ModerationController.php:148
-#: app/Services/CourseReviewService.php:330
+#: app/Services/CourseReviewService.php:344
 msgid "You cannot report this content posted by a moderator."
 msgstr "Inhalte von Moderatoren lassen sich nicht melden."
 
 #: app/Http/Controllers/ModerationController.php:165
-#: app/Services/CourseReviewService.php:351
+#: app/Services/CourseReviewService.php:365
 msgid "You have already reported this content."
 msgstr "Du hast diesen Inhalt bereits gemeldet."
 
 #: app/Http/Controllers/ModerationController.php:198
-#: app/Services/CourseReviewService.php:387
+#: app/Services/CourseReviewService.php:401
 msgid ""
 "Your report has been successfully submitted. A moderator will review as soon"
 " as possible."
@@ -410,7 +426,7 @@ msgstr ""
 "möglich an."
 
 #: app/Http/Controllers/ModerationController.php:219
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:282
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:294
 msgid "Invalid status value."
 msgstr "Ungültiger Statuswert."
 
@@ -448,166 +464,166 @@ msgstr "Meldung gelöscht"
 msgid "Moderation config saved successfully"
 msgstr "Moderations-Einstellungen gespeichert"
 
-#: app/Http/Controllers/ProAdminController.php:83
+#: app/Http/Controllers/ProAdminController.php:94
 msgid "The selected user could not be found."
 msgstr "Das gewählte Mitglied wurde nicht gefunden."
 
-#: app/Http/Controllers/ProAdminController.php:99
+#: app/Http/Controllers/ProAdminController.php:116
 msgid "Manager has been updated successfully"
 msgstr "Die Manager-Rollen wurden erfolgreich aktualisiert"
 
-#: app/Http/Controllers/ProAdminController.php:115
+#: app/Http/Controllers/ProAdminController.php:132
 msgid "Manager has been added successfully"
 msgstr "Die Verwaltung wurde hinzugefügt"
 
-#: app/Http/Controllers/ProAdminController.php:125
-#: app/Modules/Webhooks/WebhookModule.php:69
+#: app/Http/Controllers/ProAdminController.php:142
+#: app/Modules/Webhooks/WebhookModule.php:82
 msgid "User not found"
 msgstr "Mitglied nicht gefunden"
 
-#: app/Http/Controllers/ProAdminController.php:129
+#: app/Http/Controllers/ProAdminController.php:146
 msgid "User is not a manager"
 msgstr "Das Mitglied gehört nicht zur Verwaltung"
 
-#: app/Http/Controllers/ProAdminController.php:140
+#: app/Http/Controllers/ProAdminController.php:157
 msgid "Manager has been removed successfully"
 msgstr "Die Verwaltung wurde entfernt"
 
-#: app/Http/Controllers/ProAdminController.php:214
+#: app/Http/Controllers/ProAdminController.php:238
 msgid "Topic not found"
 msgstr "Thema nicht gefunden"
 
-#: app/Http/Controllers/ProAdminController.php:234
+#: app/Http/Controllers/ProAdminController.php:258
 msgid "Slug already exist. Please use a different slug."
 msgstr "Der Slug existiert bereits. Bitte verwende einen anderen Slug."
 
-#: app/Http/Controllers/ProAdminController.php:282
+#: app/Http/Controllers/ProAdminController.php:306
 msgid "Topic has been saved successfully"
 msgstr "Das Thema wurde erfolgreich gespeichert"
 
-#: app/Http/Controllers/ProAdminController.php:293
+#: app/Http/Controllers/ProAdminController.php:317
 msgid "No topics to reorder"
 msgstr "Keine Kategorien zum Umsortieren"
 
-#: app/Http/Controllers/ProAdminController.php:302
+#: app/Http/Controllers/ProAdminController.php:326
 msgid "Invalid reorder request. Please refresh and try again."
 msgstr ""
 "Ungültige Anfrage zum Umsortieren. Bitte lade die Seite neu und versuche es "
 "noch einmal."
 
-#: app/Http/Controllers/ProAdminController.php:328
+#: app/Http/Controllers/ProAdminController.php:352
 msgid "Topics reordered successfully"
 msgstr "Die Kategorien wurden umsortiert"
 
-#: app/Http/Controllers/ProAdminController.php:367
+#: app/Http/Controllers/ProAdminController.php:391
 msgid "Snippets settings have been saved successfully."
 msgstr "Die Snippet-Einstellungen wurden gespeichert."
 
-#: app/Http/Controllers/ProAdminController.php:384
+#: app/Http/Controllers/ProAdminController.php:408
 msgid "Topic has been deleted successfully"
 msgstr "Das Thema wurde erfolgreich gelöscht"
 
-#: app/Http/Controllers/ProAdminController.php:402
+#: app/Http/Controllers/ProAdminController.php:426
 msgid "Topics configuration has been updated successfully"
 msgstr "Die Themenkonfiguration wurde erfolgreich aktualisiert"
 
-#: app/Http/Controllers/ProAdminController.php:416
+#: app/Http/Controllers/ProAdminController.php:440
 msgid "Invalid color schema selected"
 msgstr "Ungültiges Farbschema ausgewählt"
 
-#: app/Http/Controllers/ProAdminController.php:448
+#: app/Http/Controllers/ProAdminController.php:472
 msgid "Color configuration has been updated successfully"
 msgstr "Die Farbkonfiguration wurde erfolgreich aktualisiert"
 
-#: app/Http/Controllers/ProAdminController.php:469
+#: app/Http/Controllers/ProAdminController.php:493
 msgid "Auth settings have been updated successfully"
 msgstr "Die Authentifizierungseinstellungen wurden erfolgreich aktualisiert"
 
-#: app/Http/Controllers/ProAdminController.php:487
-#: app/Http/Controllers/ProAdminController.php:512
+#: app/Http/Controllers/ProAdminController.php:511
+#: app/Http/Controllers/ProAdminController.php:537
 msgid "Lockscreen settings have been updated successfully."
 msgstr ""
 "Die Einstellungen für den Sperrbildschirm wurden erfolgreich aktualisiert."
 
-#: app/Http/Controllers/ProAdminController.php:499
+#: app/Http/Controllers/ProAdminController.php:524
 msgid "You do not have permission to manage this space."
 msgstr "Du darfst dieses Forum nicht verwalten."
 
-#: app/Http/Controllers/ProAdminController.php:552
+#: app/Http/Controllers/ProAdminController.php:577
 msgid "Welcome banner settings have been updated successfully."
 msgstr "Die Einstellungen des Willkommensbanners wurden gespeichert."
 
-#: app/Http/Controllers/ProAdminController.php:585
-#: app/Http/Controllers/ProAdminController.php:616
+#: app/Http/Controllers/ProAdminController.php:610
+#: app/Http/Controllers/ProAdminController.php:641
 msgid "CRM Tagging settings have been updated successfully"
 msgstr "Die CRM Tagging-Einstellungen wurden erfolgreich aktualisiert"
 
-#: app/Http/Controllers/ProAdminController.php:687
+#: app/Http/Controllers/ProAdminController.php:712
 msgid "Webhook not found."
 msgstr "Webhook nicht gefunden."
 
-#: app/Http/Controllers/ProAdminController.php:702
+#: app/Http/Controllers/ProAdminController.php:727
 msgid "Webhook has been saved successfully"
 msgstr "Webhook erfolgreich angelegt"
 
-#: app/Http/Controllers/ProAdminController.php:712
-#: app/Modules/Webhooks/WebhookModule.php:53
+#: app/Http/Controllers/ProAdminController.php:737
+#: app/Modules/Webhooks/WebhookModule.php:66
 msgid "Webhook not found"
 msgstr "Webhook nicht gefunden"
 
-#: app/Http/Controllers/ProAdminController.php:720
+#: app/Http/Controllers/ProAdminController.php:745
 msgid "Webhook has been deleted successfully"
 msgstr "Webhook erfolgreich gelöscht"
 
-#: app/Http/Controllers/ProAdminController.php:728
+#: app/Http/Controllers/ProAdminController.php:753
 msgid "Please update Fluent Messaging plugin to latest version"
 msgstr ""
 "Bitte aktualisiere das Plugin Fluent Messaging auf die neueste Version"
 
-#: app/Http/Controllers/ProAdminController.php:760
+#: app/Http/Controllers/ProAdminController.php:785
 msgid "Messaging settings have been updated successfully"
 msgstr "Die Messaging-Einstellungen wurden gespeichert"
 
-#: app/Http/Controllers/ProAdminController.php:783
+#: app/Http/Controllers/ProAdminController.php:808
 msgid "Title is required"
 msgstr "Der Titel ist erforderlich"
 
-#: app/Http/Controllers/ProAdminController.php:784
+#: app/Http/Controllers/ProAdminController.php:809
 msgid "Please select Space Group"
 msgstr "Bitte wähle eine Foren-Gruppe"
 
-#: app/Http/Controllers/ProAdminController.php:785
+#: app/Http/Controllers/ProAdminController.php:810
 msgid "Please select privacy"
 msgstr "Bitte wähle die Sichtbarkeit"
 
-#: app/Http/Controllers/ProAdminController.php:786
+#: app/Http/Controllers/ProAdminController.php:811
 msgid "Permalink is required"
 msgstr "Der Permalink ist erforderlich"
 
-#: app/Http/Controllers/ProAdminController.php:787
+#: app/Http/Controllers/ProAdminController.php:812
 msgid "Please provide a valid URL"
 msgstr "Bitte gib eine gültige URL an"
 
-#: app/Http/Controllers/ProAdminController.php:788
-#: app/Http/Controllers/ProAdminController.php:821
+#: app/Http/Controllers/ProAdminController.php:813
+#: app/Http/Controllers/ProAdminController.php:846
 msgid "Please select at least one membership for members only link"
 msgstr ""
 "Bitte wähle mindestens eine Mitgliedschaft für den Link, der nur Mitgliedern"
 " gilt"
 
-#: app/Http/Controllers/ProAdminController.php:873
+#: app/Http/Controllers/ProAdminController.php:898
 msgid "The link has been saved successfully"
 msgstr "Der Link wurde gespeichert"
 
-#: app/Http/Controllers/ProAdminController.php:888
+#: app/Http/Controllers/ProAdminController.php:913
 msgid "The link has been deleted successfully"
 msgstr "Der Link wurde gelöscht"
 
-#: app/Http/Controllers/ProAdminController.php:905
+#: app/Http/Controllers/ProAdminController.php:930
 msgid "Followers settings have been updated successfully"
 msgstr "Die Follower-Einstellungen wurden gespeichert"
 
-#: app/Http/Controllers/ProAdminController.php:948
+#: app/Http/Controllers/ProAdminController.php:973
 msgid "Custom profile fields have been saved successfully"
 msgstr "Die eigenen Profilfelder wurden gespeichert"
 
@@ -681,23 +697,23 @@ msgstr "Sichtbarkeit"
 msgid "Verification URL"
 msgstr "Prüf-URL"
 
-#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:64
+#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:69
 msgid "The certificate has been suspended."
 msgstr "Das Zertifikat wurde ausgesetzt."
 
-#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:69
+#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:74
 msgid "The certificate has been reinstated."
 msgstr "Das Zertifikat ist wieder in Kraft."
 
-#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:74
+#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:79
 msgid "The certificate has been revoked."
 msgstr "Das Zertifikat wurde widerrufen."
 
-#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:79
+#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:84
 msgid "The certificate has been reissued with the current details."
 msgstr "Das Zertifikat wurde mit den aktuellen Angaben neu ausgestellt."
 
-#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:99
+#: app/Modules/Certificates/Http/Controllers/CertificateAdminController.php:104
 msgid "Certificate settings have been saved."
 msgstr "Die Zertifikatseinstellungen wurden gespeichert."
 
@@ -843,6 +859,110 @@ msgstr ""
 "Schalte das Zertifikat für diesen Kurs ein und speichere, stelle dann "
 "Zertifikate für frühere Abschlüsse aus."
 
+#: app/Modules/Certificates/Services/CertificateEmail.php:52
+#: app/Modules/Quiz/QuizGradedEmail.php:49
+#: app/Services/Emails/ModerationReportEmail.php:60
+msgid "Headline"
+msgstr "Überschrift"
+
+#: app/Modules/Certificates/Services/CertificateEmail.php:53
+msgid "Certificate preview"
+msgstr "Vorschau des Zertifikats"
+
+#: app/Modules/Certificates/Services/CertificateEmail.php:54
+#: app/Modules/Quiz/QuizGradedEmail.php:51
+msgid "Buttons"
+msgstr "Buttons"
+
+#. translators: %s: certificate title
+#: app/Modules/Certificates/Services/CertificateEmail.php:76
+#: app/Modules/Certificates/Services/CertificateMailer.php:166
+#, php-format
+msgid "Your certificate: %s"
+msgstr "Dein Zertifikat: %s"
+
+#. translators: %s: course title
+#: app/Modules/Certificates/Services/CertificateEmail.php:78
+#: app/Modules/Certificates/Services/CertificateMailer.php:168
+#, php-format
+msgid "Your certificate for %s"
+msgstr "Dein Zertifikat für %s"
+
+#: app/Modules/Certificates/Services/CertificateEmail.php:83
+msgid "View it, download it, or add it to your LinkedIn profile."
+msgstr ""
+"Sieh es Dir an, lade es herunter oder nimm es in Dein LinkedIn-Profil auf."
+
+#. translators: %s: student's first name
+#: app/Modules/Certificates/Services/CertificateEmail.php:99
+#: app/Modules/Certificates/Services/CertificateMailer.php:141
+#, php-format
+msgid "Congratulations, %s!"
+msgstr "Herzlichen Glückwunsch, %s!"
+
+#: app/Modules/Certificates/Services/CertificateEmail.php:100
+#: app/Modules/Certificates/Services/CertificateMailer.php:142
+#: app/Services/ModuleTransStrings.php:105
+msgid "Congratulations!"
+msgstr "Glückwunsch!"
+
+#. translators: %s: certificate title
+#: app/Modules/Certificates/Services/CertificateEmail.php:107
+#, php-format
+msgid "You have been awarded the certificate %s."
+msgstr "Du hast das Zertifikat „%s“ bekommen."
+
+#. translators: %s: course title
+#: app/Modules/Certificates/Services/CertificateEmail.php:109
+#, php-format
+msgid "You completed %s and earned a certificate."
+msgstr "Du hast „%s“ abgeschlossen und dafür ein Zertifikat bekommen."
+
+#. translators: %1$s: issue date, %2$s: credential ID
+#: app/Modules/Certificates/Services/CertificateEmail.php:118
+#, php-format
+msgid "Issued %1$s · ID %2$s"
+msgstr "Ausgestellt am %1$s · ID %2$s"
+
+#: app/Modules/Certificates/Services/CertificateEmail.php:128
+msgid "View and download"
+msgstr "Ansehen und herunterladen"
+
+#: app/Modules/Certificates/Services/CertificateEmail.php:129
+#: app/Modules/Certificates/Views/verification.php:140
+#: app/Services/ModuleTransStrings.php:42
+msgid "Add to LinkedIn"
+msgstr "Zu LinkedIn hinzufügen"
+
+#: app/Modules/Certificates/Services/CertificateEmail.php:135
+#: app/Modules/Certificates/Services/CertificateMailer.php:153
+msgid ""
+"This link is only for you: it also lets you download the Open Badge. To "
+"share the certificate, use the link on that page."
+msgstr ""
+"Dieser Link ist nur für Dich: Über ihn kannst Du auch das Open Badge "
+"herunterladen. Um das Zertifikat zu teilen, nutze den Link auf dieser Seite."
+
+#. translators: %s: community name
+#: app/Modules/Certificates/Services/CertificateEmail.php:149
+#, php-format
+msgid "You got this because %s issued you a certificate."
+msgstr ""
+"Du bekommst diese E-Mail, weil Dir „%s“ ein Zertifikat ausgestellt hat."
+
+#. translators: %s: community name
+#: app/Modules/Certificates/Services/CertificateEmail.php:151
+#, php-format
+msgid "You got this because you completed a course in %s."
+msgstr ""
+"Du bekommst diese E-Mail, weil Du in „%s“ einen Kurs abgeschlossen hast."
+
+#: app/Modules/Certificates/Services/CertificateEmail.php:159
+#: app/Modules/Quiz/QuizGradedEmail.php:167
+#: app/Services/Emails/ModerationReportEmail.php:182
+msgid "Email preferences"
+msgstr "E-Mail-Einstellungen"
+
 #: app/Modules/Certificates/Services/CertificateIssuer.php:72
 #: app/Modules/Certificates/Services/CertificateIssuer.php:95
 msgid "The course has no published certificate template."
@@ -886,30 +1006,7 @@ msgid "The certificate template is no longer published."
 msgstr "Die Zertifikatsvorlage ist nicht mehr veröffentlicht."
 
 #. translators: %s: certificate title
-#: app/Modules/Certificates/Services/CertificateMailer.php:88
-#, php-format
-msgid "Your certificate: %s"
-msgstr "Dein Zertifikat: %s"
-
-#. translators: %s: course title
-#: app/Modules/Certificates/Services/CertificateMailer.php:90
-#, php-format
-msgid "Your certificate for %s"
-msgstr "Dein Zertifikat für %s"
-
-#. translators: %s: student's first name
-#: app/Modules/Certificates/Services/CertificateMailer.php:94
-#, php-format
-msgid "Congratulations, %s!"
-msgstr "Herzlichen Glückwunsch, %s!"
-
-#: app/Modules/Certificates/Services/CertificateMailer.php:95
-#: app/Services/ModuleTransStrings.php:105
-msgid "Congratulations!"
-msgstr "Glückwunsch!"
-
-#. translators: %s: certificate title
-#: app/Modules/Certificates/Services/CertificateMailer.php:101
+#: app/Modules/Certificates/Services/CertificateMailer.php:148
 #, php-format
 msgid ""
 "You have been awarded the certificate %s. You can download it, share it, or "
@@ -919,7 +1016,7 @@ msgstr ""
 "oder Deinem LinkedIn-Profil hinzufügen."
 
 #. translators: %s: course title
-#: app/Modules/Certificates/Services/CertificateMailer.php:103
+#: app/Modules/Certificates/Services/CertificateMailer.php:150
 #, php-format
 msgid ""
 "You completed %s and earned a certificate. You can download it, share it, or"
@@ -928,23 +1025,19 @@ msgstr ""
 "Du hast %s abgeschlossen und ein Zertifikat erhalten. Du kannst es "
 "herunterladen, teilen oder Deinem LinkedIn-Profil hinzufügen."
 
-#: app/Modules/Certificates/Services/CertificateMailer.php:104
+#: app/Modules/Certificates/Services/CertificateMailer.php:151
 msgid "View your certificate"
 msgstr "Dein Zertifikat ansehen"
 
-#: app/Modules/Certificates/Services/CertificateMailer.php:106
-msgid ""
-"This link is only for you: it also lets you download the Open Badge. To "
-"share the certificate, use the link on that page."
-msgstr ""
-"Dieser Link ist nur für Dich: Über ihn kannst Du auch das Open Badge "
-"herunterladen. Um das Zertifikat zu teilen, nutze den Link auf dieser Seite."
-
 #. translators: %s: credential ID
-#: app/Modules/Certificates/Services/CertificateMailer.php:110
+#: app/Modules/Certificates/Services/CertificateMailer.php:157
 #, php-format
 msgid "Credential ID: %s"
 msgstr "Zertifikats-ID: %s"
+
+#: app/Modules/Certificates/Services/CertificateMailer.php:176
+msgid "Certificate issued"
+msgstr "Zertifikat ausgestellt"
 
 #: app/Modules/Certificates/Services/ManualCertificates.php:71
 msgid "The issue date cannot be in the future."
@@ -1051,7 +1144,7 @@ msgid "Preparing…"
 msgstr "Wird vorbereitet …"
 
 #: app/Modules/Certificates/VerificationPage.php:172
-#: app/Services/ModuleTransStrings.php:353
+#: app/Services/ModuleTransStrings.php:354
 msgid "The download could not be created."
 msgstr "Der Download ließ sich nicht erstellen."
 
@@ -1158,11 +1251,6 @@ msgstr ""
 "Das ist Dein privater Link aus der E-Mail. Um das Zertifikat zu teilen, "
 "nutze seinen Prüflink:"
 
-#: app/Modules/Certificates/Views/verification.php:140
-#: app/Services/ModuleTransStrings.php:42
-msgid "Add to LinkedIn"
-msgstr "Zu LinkedIn hinzufügen"
-
 #: app/Modules/Certificates/Views/verification.php:141
 msgid "Only you see this button."
 msgstr "Nur Du siehst diese Schaltfläche."
@@ -1226,15 +1314,15 @@ msgstr "Beim Hochladen zu S3 ist ein unbekannter Fehler aufgetreten"
 msgid "Unknown error occurred when deleting from s3"
 msgstr "Beim Löschen aus S3 ist ein unbekannter Fehler aufgetreten"
 
-#: app/Modules/CourseReview/CourseReviewModule.php:92
+#: app/Modules/CourseReview/CourseReviewModule.php:99
 msgid "Reviews"
 msgstr "Bewertungen"
 
-#: app/Modules/CourseReview/CourseReviewModule.php:131
+#: app/Modules/CourseReview/CourseReviewModule.php:138
 msgid "Course Reviews"
 msgstr "Kursbewertungen"
 
-#: app/Modules/CourseReview/CourseReviewModule.php:139
+#: app/Modules/CourseReview/CourseReviewModule.php:151
 msgid ""
 "Course reviews are turned off for all courses. Existing reviews are kept but"
 " not shown. To turn them on, go to"
@@ -1242,88 +1330,101 @@ msgstr ""
 "Kursbewertungen sind für alle Kurse ausgeschaltet. Vorhandene Bewertungen "
 "bleiben erhalten, werden aber nicht angezeigt. Einschalten unter"
 
-#: app/Modules/CourseReview/CourseReviewModule.php:141
+#: app/Modules/CourseReview/CourseReviewModule.php:153
 msgid "Features & Addons → Course Module"
 msgstr "Module, Plugins und Add-ons → Kurs-Modul"
 
-#: app/Modules/CourseReview/Http/Controllers/CourseReviewAdminController.php:34
+#: app/Modules/CourseReview/Http/Controllers/CourseReviewAdminController.php:36
 msgid "Enable reviews on new courses"
 msgstr "Bewertungen bei neuen Kursen einschalten"
 
-#: app/Modules/CourseReview/Http/Controllers/CourseReviewAdminController.php:47
+#: app/Modules/CourseReview/Http/Controllers/CourseReviewAdminController.php:49
 msgid "Saved. New courses will use these settings."
 msgstr "Gespeichert. Neue Kurse übernehmen diese Einstellungen."
 
 #: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:23
+#: app/Services/CourseReviewService.php:532
 msgid "Reviews are not available for this course"
 msgstr "Für diesen Kurs gibt es keine Bewertungen"
 
-#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:69
+#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:79
 msgid ""
 "Your review is saved. It shows on the course once a moderator approves it."
 msgstr ""
 "Deine Bewertung ist gespeichert und erscheint beim Kurs, sobald die "
 "Moderation sie freigibt."
 
-#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:70
+#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:80
 msgid "Thanks for your review!"
 msgstr "Danke für Deine Bewertung!"
 
-#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:70
+#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:80
 msgid "Your review has been updated"
 msgstr "Deine Bewertung wurde aktualisiert"
 
-#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:83
-#: app/Services/CourseReviewService.php:488
+#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:102
+msgid "Your reply has been saved"
+msgstr "Deine Antwort wurde gespeichert"
+
+#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:119
+msgid "The reply has been deleted"
+msgstr "Die Antwort wurde gelöscht"
+
+#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:131
+#: app/Services/CourseReviewService.php:624
 msgid "You are not allowed to delete this review"
 msgstr "Du darfst diese Bewertung nicht löschen"
 
-#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:98
+#: app/Modules/CourseReview/Http/Controllers/CourseReviewController.php:146
 msgid "The review has been deleted"
 msgstr "Die Bewertung wurde gelöscht"
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:59
+#: app/Modules/DocumentLibrary/DocumentModule.php:60
 msgid "Documents"
 msgstr "Dokumente"
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:74
-#: app/Modules/DocumentLibrary/DocumentModule.php:85
+#: app/Modules/DocumentLibrary/DocumentModule.php:75
+#: app/Modules/DocumentLibrary/DocumentModule.php:86
 msgid "No documents found to save. Please try again"
 msgstr "Keine Dokumente zum Speichern gefunden. Bitte versuche es erneut"
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:95
+#: app/Modules/DocumentLibrary/DocumentModule.php:97
 msgid "Invalid documents found to save. Please try again"
 msgstr "Ungültige Dokumente zum Speichern gefunden. Bitte versuche es erneut"
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:148
+#: app/Modules/DocumentLibrary/DocumentModule.php:156
 msgid "Document uploaded successfully"
 msgstr "Dokument hochgeladen"
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:241
-#: app/Modules/DocumentLibrary/DocumentModule.php:300
+#: app/Modules/DocumentLibrary/DocumentModule.php:252
+msgid "You do not have permission to upload documents in this space."
+msgstr "Du darfst in diesem Forum keine Dokumente hochladen."
+
+#: app/Modules/DocumentLibrary/DocumentModule.php:267
+#: app/Modules/DocumentLibrary/DocumentModule.php:326
 msgid "Document not found"
 msgstr "Dokument nicht gefunden"
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:242
-#: app/Modules/DocumentLibrary/DocumentModule.php:301
+#: app/Modules/DocumentLibrary/DocumentModule.php:268
+#: app/Modules/DocumentLibrary/DocumentModule.php:327
 msgid "The document you are trying to download is not found. Please try again"
 msgstr ""
 "Das Dokument, das Du herunterzuladen versuchst, wurde nicht gefunden. Bitte "
 "versuche es erneut"
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:249
+#: app/Modules/DocumentLibrary/DocumentModule.php:275
 msgid "You do not have permission to view this document"
 msgstr "Du verfügst nicht über die Rechte, dieses Dokument einzusehen"
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:256
+#: app/Modules/DocumentLibrary/DocumentModule.php:282
 msgid "Please login to view this document."
 msgstr "Bitte melde Dich an, um dieses Dokument einzusehen."
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:257
+#: app/Modules/DocumentLibrary/DocumentModule.php:283
 msgid "Please login."
 msgstr "Bitte anmelden."
 
-#: app/Modules/DocumentLibrary/DocumentModule.php:261
+#: app/Modules/DocumentLibrary/DocumentModule.php:287
 msgid "Permission Denied"
 msgstr "Zugriff verweigert"
 
@@ -1521,7 +1622,7 @@ msgstr "Letzte 30 Tage"
 msgid "All time"
 msgstr "Gesamter Zeitraum"
 
-#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:195
+#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:197
 msgid "Leaderboard configuration has been updated."
 msgstr "Die Konfiguration des Leaderboard-Moduls wurde aktualisiert."
 
@@ -1698,6 +1799,84 @@ msgstr ""
 "gestartet, auch wenn er bereits in der Automatisierung ist. Andernfalls wird"
 " er übersprungen, wenn der Kontakt bereits existiert."
 
+#: app/Modules/LearnDashMigration/LearnDashMigrationModule.php:100
+msgid "answers lost their image"
+msgstr "Antworten haben ihr Bild verloren"
+
+#: app/Modules/LearnDashMigration/LearnDashMigrationModule.php:102
+msgid "questions lost their points per answer"
+msgstr "Fragen haben ihre Punkte je Antwort verloren"
+
+#: app/Modules/LearnDashMigration/LearnDashMigrationModule.php:104
+msgid "essays with a file upload became written answers"
+msgstr "Aufsätze mit Datei-Upload sind jetzt schriftliche Antworten"
+
+#. translators: %s: a LearnDash question type, e.g. essay
+#: app/Modules/LearnDashMigration/LearnDashMigrationModule.php:107
+#, php-format
+msgid "%s questions have no FluentCommunity question type"
+msgstr ""
+"Fragen vom Typ „%s“ haben in FluentCommunity keinen passenden Fragetyp"
+
+#: app/Modules/LearnDashMigration/LearnDashQuiz.php:191
+msgid "Fill in the blanks."
+msgstr "Fülle die Lücken aus."
+
+#: app/Modules/LearnDashMigration/LearnDashQuiz.php:214
+msgid "If your answer is wrong:"
+msgstr "Wenn Deine Antwort falsch ist:"
+
+#: app/Modules/LearnDashMigration/LearnDashQuiz.php:219
+msgid "If your answer is right:"
+msgstr "Wenn Deine Antwort richtig ist:"
+
+#: app/Modules/LearnDashMigration/LearnDashReviews.php:64
+msgid "replies to reviews"
+msgstr "Antworten auf Bewertungen"
+
+#: app/Modules/LearnDashMigration/LearnDashReviews.php:66
+msgid "reviews waiting for approval (they need content moderation turned on)"
+msgstr ""
+"Bewertungen, die auf Freigabe warten (dafür muss die Inhalts-Moderation "
+"eingeschaltet sein)"
+
+#: app/Modules/LearnDashMigration/LearnDashReviews.php:68
+msgid "reviews without a rating"
+msgstr "Bewertungen ohne Sterne"
+
+#: app/Modules/LearnDashMigration/LearnDashReviews.php:70
+msgid "reviews by deleted users"
+msgstr "Bewertungen von gelöschten Konten"
+
+#: app/Modules/LearnDashMigration/LearnDashReviews.php:168
+msgid "This review was waiting for approval in LearnDash"
+msgstr "Diese Bewertung wartete in LearnDash auf Freigabe"
+
+#: app/Modules/LessonDrip/Services/LessonDripService.php:129
+msgid ""
+"This unlock setting does not match the course type. Please reload the page."
+msgstr ""
+"Diese Freischaltung passt nicht zur Art des Kurses. Bitte lade die Seite "
+"neu."
+
+#: app/Modules/LessonDrip/Services/LessonDripService.php:135
+msgid "Please provide a valid number of days."
+msgstr "Bitte gib eine gültige Anzahl von Tagen an."
+
+#: app/Modules/LessonDrip/Services/LessonDripService.php:135
+msgid "Please provide a valid unlock date."
+msgstr "Bitte gib ein gültiges Datum für die Freischaltung an."
+
+#: app/Modules/LessonDrip/Services/LessonDripService.php:147
+msgid "A lesson cannot unlock before its section."
+msgstr "Eine Lektion kann nicht vor ihrem Abschnitt freigeschaltet werden."
+
+#: app/Modules/LessonDrip/Services/LessonEmailService.php:88
+msgid "Set an unlock date for this lesson before turning on its email."
+msgstr ""
+"Lege für diese Lektion ein Datum zur Freischaltung fest, bevor Du die E-Mail"
+" einschaltest."
+
 #: app/Modules/Mcp/ToolkitInstaller.php:80
 msgid ""
 "FluentHub was installed but could not be activated. Activate it on the "
@@ -1727,11 +1906,11 @@ msgstr "Das Plugin-Paket ließ sich nicht installieren."
 
 #: app/Modules/MediaGallery/Http/MediaGalleryController.php:19
 #: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:22
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:99
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:137
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:245
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:279
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:344
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:100
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:138
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:246
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:280
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:345
 msgid "Space not found"
 msgstr "Forum nicht gefunden"
 
@@ -1856,85 +2035,166 @@ msgid "You must be enrolled in this course to take the quiz."
 msgstr "Um das Quiz zu machen, musst Du in diesem Kurs eingeschrieben sein."
 
 #: app/Modules/Quiz/Http/Controllers/QuizController.php:65
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:146
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:152
 msgid "This quiz is not published yet"
 msgstr "Dieses Quiz ist noch nicht veröffentlicht"
 
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:72
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:219
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:71
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:158
+msgid "This lesson is locked."
+msgstr "Diese Lektion ist gesperrt."
+
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:78
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:231
 msgid "You have used all your attempts for this quiz."
 msgstr "Du hast alle Versuche für dieses Quiz aufgebraucht."
 
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:140
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:146
 msgid "You must be enrolled in this course to submit the quiz."
 msgstr "Zum Abschicken des Quiz musst Du in den Kurs eingeschrieben sein."
 
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:161
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:173
 msgid "Invalid answer submitted."
 msgstr "Ungültige Antwort abgeschickt."
 
 #. translators: %d: maximum number of characters
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:178
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:190
 #, php-format
 msgid "Answer exceeds the %d character limit"
 msgstr "Die Antwort überschreitet das Limit von %d Zeichen"
 
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:199
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:211
 msgid "This quiz has no enabled questions yet."
 msgstr "Dieses Quiz hat noch keine aktivierten Fragen."
 
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:268
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:280
 msgid "Quiz has been submitted successfully"
 msgstr "Das Quiz wurde abgeschickt"
 
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:293
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:305
 msgid "Quiz result updated successfully"
 msgstr "Das Quiz-Ergebnis wurde aktualisiert"
 
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:328
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:340
 msgid "Give points to at least one answer."
 msgstr "Vergib für mindestens eine Antwort Punkte."
 
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:362
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:374
 msgid "The grades have been saved."
 msgstr "Die Bewertungen wurden gespeichert."
 
-#: app/Modules/Quiz/Http/Controllers/QuizController.php:381
+#: app/Modules/Quiz/Http/Controllers/QuizController.php:393
 msgid "The student can take the quiz one more time."
 msgstr "Der Teilnehmer kann das Quiz noch einmal machen."
 
-#. translators: 1: quiz title, 2: score in percent
-#: app/Modules/Quiz/QuizGradedNotifier.php:46
-#, php-format
-msgid "Your answers in %1$s have been graded. Your score is %2$s."
-msgstr "Deine Antworten in %1$s wurden bewertet. Deine Punktzahl: %2$s."
+#: app/Modules/Quiz/QuizGradedEmail.php:50
+#: app/Services/Insights/Cards/Members/TopContributorsCard.php:57
+#: app/Services/Insights/Cards/Overview/TopContributorsCard.php:40
+msgid "Score"
+msgstr "Punktzahl"
 
 #. translators: %s: quiz title
-#: app/Modules/Quiz/QuizGradedNotifier.php:74
+#: app/Modules/Quiz/QuizGradedEmail.php:63
+#: app/Modules/Quiz/QuizGradedNotifier.php:115
 #, php-format
 msgid "Your quiz has been graded: %s"
 msgstr "Dein Quiz wurde bewertet: %s"
 
-#: app/Modules/Quiz/QuizGradedNotifier.php:80
+#. translators: %1$s: score in percent, %2$s: Passed or Not passed
+#: app/Modules/Quiz/QuizGradedEmail.php:71
+#, php-format
+msgid "Your score is %1$s%%. %2$s"
+msgstr "Deine Punktzahl: %1$s%%. %2$s"
+
+#: app/Modules/Quiz/QuizGradedEmail.php:82
+msgid "Passed"
+msgstr "Bestanden"
+
+#: app/Modules/Quiz/QuizGradedEmail.php:86
+msgid "Not passed"
+msgstr "Nicht bestanden"
+
+#. translators: %s: quiz title
+#: app/Modules/Quiz/QuizGradedEmail.php:114
+msgid "Your quiz is graded"
+msgstr "Dein Quiz ist bewertet"
+
+#. translators: %s: quiz title
+#: app/Modules/Quiz/QuizGradedEmail.php:114
+#, php-format
+msgid "Quiz: %s"
+msgstr "Quiz: %s"
+
+#. translators: %d: pass mark in percent
+#: app/Modules/Quiz/QuizGradedEmail.php:119
+#, php-format
+msgid "Pass mark %d%%"
+msgstr "Bestanden ab %d%%"
+
+#. translators: %1$s: points earned, %2$s: total points
+#: app/Modules/Quiz/QuizGradedEmail.php:123
+#, php-format
+msgid "%1$s of %2$s points"
+msgstr "%1$s von %2$s Punkten"
+
+#. translators: %d: number of answers with feedback
+#: app/Modules/Quiz/QuizGradedEmail.php:139
+#, php-format
+msgid "Your instructor left feedback on %d answer. See it on the result page."
+msgid_plural ""
+"Your instructor left feedback on %d answers. See it on the result page."
+msgstr[0] ""
+"Deine Kursleitung hat Feedback zu %d Antwort gegeben. Du findest es auf der "
+"Ergebnisseite."
+msgstr[1] ""
+"Deine Kursleitung hat Feedback zu %d Antworten gegeben. Du findest es auf "
+"der Ergebnisseite."
+
+#: app/Modules/Quiz/QuizGradedEmail.php:143
+msgid "You can take the quiz again."
+msgstr "Du kannst das Quiz wiederholen."
+
+#: app/Modules/Quiz/QuizGradedEmail.php:146
+#: app/Modules/Quiz/QuizGradedNotifier.php:109
+msgid "See your result"
+msgstr "Dein Ergebnis ansehen"
+
+#: app/Modules/Quiz/QuizGradedEmail.php:148
+msgid "Continue the course"
+msgstr "Kurs fortsetzen"
+
+#. translators: %s: course title
+#: app/Modules/Quiz/QuizGradedEmail.php:161
+#, php-format
+msgid "You got this because you took a quiz in %s."
+msgstr "Du bekommst diese E-Mail, weil Du in „%s“ ein Quiz gemacht hast."
+
+#. translators: 1: quiz title, 2: score in percent
+#: app/Modules/Quiz/QuizGradedNotifier.php:48
+#, php-format
+msgid "Your answers in %1$s have been graded. Your score is %2$s."
+msgstr "Deine Antworten in %1$s wurden bewertet. Deine Punktzahl: %2$s."
+
+#: app/Modules/Quiz/QuizGradedNotifier.php:96
 msgid "You passed."
 msgstr "Du hast bestanden."
 
-#: app/Modules/Quiz/QuizGradedNotifier.php:82
+#: app/Modules/Quiz/QuizGradedNotifier.php:98
 msgid "You did not pass this time. You can take the quiz again."
 msgstr ""
 "Diesmal hast Du nicht bestanden. Du kannst das Quiz noch einmal machen."
 
 #. translators: 1: quiz title, 2: score in percent
-#: app/Modules/Quiz/QuizGradedNotifier.php:88
+#: app/Modules/Quiz/QuizGradedNotifier.php:104
 #, php-format
 msgid "Your instructor has graded your answers in %1$s. Your score is %2$s%%."
 msgstr ""
 "Deine Kursleitung hat Deine Antworten in %1$s bewertet. Deine Punktzahl: "
 "%2$s%%."
 
-#: app/Modules/Quiz/QuizGradedNotifier.php:93
-msgid "See your result"
-msgstr "Dein Ergebnis ansehen"
+#: app/Modules/Quiz/QuizGradedNotifier.php:123
+msgid "Quiz graded"
+msgstr "Quiz bewertet"
 
 #: app/Modules/Quiz/QuizHelper.php:17
 msgid "Single Choice"
@@ -2133,49 +2393,49 @@ msgstr "Ältere Beiträge"
 
 #: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:53
 #: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:63
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:74
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:145
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:253
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:287
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:75
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:146
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:254
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:288
 msgid "Page not found"
 msgstr "Seite nicht gefunden"
 
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:107
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:161
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:108
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:162
 msgid "Page title is required"
 msgstr "Der Seitentitel ist erforderlich"
 
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:126
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:127
 msgid "Page has been created"
 msgstr "Die Seite wurde erstellt"
 
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:221
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:222
 msgid "Nothing to update"
 msgstr "Nichts zu aktualisieren"
 
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:234
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:235
 msgid "Page has been updated"
 msgstr "Die Seite wurde aktualisiert"
 
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:262
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:263
 msgid "Page has been deleted"
 msgstr "Die Seite wurde gelöscht"
 
 #. translators: %s is the title of the page being copied
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:297
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:298
 #, php-format
 msgid "%s (Copy)"
 msgstr "%s (Kopie)"
 
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:316
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:317
 msgid "Page has been duplicated"
 msgstr "Die Seite wurde dupliziert"
 
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:353
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:354
 msgid "No pages provided to sort"
 msgstr "Keine Seiten zum Sortieren übergeben"
 
-#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:377
+#: app/Modules/SpacePages/Http/Controllers/SpacePageController.php:378
 msgid "Pages have been sorted"
 msgstr "Die Seiten wurden sortiert"
 
@@ -2226,7 +2486,7 @@ msgid "No card. Full width blocks design the page edge to edge."
 msgstr ""
 "Ohne Kachel. Blöcke in voller Breite gestalten die Seite von Rand zu Rand."
 
-#: app/Modules/SpacePages/SpacePagesModule.php:105
+#: app/Modules/SpacePages/SpacePagesModule.php:125
 msgid "Space Page"
 msgstr "Foren-Seite"
 
@@ -2238,39 +2498,39 @@ msgstr "Jeder Sticker braucht einen Titel"
 msgid "Badges saved successfully"
 msgstr "Sticker erfolgreich gespeichert"
 
-#: app/Modules/Webhooks/WebhookModule.php:46
+#: app/Modules/Webhooks/WebhookModule.php:59
 msgid "Too many requests."
 msgstr "Zu viele Anfragen."
 
-#: app/Modules/Webhooks/WebhookModule.php:59
+#: app/Modules/Webhooks/WebhookModule.php:72
 msgid "Email is required"
 msgstr "Die E-Mail-Adresse ist erforderlich"
 
-#: app/Modules/Webhooks/WebhookModule.php:115
+#: app/Modules/Webhooks/WebhookModule.php:128
 msgid "Webhook has been successfully executed"
 msgstr "Webhook-Aufruf erfolgreich"
 
 #. translators: %d: number of members added
-#: app/Services/BulkMemberHelper.php:28 app/Services/BulkMemberHelper.php:103
-#: app/Services/BulkMemberHelper.php:339
+#: app/Services/BulkMemberHelper.php:29 app/Services/BulkMemberHelper.php:104
+#: app/Services/BulkMemberHelper.php:340
 #, php-format
 msgid "%d added successfully."
 msgstr "%d hinzugefügt."
 
 #. translators: %d: number of students added
-#: app/Services/BulkMemberHelper.php:158
+#: app/Services/BulkMemberHelper.php:159
 #, php-format
 msgid "%d student(s) added successfully."
 msgstr "%d Teilnehmende hinzugefügt."
 
 #. translators: %d: number of members added
-#: app/Services/BulkMemberHelper.php:213
+#: app/Services/BulkMemberHelper.php:214
 #, php-format
 msgid "%d member(s) added successfully."
 msgstr "%d Mitglieder hinzugefügt."
 
 #. translators: %d: number of members added
-#: app/Services/BulkMemberHelper.php:337
+#: app/Services/BulkMemberHelper.php:338
 #, php-format
 msgid ""
 "%d added successfully. New user accounts were not created because you do not"
@@ -2279,11 +2539,11 @@ msgstr ""
 "%d erfolgreich hinzugefügt. Neue Benutzerkonten wurden nicht angelegt, weil "
 "Du keine Benutzer anlegen darfst."
 
-#: app/Services/CourseReviewService.php:90
+#: app/Services/CourseReviewService.php:93
 msgid "Enable reviews for this course"
 msgstr "Bewertungen für diesen Kurs einschalten"
 
-#: app/Services/CourseReviewService.php:91
+#: app/Services/CourseReviewService.php:94
 msgid ""
 "When this is off, existing reviews are hidden and students cannot write new "
 "ones."
@@ -2291,23 +2551,23 @@ msgstr ""
 "Ist das ausgeschaltet, sind vorhandene Bewertungen ausgeblendet, und "
 "Teilnehmende können keine neuen schreiben."
 
-#: app/Services/CourseReviewService.php:95
+#: app/Services/CourseReviewService.php:99
 msgid "Who can write a review?"
 msgstr "Wer darf eine Bewertung schreiben?"
 
-#: app/Services/CourseReviewService.php:97
+#: app/Services/CourseReviewService.php:101
 msgid "Any enrolled student"
 msgstr "Alle eingeschriebenen Teilnehmenden"
 
-#: app/Services/CourseReviewService.php:98
+#: app/Services/CourseReviewService.php:102
 msgid "Students who reached the progress below"
 msgstr "Teilnehmende, die den Fortschritt unten erreicht haben"
 
-#: app/Services/CourseReviewService.php:104
+#: app/Services/CourseReviewService.php:109
 msgid "Ask for a rating at (% course progress)"
 msgstr "Um eine Bewertung bitten bei (Kursfortschritt in Prozent)"
 
-#: app/Services/CourseReviewService.php:105
+#: app/Services/CourseReviewService.php:110
 msgid ""
 "Students are asked to rate the course after the lesson that reaches this "
 "progress, and once more when they finish if they chose \"Not now\". 100 "
@@ -2317,11 +2577,11 @@ msgstr ""
 "erreichen, um eine Bewertung gebeten, und noch einmal zum Abschluss, wenn "
 "sie „Nicht jetzt“ gewählt haben. 100 heißt: der ganze Kurs."
 
-#: app/Services/CourseReviewService.php:109
+#: app/Services/CourseReviewService.php:115
 msgid "Show the rating breakdown"
 msgstr "Verteilung der Sterne anzeigen"
 
-#: app/Services/CourseReviewService.php:110
+#: app/Services/CourseReviewService.php:116
 msgid ""
 "Students see how many reviews gave each star rating, and can filter the "
 "reviews by stars."
@@ -2329,26 +2589,108 @@ msgstr ""
 "Teilnehmende sehen, wie viele Bewertungen welche Sternezahl vergeben haben, "
 "und können die Bewertungen nach Sternen filtern."
 
-#: app/Services/CourseReviewService.php:263
+#: app/Services/CourseReviewService.php:121
+msgid "Reviews need approval"
+msgstr "Bewertungen müssen freigegeben werden"
+
+#: app/Services/CourseReviewService.php:122
+msgid ""
+"A moderator approves each new or edited review in the moderation queue "
+"before students can see it. Content moderation must be on."
+msgstr ""
+"Die Moderation gibt jede neue oder geänderte Bewertung frei, bevor die "
+"Teilnehmenden sie sehen. Dafür muss die Inhalts-Moderation eingeschaltet "
+"sein."
+
+#: app/Services/CourseReviewService.php:277
 msgid "You are not eligible to review this course"
 msgstr "Du kannst diesen Kurs noch nicht bewerten"
 
-#: app/Services/CourseReviewService.php:409
+#: app/Services/CourseReviewService.php:422
+msgid "This review is already held or hidden, or it has open reports."
+msgstr ""
+"Diese Bewertung ist schon zurückgehalten oder ausgeblendet, oder es gibt "
+"offene Meldungen dazu."
+
+#: app/Services/CourseReviewService.php:442
+#: app/Services/CourseReviewService.php:460
 msgid "The review no longer exists."
 msgstr "Die Bewertung gibt es nicht mehr."
 
-#: app/Services/CourseReviewService.php:424
+#: app/Services/CourseReviewService.php:484
 msgid "The review is hidden and no longer counts toward the course rating."
 msgstr ""
 "Die Bewertung ist ausgeblendet und zählt nicht mehr für die Kursbewertung."
 
-#: app/Services/CourseReviewService.php:425
+#: app/Services/CourseReviewService.php:485
 msgid "The review is approved and shows on the course."
 msgstr "Die Bewertung ist freigegeben und erscheint beim Kurs."
 
-#: app/Services/CourseReviewService.php:640
+#: app/Services/CourseReviewService.php:527
+#: app/Services/CourseReviewService.php:575
+msgid "Only course admins can reply to reviews"
+msgstr "Nur Kurs-Admins können auf Bewertungen antworten"
+
+#: app/Services/CourseReviewService.php:540
+msgid "Only a published review can get a reply"
+msgstr "Antworten geht nur auf veröffentlichte Bewertungen"
+
+#: app/Services/CourseReviewService.php:788
 msgid "Approve the review before deleting its report."
 msgstr "Die Bewertung erst freigeben, dann die Meldung löschen."
+
+#: app/Services/Emails/ModerationReportEmail.php:61
+msgid "Reason and reporter"
+msgstr "Grund und wer gemeldet hat"
+
+#: app/Services/Emails/ModerationReportEmail.php:62
+msgid "The reported content"
+msgstr "Der gemeldete Inhalt"
+
+#: app/Services/Emails/ModerationReportEmail.php:63
+msgid "Button"
+msgstr "Button"
+
+#. translators: %s is the report reason, e.g. Spam
+#: app/Services/Emails/ModerationReportEmail.php:96
+#: app/Services/Emails/ModerationReportEmail.php:141
+#, php-format
+msgid "Reason: %s"
+msgstr "Grund: %s"
+
+#: app/Services/Emails/ModerationReportEmail.php:117
+msgid "A comment was flagged for review"
+msgstr "Ein Kommentar wurde zur Prüfung gemeldet"
+
+#: app/Services/Emails/ModerationReportEmail.php:118
+msgid "A post was flagged for review"
+msgstr "Ein Beitrag wurde zur Prüfung gemeldet"
+
+#: app/Services/Emails/ModerationReportEmail.php:122
+msgid "Flagged automatically by the moderation rules"
+msgstr "Automatisch durch die Moderationsregeln markiert"
+
+#. translators: %s is the name of the member who reported
+#: app/Services/Emails/ModerationReportEmail.php:127
+#, php-format
+msgid "Reported by %s"
+msgstr "Gemeldet von %s"
+
+#. translators: %d is how many times the content was reported
+#: app/Services/Emails/ModerationReportEmail.php:134
+#, php-format
+msgid "%d report"
+msgid_plural "%d reports"
+msgstr[0] "%d Meldung"
+msgstr[1] "%d Meldungen"
+
+#. translators: %s is the space name
+#. translators: %s is the community name
+#: app/Services/Emails/ModerationReportEmail.php:174
+#: app/Services/Emails/ModerationReportEmail.php:176
+#, php-format
+msgid "You got this because you moderate %s."
+msgstr "Du bekommst diese E-Mail, weil Du „%s“ moderierst."
 
 #: app/Services/Insights/Cards/Content/BookmarksCard.php:24
 msgid "Most Bookmarked"
@@ -2626,31 +2968,31 @@ msgstr ""
 "Kommentar von jemand anderem gewartet haben. Die große Zahl ist der Median "
 "der Wartezeit. Kennzahlen: response.buckets, response.first_reply_median."
 
-#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:39
+#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:40
 msgid "Under 1 hour"
 msgstr "Unter 1 Stunde"
 
-#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:40
+#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:41
 msgid "1 to 4 hours"
 msgstr "1 bis 4 Stunden"
 
-#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:41
+#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:42
 msgid "4 to 24 hours"
 msgstr "4 bis 24 Stunden"
 
-#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:42
+#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:43
 msgid "1 to 3 days"
 msgstr "1 bis 3 Tage"
 
-#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:43
+#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:44
 msgid "Over 3 days"
 msgstr "Über 3 Tage"
 
-#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:44
+#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:45
 msgid "No reply yet"
 msgstr "Noch kein Kommentar"
 
-#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:59
+#: app/Services/Insights/Cards/Engagement/ReplyTimesCard.php:60
 msgid "Median"
 msgstr "Median"
 
@@ -2774,16 +3116,17 @@ msgstr "Aktivierung und Mitgliederstatus"
 
 #: app/Services/Insights/Cards/Members/HealthCard.php:31
 msgid ""
-"Share of new members who posted, commented or reacted within 7 days of "
-"joining (members younger than 7 days are not judged yet), the median time "
-"from joining to a first post, and member status now. Metrics: "
-"activation.first_contrib_7d, activation.time_to_first_post, members.total, "
-"members.pending."
+"Share of new members who posted, commented, reacted, completed a lesson or "
+"sent a message within 7 days of joining (members younger than 7 days are not"
+" judged yet), the median time from joining to a first post, and member "
+"status now. Metrics: activation.first_contrib_7d, "
+"activation.time_to_first_post, members.total, members.pending."
 msgstr ""
 "Anteil der neuen Mitglieder, die in den ersten 7 Tagen nach dem Beitritt "
-"einen Beitrag, einen Kommentar oder ein Like hinterlassen haben (wer kürzer "
-"als 7 Tage dabei ist, wird noch nicht bewertet), der Median vom Beitritt bis"
-" zum ersten Beitrag und der Status der Mitglieder heute. Kennzahlen: "
+"einen Beitrag, einen Kommentar oder ein Like hinterlassen, eine Lektion "
+"abgeschlossen oder eine Nachricht geschickt haben (wer kürzer als 7 Tage "
+"dabei ist, wird noch nicht bewertet), der Median vom Beitritt bis zum ersten"
+" Beitrag und der Status der Mitglieder heute. Kennzahlen: "
 "activation.first_contrib_7d, activation.time_to_first_post, members.total, "
 "members.pending."
 
@@ -2812,16 +3155,17 @@ msgstr "Wachstum und erste Beteiligung"
 #: app/Services/Insights/Cards/Members/SummaryCard.php:37
 msgid ""
 "New members in the range, active members at its end, the share of new "
-"members who posted, commented or reacted within 7 days of joining (members "
-"younger than 7 days are not judged yet), and the median time from joining to"
-" a first post. Metrics: members.new, members.total, "
-"activation.first_contrib_7d, activation.time_to_first_post."
+"members who posted, commented, reacted, completed a lesson or sent a message"
+" within 7 days of joining (members younger than 7 days are not judged yet), "
+"and the median time from joining to a first post. Metrics: members.new, "
+"members.total, activation.first_contrib_7d, activation.time_to_first_post."
 msgstr ""
 "Neue Mitglieder im Zeitraum, aktive Mitglieder an seinem Ende, der Anteil "
 "der neuen Mitglieder, die in den ersten 7 Tagen nach dem Beitritt einen "
-"Beitrag, einen Kommentar oder ein Like hinterlassen haben (wer kürzer als 7 "
-"Tage dabei ist, wird noch nicht bewertet), und der Median vom Beitritt bis "
-"zum ersten Beitrag. Kennzahlen: members.new, members.total, "
+"Beitrag, einen Kommentar oder ein Like hinterlassen, eine Lektion "
+"abgeschlossen oder eine Nachricht geschickt haben (wer kürzer als 7 Tage "
+"dabei ist, wird noch nicht bewertet), und der Median vom Beitritt bis zum "
+"ersten Beitrag. Kennzahlen: members.new, members.total, "
 "activation.first_contrib_7d, activation.time_to_first_post."
 
 #: app/Services/Insights/Cards/Members/TopContributorsCard.php:26
@@ -2845,11 +3189,6 @@ msgstr "Likes gegeben"
 #: app/Services/Insights/Cards/Members/TopContributorsCard.php:56
 msgid "Reactions Received"
 msgstr "Likes erhalten"
-
-#: app/Services/Insights/Cards/Members/TopContributorsCard.php:57
-#: app/Services/Insights/Cards/Overview/TopContributorsCard.php:40
-msgid "Score"
-msgstr "Punktzahl"
 
 #: app/Services/Insights/Cards/Moderation/OutcomeCard.php:26
 msgid "Outcome"
@@ -3571,7 +3910,11 @@ msgstr "Die Moderations-Einstellungen des Forums müssen geprüft werden"
 msgid "First post requires approval"
 msgstr "Erster Beitrag muss freigegeben werden"
 
-#: app/Services/ModerationService.php:228
+#: app/Services/ModerationService.php:209
+msgid "Reviews in this course require approval"
+msgstr "Bewertungen in diesem Kurs müssen freigegeben werden"
+
+#: app/Services/ModerationService.php:236
 msgid "First comment requires approval"
 msgstr "Erster Kommentar muss freigegeben werden"
 
@@ -3998,7 +4341,7 @@ msgid "Custom field…"
 msgstr "Eigenes Feld …"
 
 #: app/Services/ModuleTransStrings.php:128
-#: app/Services/ProfileFieldsService.php:64
+#: app/Services/ProfileFieldsService.php:65
 msgid "Date"
 msgstr "Datum"
 
@@ -4852,7 +5195,7 @@ msgid "Templates"
 msgstr "Vorlagen"
 
 #: app/Services/ModuleTransStrings.php:346
-#: app/Services/ProfileFieldsService.php:61
+#: app/Services/ProfileFieldsService.php:62
 msgid "Text"
 msgstr "Text"
 
@@ -4888,15 +5231,19 @@ msgstr ""
 msgid "The certificate is removed from the profile of %s."
 msgstr "Das Zertifikat wird aus dem Profil von %s entfernt."
 
-#: app/Services/ModuleTransStrings.php:354
+#: app/Services/ModuleTransStrings.php:353
+msgid "The CRM profile could not be loaded."
+msgstr "Das CRM-Profil ließ sich nicht laden."
+
+#: app/Services/ModuleTransStrings.php:355
 msgid "The image could not be uploaded."
 msgstr "Das Bild ließ sich nicht hochladen."
 
-#: app/Services/ModuleTransStrings.php:355
+#: app/Services/ModuleTransStrings.php:356
 msgid "The Open Badge could not be created."
 msgstr "Das Open Badge ließ sich nicht erstellen."
 
-#: app/Services/ModuleTransStrings.php:356
+#: app/Services/ModuleTransStrings.php:357
 msgid ""
 "The Open Badge is the certificate image with a signed Open Badges 3.0 "
 "credential inside. Upload it to a badge wallet or Credly."
@@ -4905,7 +5252,7 @@ msgstr ""
 "nach Open Badges 3.0 darin. Lade es in eine Badge-Wallet oder bei Credly "
 "hoch."
 
-#: app/Services/ModuleTransStrings.php:357
+#: app/Services/ModuleTransStrings.php:358
 msgid ""
 "The person gets the verification page link. They can view, download and "
 "share the certificate there."
@@ -4913,15 +5260,15 @@ msgstr ""
 "Die Person erhält den Link zur Prüfseite. Dort kann sie das Zertifikat "
 "ansehen, herunterladen und teilen."
 
-#: app/Services/ModuleTransStrings.php:358
+#: app/Services/ModuleTransStrings.php:359
 msgid "The QR code links to the certificate's verification page."
 msgstr "Der QR-Code führt zur Prüfseite des Zertifikats."
 
-#: app/Services/ModuleTransStrings.php:359
+#: app/Services/ModuleTransStrings.php:360
 msgid "The template of this certificate no longer exists."
 msgstr "Die Vorlage dieses Zertifikats existiert nicht mehr."
 
-#: app/Services/ModuleTransStrings.php:360
+#: app/Services/ModuleTransStrings.php:361
 msgid ""
 "The verification page will show the certificate as suspended until you "
 "reinstate it."
@@ -4931,18 +5278,18 @@ msgstr ""
 
 #. translators: the placeholders are filled in by Pro's certificate screens (a
 #. number or a name)
-#: app/Services/ModuleTransStrings.php:362
+#: app/Services/ModuleTransStrings.php:363
 #, php-format
 msgid "These stay as issued: %s."
 msgstr "Diese bleiben wie ausgestellt: %s."
 
-#: app/Services/ModuleTransStrings.php:363
+#: app/Services/ModuleTransStrings.php:364
 msgid "Thickness"
 msgstr "Stärke"
 
 #. translators: certificate sentence. Keep each {{…}} once, in any order; the
 #. first gets the top large line
-#: app/Services/ModuleTransStrings.php:365
+#: app/Services/ModuleTransStrings.php:366
 msgid ""
 "This certificate is proudly presented to {{student.full_name}} for "
 "successfully completing {{course.title}}"
@@ -4950,7 +5297,7 @@ msgstr ""
 "Dieses Zertifikat wird {{student.full_name}} für den erfolgreichen Abschluss"
 " von {{course.title}} verliehen"
 
-#: app/Services/ModuleTransStrings.php:366
+#: app/Services/ModuleTransStrings.php:367
 msgid ""
 "This course's certificate template is missing. Choose another template. "
 "Until you do, students who complete this course do not get a certificate."
@@ -4958,13 +5305,13 @@ msgstr ""
 "Die Zertifikatsvorlage dieses Kurses fehlt. Wähle eine andere Vorlage. Bis "
 "dahin erhalten Teilnehmende, die den Kurs abschließen, kein Zertifikat."
 
-#: app/Services/ModuleTransStrings.php:367
+#: app/Services/ModuleTransStrings.php:368
 msgid "This file is not a certificate template export."
 msgstr "Diese Datei ist kein Export einer Zertifikatsvorlage."
 
 #. translators: certificate sentence. Keep each {{…}} once, in any order; the
 #. first gets the top large line
-#: app/Services/ModuleTransStrings.php:369
+#: app/Services/ModuleTransStrings.php:370
 msgid ""
 "This is to certify that {{student.full_name}} has successfully completed "
 "{{course.title}}"
@@ -4972,134 +5319,134 @@ msgstr ""
 "Hiermit wird bestätigt, dass {{student.full_name}} {{course.title}} "
 "erfolgreich abgeschlossen hat"
 
-#: app/Services/ModuleTransStrings.php:371
+#: app/Services/ModuleTransStrings.php:372
 msgid "Title"
 msgstr "Titel"
 
-#: app/Services/ModuleTransStrings.php:372
+#: app/Services/ModuleTransStrings.php:373
 msgid "Typography"
 msgstr "Typografie"
 
-#: app/Services/ModuleTransStrings.php:373
+#: app/Services/ModuleTransStrings.php:374
 msgid "Undo"
 msgstr "Rückgängig"
 
-#: app/Services/ModuleTransStrings.php:374
+#: app/Services/ModuleTransStrings.php:375
 msgid "Unlock"
 msgstr "Entsperren"
 
-#: app/Services/ModuleTransStrings.php:375
+#: app/Services/ModuleTransStrings.php:376
 msgid "Unpublished changes"
 msgstr "Unveröffentlichte Änderungen"
 
-#: app/Services/ModuleTransStrings.php:376
+#: app/Services/ModuleTransStrings.php:377
 msgid "Unsaved changes"
 msgstr "Ungespeicherte Änderungen"
 
-#: app/Services/ModuleTransStrings.php:377
+#: app/Services/ModuleTransStrings.php:378
 msgid "Upload failed"
 msgstr "Hochladen fehlgeschlagen"
 
-#: app/Services/ModuleTransStrings.php:378
+#: app/Services/ModuleTransStrings.php:379
 msgid "Upload image"
 msgstr "Bild hochladen"
 
-#: app/Services/ModuleTransStrings.php:379
+#: app/Services/ModuleTransStrings.php:380
 msgid "UPPERCASE"
 msgstr "GROSSBUCHSTABEN"
 
-#: app/Services/ModuleTransStrings.php:380
+#: app/Services/ModuleTransStrings.php:381
 msgid "US Letter"
 msgstr "US Letter"
 
-#: app/Services/ModuleTransStrings.php:381
+#: app/Services/ModuleTransStrings.php:382
 msgid "Use letters, and spaces or underscores."
 msgstr "Verwende Buchstaben sowie Leerzeichen oder Unterstriche."
 
-#: app/Services/ModuleTransStrings.php:382
+#: app/Services/ModuleTransStrings.php:383
 msgid "Use the latest version of the template"
 msgstr "Neueste Version der Vorlage verwenden"
 
 #. translators: the placeholders are filled in by Pro's certificate screens (a
 #. number or a name)
-#: app/Services/ModuleTransStrings.php:384
+#: app/Services/ModuleTransStrings.php:385
 #, php-format
 msgid "User #%1$s: %2$s"
 msgstr "Mitglied #%1$s: %2$s"
 
-#: app/Services/ModuleTransStrings.php:385
+#: app/Services/ModuleTransStrings.php:386
 msgid "Valid"
 msgstr "Gültig"
 
-#: app/Services/ModuleTransStrings.php:386
+#: app/Services/ModuleTransStrings.php:387
 msgid "Valid for"
 msgstr "Gültig für"
 
-#: app/Services/ModuleTransStrings.php:387
+#: app/Services/ModuleTransStrings.php:388
 msgid "Verification page"
 msgstr "Prüfseite"
 
-#: app/Services/ModuleTransStrings.php:388
+#: app/Services/ModuleTransStrings.php:389
 msgid "Very long name"
 msgstr "Sehr langer Name"
 
-#: app/Services/ModuleTransStrings.php:389
+#: app/Services/ModuleTransStrings.php:390
 msgid "View"
 msgstr "Anzeigen"
 
 #. translators: the placeholders are filled in by Pro's certificate screens (a
 #. number or a name)
-#: app/Services/ModuleTransStrings.php:391
+#: app/Services/ModuleTransStrings.php:392
 #, php-format
 msgid "View %s"
 msgstr "%s ansehen"
 
-#: app/Services/ModuleTransStrings.php:392
+#: app/Services/ModuleTransStrings.php:393
 msgid "View and share"
 msgstr "Ansehen und teilen"
 
-#: app/Services/ModuleTransStrings.php:393
+#: app/Services/ModuleTransStrings.php:394
 msgid "Weight"
 msgstr "Schriftstärke"
 
-#: app/Services/ModuleTransStrings.php:394
+#: app/Services/ModuleTransStrings.php:395
 msgid "Width"
 msgstr "Breite"
 
-#: app/Services/ModuleTransStrings.php:395
+#: app/Services/ModuleTransStrings.php:396
 msgid "Width (pt)"
 msgstr "Breite (pt)"
 
-#: app/Services/ModuleTransStrings.php:396
+#: app/Services/ModuleTransStrings.php:397
 msgid "Yes"
 msgstr "Ja"
 
 #. translators: the placeholders are filled in by Pro's certificate screens (a
 #. number or a name)
-#: app/Services/ModuleTransStrings.php:398
+#: app/Services/ModuleTransStrings.php:399
 #, php-format
 msgid "You completed %s. Here is your certificate."
 msgstr "Du hast %s abgeschlossen. Hier ist Dein Zertifikat."
 
 #. translators: certificate sentence. Keep each {{…}} once, in any order; the
 #. first gets the top large line
-#: app/Services/ModuleTransStrings.php:400
+#: app/Services/ModuleTransStrings.php:401
 msgid "You have completed {{course.title}}"
 msgstr "Du hast {{course.title}} abgeschlossen"
 
-#: app/Services/ModuleTransStrings.php:401
+#: app/Services/ModuleTransStrings.php:402
 msgid "You have unsaved changes. Leave without saving?"
 msgstr "Du hast ungespeicherte Änderungen. Ohne Speichern verlassen?"
 
-#: app/Services/ModuleTransStrings.php:402
+#: app/Services/ModuleTransStrings.php:403
 msgid "Your text"
 msgstr "Dein Text"
 
-#: app/Services/ModuleTransStrings.php:403
+#: app/Services/ModuleTransStrings.php:404
 msgid "Zoom in"
 msgstr "Vergrößern"
 
-#: app/Services/ModuleTransStrings.php:404
+#: app/Services/ModuleTransStrings.php:405
 msgid "Zoom out"
 msgstr "Verkleinern"
 
@@ -5205,73 +5552,120 @@ msgstr ""
 "Das Manifest des Updates ließ sich nicht lesen, das Update wurde deshalb "
 "nicht installiert."
 
-#: app/Services/ProfileFieldsService.php:25
+#: app/Services/ProfileFieldsService.php:26
 msgid "Additional Information"
 msgstr "Weitere Angaben"
 
-#: app/Services/ProfileFieldsService.php:26
+#: app/Services/ProfileFieldsService.php:27
 msgid "Fill in additional information about yourself."
 msgstr "Ergänze weitere Angaben zu Dir."
 
-#: app/Services/ProfileFieldsService.php:62
+#: app/Services/ProfileFieldsService.php:63
 msgid "Textarea"
 msgstr "Mehrzeiliges Textfeld"
 
-#: app/Services/ProfileFieldsService.php:63
+#: app/Services/ProfileFieldsService.php:64
 msgid "Number"
 msgstr "Zahl"
 
-#: app/Services/ProfileFieldsService.php:65
+#: app/Services/ProfileFieldsService.php:66
 msgid "Dropdown"
 msgstr "Auswahlliste"
 
-#: app/Services/ProfileFieldsService.php:66
+#: app/Services/ProfileFieldsService.php:67
 msgid "Radio"
 msgstr "Einfachauswahl"
 
-#: app/Services/ProfileFieldsService.php:67
+#: app/Services/ProfileFieldsService.php:68
 msgid "URL"
 msgstr "URL"
 
-#: app/Services/ProfileFieldsService.php:68
+#: app/Services/ProfileFieldsService.php:69
 msgid "Multi Select"
 msgstr "Mehrfachauswahl"
 
 #. translators: %s: field label
-#: app/Services/ProfileFieldsService.php:169
+#: app/Services/ProfileFieldsService.php:172
 #, php-format
 msgid "%s is required"
 msgstr "%s ist erforderlich"
 
-#: app/Services/ProHelper.php:291
+#: app/Services/ProHelper.php:293 app/Services/ProHelper.php:316
 msgid "Section Title"
 msgstr "Titel des Abschnitts"
 
-#: app/Services/ProHelper.php:292
+#: app/Services/ProHelper.php:294
 msgid "Section URL"
 msgstr "URL des Abschnitts"
 
-#: app/Services/ProHelper.php:293
+#: app/Services/ProHelper.php:295 app/Services/ProHelper.php:317
 msgid "Course Title"
 msgstr "Kurstitel"
 
-#: app/Services/ProHelper.php:294
+#: app/Services/ProHelper.php:296 app/Services/ProHelper.php:318
 msgid "User Name"
 msgstr "Name des Mitglieds"
 
-#: app/Services/ProHelper.php:295
+#: app/Services/ProHelper.php:297 app/Services/ProHelper.php:319
 msgid "Site Name"
 msgstr "Name der Website"
 
-#: app/Services/ProHelper.php:296
+#: app/Services/ProHelper.php:298 app/Services/ProHelper.php:320
 msgid "Site Name with URL"
 msgstr "Name der Website mit URL"
 
-#: app/Services/ProHelper.php:303
+#: app/Services/ProHelper.php:305
 msgid "{{section.title}} is now available for you in {{course.title}}"
 msgstr "{{section.title}} steht Dir jetzt in {{course.title}} zur Verfügung"
 
-#: app/Services/ProHelper.php:304
+#: app/Services/ProHelper.php:314
+msgid "Lesson Title"
+msgstr "Titel der Lektion"
+
+#: app/Services/ProHelper.php:315
+msgid "Lesson URL"
+msgstr "URL der Lektion"
+
+#: app/Services/ProHelper.php:327
+msgid "{{lesson.title}} is now available for you in {{course.title}}"
+msgstr "{{lesson.title}} steht Dir jetzt in {{course.title}} zur Verfügung"
+
+#: app/Services/ProHelper.php:330
+msgid ""
+"Hi {{user.display_name}}, {{lesson.title}} is now open in {{course.title}}."
+msgstr ""
+"Hallo {{user.display_name}}, {{lesson.title}} ist jetzt in {{course.title}} "
+"freigeschaltet."
+
+#: app/Services/ProHelper.php:331
+msgid ""
+"Hi {{user.display_name}},\n"
+"\n"
+"{{lesson.title}} is now available to you in {{course.title}}.\n"
+"To start this lesson, please follow this link:\n"
+"{{lesson.url}}\n"
+"\n"
+"Thanks,\n"
+"{{community.name_with_url}}"
+msgstr ""
+"Hallo {{user.display_name}},\n"
+"\n"
+"{{lesson.title}} steht Dir jetzt in {{course.title}} zur Verfügung.\n"
+"Über diesen Link geht es zur Lektion:\n"
+"{{lesson.url}}\n"
+"\n"
+"Danke\n"
+"{{community.name_with_url}}"
+
+#: app/Services/ProHelper.php:337
+msgid ""
+"Hi {{user.display_name}}, {{section.title}} is now open in {{course.title}}."
+" Here is what's inside."
+msgstr ""
+"Hallo {{user.display_name}}, {{section.title}} ist jetzt in {{course.title}}"
+" freigeschaltet. Das ist drin:"
+
+#: app/Services/ProHelper.php:346
 msgid ""
 "Hi {{user.display_name}},\n"
 "\n"
@@ -5290,6 +5684,38 @@ msgstr ""
 "\n"
 "Viele Grüße\n"
 "{{community.name_with_url}}"
+
+#, php-format
+#~ msgid " and %s other people"
+#~ msgstr " und %s weitere"
+
+#~ msgid ""
+#~ "Share of new members who posted, commented or reacted within 7 days of "
+#~ "joining (members younger than 7 days are not judged yet), the median time "
+#~ "from joining to a first post, and member status now. Metrics: "
+#~ "activation.first_contrib_7d, activation.time_to_first_post, members.total, "
+#~ "members.pending."
+#~ msgstr ""
+#~ "Anteil der neuen Mitglieder, die in den ersten 7 Tagen nach dem Beitritt "
+#~ "einen Beitrag, einen Kommentar oder ein Like hinterlassen haben (wer kürzer "
+#~ "als 7 Tage dabei ist, wird noch nicht bewertet), der Median vom Beitritt bis"
+#~ " zum ersten Beitrag und der Status der Mitglieder heute. Kennzahlen: "
+#~ "activation.first_contrib_7d, activation.time_to_first_post, members.total, "
+#~ "members.pending."
+
+#~ msgid ""
+#~ "New members in the range, active members at its end, the share of new "
+#~ "members who posted, commented or reacted within 7 days of joining (members "
+#~ "younger than 7 days are not judged yet), and the median time from joining to"
+#~ " a first post. Metrics: members.new, members.total, "
+#~ "activation.first_contrib_7d, activation.time_to_first_post."
+#~ msgstr ""
+#~ "Neue Mitglieder im Zeitraum, aktive Mitglieder an seinem Ende, der Anteil "
+#~ "der neuen Mitglieder, die in den ersten 7 Tagen nach dem Beitritt einen "
+#~ "Beitrag, einen Kommentar oder ein Like hinterlassen haben (wer kürzer als 7 "
+#~ "Tage dabei ist, wird noch nicht bewertet), und der Median vom Beitritt bis "
+#~ "zum ersten Beitrag. Kennzahlen: members.new, members.total, "
+#~ "activation.first_contrib_7d, activation.time_to_first_post."
 
 #~ msgid "Participation Tiers"
 #~ msgstr "Beteiligungsstufen"

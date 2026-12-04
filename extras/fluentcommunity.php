@@ -330,6 +330,10 @@ const PCL_FLUENT_DE_FC_CODE_MARKE = '<!-- pcl-fluent-de: code -->';
  * FluentCommunity writes the code into the body as plain text ("Verification
  * Code: 123456"), and mail apps on phones turn it into a call link. The
  * filter hands over the code itself, so only that number is touched, once.
+ *
+ * Since 2.17 FluentCommunity renders the mail with its own code box and falls
+ * back to the old plain body as soon as this filter changes it. There the body
+ * stays untouched; the code is kept for the wp_mail filter below.
  */
 function pcl_fluent_de_fc_verifizierung_body($message, $code = '') {
     $code = (string) $code;
@@ -337,6 +341,11 @@ function pcl_fluent_de_fc_verifizierung_body($message, $code = '') {
         return $message;
     }
     if (!apply_filters('pcl_fluent_de/fc_code_entschaerfen', true)) {
+        return $message;
+    }
+    if (class_exists('\FluentCommunity\App\Services\Emails\Types\VerificationCodeEmail')) {
+        pcl_fluent_de_fc_code_merken($code);
+
         return $message;
     }
 
@@ -347,11 +356,55 @@ function pcl_fluent_de_fc_verifizierung_body($message, $code = '') {
 add_filter('fluent_community/auth/signup_verification_email_body', 'pcl_fluent_de_fc_verifizierung_body', 20, 2);
 
 /**
+ * Keeps the code of the verification mail that is about to be sent.
+ *
+ * @param string|null $neu A code to keep, '' to forget it, null to only read.
+ */
+function pcl_fluent_de_fc_code_merken($neu = null) {
+    static $code = '';
+    if (null !== $neu) {
+        $code = (string) $neu;
+    }
+
+    return $code;
+}
+
+/**
+ * Wraps the code in the finished mail (FluentCommunity 2.17 and later).
+ *
+ * Only text inside the body is touched, never an attribute or the head.
+ */
+function pcl_fluent_de_fc_code_im_mailtext($html, $code) {
+    $ab = stripos($html, '<body');
+    if (false === $ab) {
+        return $html;
+    }
+    $neu = preg_replace(
+        '/(?<![\w#])' . $code . '(?!\w)(?![^<>]*>)/',
+        pcl_fluent_de_code_ziffern($code),
+        substr($html, $ab),
+        -1,
+        $treffer
+    );
+
+    return $treffer && null !== $neu ? pcl_fluent_de_mail_kopf_ergaenzen(substr($html, 0, $ab) . $neu) : $html;
+}
+
+/**
  * Adds the "no phone numbers" hints to the head of a marked mail.
  */
 function pcl_fluent_de_fc_code_mail_kopf($atts) {
-    if (!is_array($atts) || empty($atts['message']) || !is_string($atts['message'])
-        || false === strpos($atts['message'], PCL_FLUENT_DE_FC_CODE_MARKE)) {
+    if (!is_array($atts) || empty($atts['message']) || !is_string($atts['message'])) {
+        return $atts;
+    }
+    $code = pcl_fluent_de_fc_code_merken();
+    if ('' !== $code && false !== strpos($atts['message'], $code)) {
+        pcl_fluent_de_fc_code_merken('');
+        $atts['message'] = pcl_fluent_de_fc_code_im_mailtext($atts['message'], $code);
+
+        return $atts;
+    }
+    if (false === strpos($atts['message'], PCL_FLUENT_DE_FC_CODE_MARKE)) {
         return $atts;
     }
     $atts['message'] = pcl_fluent_de_mail_kopf_ergaenzen($atts['message']);
