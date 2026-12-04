@@ -7,6 +7,14 @@ sagt, ist beim Weitergeben wertlos.
 Frühere Fassungen liefen nicht öffentlich; diese Liste beginnt mit dem ersten
 veröffentlichten Stand.
 
+## 2.6.34
+
+**FluentCommunity:** Die Überschrift im Eingabefenster für Beiträge heißt
+„Neuer Beitrag“. Die bisherige, „Veröffentliche oder plane einen Beitrag“, war
+auf dem Handy zu lang und wurde abgeschnitten.
+
+Setzt wie 2.6.33 FluentCommunity 2.17.0 voraus.
+
 ## 2.6.33
 
 **FluentCommunity und Pro 2.17.0 nachgezogen:** 334 neue Texte, vor allem die
