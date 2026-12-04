@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.33
+Stable tag: 2.6.34
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,10 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.34 =
+* FluentCommunity: Die Überschrift im Eingabefenster für Beiträge heißt „Neuer Beitrag“. Die bisherige war auf dem Handy zu lang und wurde abgeschnitten.
+* Setzt wie 2.6.33 **FluentCommunity 2.17.0** voraus.
 
 = 2.6.33 =
 * FluentCommunity und Pro 2.17.0 nachgezogen: 334 neue Texte, vor allem die neu gestalteten E-Mails, der Import von LearnDash-Kursen, Antworten auf und Freigabe von Kursbewertungen und die Freischaltung je Lektion.

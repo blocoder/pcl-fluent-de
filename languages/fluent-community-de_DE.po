@@ -8089,7 +8089,7 @@ msgstr "Umfrage erstellen"
 
 #: app/Services/TransStrings.php:728
 msgid "Create Post"
-msgstr "Veröffentliche oder plane einen Beitrag"
+msgstr "Neuer Beitrag"
 
 #: app/Services/TransStrings.php:729
 msgid ""
