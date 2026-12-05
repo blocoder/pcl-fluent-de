@@ -3869,7 +3869,7 @@ msgstr "Neuer Beitrag in einem Forum"
 #: app/Services/Emails/EmailRegistry.php:43
 #: app/Services/Emails/Types/PostEmail.php:172
 msgid "Announcement"
-msgstr "Ankündigung"
+msgstr "An alle im Forum"
 
 #: app/Services/Emails/EmailRegistry.php:48
 msgid "Space join request"
@@ -4291,13 +4291,13 @@ msgstr "Neuer Beitrag von %s"
 
 #: app/Services/Emails/Types/PostEmail.php:156
 msgid "Read the announcement"
-msgstr "Ankündigung lesen"
+msgstr "Kommentieren"
 
 #. translators: %s is the space name
 #: app/Services/Emails/Types/PostEmail.php:192
 #, php-format
 msgid "You got this because you are a member of %s."
-msgstr "Du bekommst diese E-Mail, weil Du Mitglied im Forum „%s“ bist."
+msgstr "Du bekommst diese E-Mail, weil sie an alle Mitglieder im Forum „%s“ geht. Solche Rundmails kannst Du in Deinen E-Mail-Einstellungen abbestellen."
 
 #. translators: %s is the author name
 #: app/Services/Emails/Types/PostEmail.php:202
