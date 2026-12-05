@@ -7,6 +7,15 @@ sagt, ist beim Weitergeben wertlos.
 Frühere Fassungen liefen nicht öffentlich; diese Liste beginnt mit dem ersten
 veröffentlichten Stand.
 
+## 2.6.35
+
+**FluentCommunity:** Die E-Mail, die an alle Mitglieder eines Forums geht, trägt
+oben „An alle im Forum“ statt „Ankündigung“, der Knopf heißt „Kommentieren“, und
+der Fuß sagt, dass man solche Rundmails in den E-Mail-Einstellungen abbestellen
+kann. Seit man sie abbestellen kann, soll die E-Mail zeigen, warum sie kommt.
+
+Setzt wie 2.6.33 FluentCommunity 2.17.0 voraus.
+
 ## 2.6.34
 
 **FluentCommunity:** Die Überschrift im Eingabefenster für Beiträge heißt
