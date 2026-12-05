@@ -7,6 +7,13 @@ sagt, ist beim Weitergeben wertlos.
 Frühere Fassungen liefen nicht öffentlich; diese Liste beginnt mit dem ersten
 veröffentlichten Stand.
 
+## 2.6.36
+
+**Fluent Messaging:** Der Betreff der Chat-Benachrichtigung heißt bei mehreren
+Nachrichten „(3) neue Chat-Nachrichten für Dich!“ statt „(3) neue Nachrichten in
+Deinem Postfach“. So passt er zur Einzahl, und „Postfach“ klang nach dem
+E-Mail-Postfach.
+
 ## 2.6.35
 
 **FluentCommunity:** Die E-Mail, die an alle Mitglieder eines Forums geht, trägt
