@@ -1566,7 +1566,7 @@ msgstr "1 neue Chat-Nachricht für Dich!"
 #: app/Services/EmailNotificationMail.php:49
 #, php-format
 msgid "%s new messages in your inbox"
-msgstr "%s neue Nachrichten in Deinem Postfach"
+msgstr "%s neue Chat-Nachrichten für Dich!"
 
 #: app/Services/EmailNotificationMail.php:166
 #, php-format

@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.35
+Stable tag: 2.6.36
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,10 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.36 =
+* Fluent Messaging: Der Betreff der Chat-Benachrichtigung heißt bei mehreren Nachrichten „(3) neue Chat-Nachrichten für Dich!“ statt „(3) neue Nachrichten in Deinem Postfach“, passend zur Einzahl.
+* Setzt wie 2.6.33 **FluentCommunity 2.17.0** voraus.
 
 = 2.6.35 =
 * FluentCommunity: Die E-Mail, die an alle Mitglieder eines Forums geht, trägt oben „An alle im Forum“ statt „Ankündigung“, der Knopf heißt „Kommentieren“, und der Fuß sagt, dass man solche Rundmails in den E-Mail-Einstellungen abbestellen kann.
