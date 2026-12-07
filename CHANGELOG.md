@@ -7,6 +7,17 @@ sagt, ist beim Weitergeben wertlos.
 Frühere Fassungen liefen nicht öffentlich; diese Liste beginnt mit dem ersten
 veröffentlichten Stand.
 
+## 2.6.37
+
+**FluentSMTP 2.5.0:** 129 neue Texte. Neu sind vor allem
+Schritt-für-Schritt-Anleitungen neben jedem Anbieter, der Tarifstatus bei
+toSend, Hinweise zum erneuten Senden aus dem Protokoll und eine
+Benachrichtigung, wenn die Ausweichverbindung eingesprungen ist. Namen und
+Menüpunkte der Anbieter bleiben im Original.
+
+Setzt **FluentSMTP 2.5.0** voraus (42 Texte von 2.4.5 sind entfallen), dazu wie
+2.6.33 **FluentCommunity 2.17.0**.
+
 ## 2.6.36
 
 **Fluent Messaging:** Der Betreff der Chat-Benachrichtigung heißt bei mehreren
