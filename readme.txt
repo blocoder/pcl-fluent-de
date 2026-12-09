@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.37
+Stable tag: 2.6.38
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,11 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.38 =
+* FluentCRM 3.3.7: 37 neue Texte übersetzt, darunter das Suchfenster der Werkzeugleiste, die Zeiträume im Dashboard, der Vorlagen-Editor, die SmartCode-Suche und die Zwischenseite für Links in E-Mails. 31 bisher getrennte Einzahl- und Mehrzahltexte sind jetzt echte Plurale („%s Kontakt“ / „%s Kontakte“).
+* Der eigene Nachtrag fürs Suchfenster entfällt: FluentCRM liefert die drei Texte jetzt selbst.
+* Setzt **FluentCRM 3.3.7** voraus (33 Texte von 3.3.5 sind entfallen), dazu wie 2.6.37 **FluentSMTP 2.5.0** und **FluentCommunity 2.17.0**.
 
 = 2.6.37 =
 * FluentSMTP 2.5.0: 129 neue Texte übersetzt. Neu sind vor allem Schritt-für-Schritt-Anleitungen neben jedem Anbieter, der Tarifstatus bei toSend, Hinweise zum erneuten Senden aus dem Protokoll und eine Benachrichtigung, wenn die Ausweichverbindung eingesprungen ist. Namen und Menüpunkte der Anbieter bleiben im Original.

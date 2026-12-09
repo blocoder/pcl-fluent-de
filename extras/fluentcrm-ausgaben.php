@@ -1,7 +1,6 @@
 <?php
 /**
- * Texte, die am Katalog vorbeilaufen: das CRM-Profil in FluentCommunity und
- * das Suchfenster der Werkzeugleiste.
+ * Texte, die am Katalog vorbeilaufen: das CRM-Profil in FluentCommunity.
  *
  * Übernommen am 30.09.2026 aus `pcl-fluentcrm-de` 1.3.0 (dort seit dessen
  * 1.2.0, 17.09.2026), zusammen mit `fluentcrm-datum.php` und aus demselben
@@ -21,18 +20,10 @@
  *    den Originaltext, es ändert sich nichts. In FluentCommunity Pro 2.11.0
  *    unverändert (nachgemessen am 30.09.2026).
  *
- * 2. Suchfenster „Kontakte suchen“ in der Werkzeugleiste.
- *    Das Bundle schlägt seine Texte in `fcrm_adminbar_search_vars.trans` nach.
- *    Drei davon fehlen dort: „Search in CRM“ und „Best Matches“ gar nicht,
- *    „Quick links“ steht nur als „Quick Links“ (großes L) in der Map. Die
- *    fehlenden Schlüssel werden vor dem Bundle nachgetragen; ein Schlüssel,
- *    den FluentCRM selbst liefert, bleibt unangetastet. Die beiden ersten gibt
- *    es in keinem Katalog, sie stehen deshalb hier und gelten nur bei
- *    deutscher Locale – anredefrei, also für Du und Sie gleich. Sonst gilt
- *    weiter: Lücken der großen Übersetzungs-Map werden gemeldet, nicht
- *    ergänzt (Entscheidung vom 17.09.2026); dieses Fenster ist die bewusste
- *    Ausnahme. In 3.2.5 liegt das Bundle unter `assets/admin/adminbar-search.js`
- *    statt unter `admin/js/`; der Skript-Handle ist derselbe geblieben.
+ * 2. Das Suchfenster der Werkzeugleiste brauchte bis FluentCRM 3.3.5 einen
+ *    Nachtrag für „Search in CRM“, „Best Matches“ und „Quick links“. Seit 3.3.7
+ *    liefert `AdminBar.php` alle drei selbst über gettext; der Nachtrag ist mit
+ *    2.6.38 entfallen (09.12.2026), die Texte stehen jetzt im Katalog.
  *
  * Abschaltbar über den Filter `pcl_fluentcrm_de/ausgaben_deutsch` – der Name
  * bleibt wie gehabt, nur die Funktionen heißen anders.
@@ -107,28 +98,3 @@ function pcl_fluent_de_crm_profil($content) {
 }
 add_filter('fluent_community/activity/after_contents_user', 'pcl_fluent_de_crm_profil', 20);
 
-/**
- * Fehlende Texte des Suchfensters vor dem Bundle nachtragen.
- */
-function pcl_fluent_de_crm_suchfenster() {
-    if (pcl_fluent_de_crm_vorgaenger_liefert()) {
-        return;
-    }
-    if (!wp_script_is('fluentcrm_adminbar_search', 'enqueued')) {
-        return;
-    }
-    if (0 !== strpos(determine_locale(), 'de_') || !apply_filters('pcl_fluentcrm_de/ausgaben_deutsch', true)) {
-        return;
-    }
-    $texte = array(
-        'Search in CRM' => 'Im CRM suchen',
-        'Best Matches'  => 'Beste Treffer',
-        'Quick links'   => __('Quick Links', 'fluent-crm'),
-    );
-    $js = '(function(){var v=window.fcrm_adminbar_search_vars;if(!v){return;}'
-        . 'v.trans=v.trans||{};var t=' . wp_json_encode($texte) . ';'
-        . 'Object.keys(t).forEach(function(k){if(!v.trans[k]){v.trans[k]=t[k];}});})();';
-    wp_add_inline_script('fluentcrm_adminbar_search', $js, 'before');
-}
-// FluentCRM enqueues the bundle on admin_bar_menu with priority 999.
-add_action('admin_bar_menu', 'pcl_fluent_de_crm_suchfenster', 1000);
