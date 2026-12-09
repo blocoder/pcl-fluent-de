@@ -7,6 +7,19 @@ sagt, ist beim Weitergeben wertlos.
 Frühere Fassungen liefen nicht öffentlich; diese Liste beginnt mit dem ersten
 veröffentlichten Stand.
 
+## 2.6.38
+
+**FluentCRM 3.3.7:** 37 neue Texte, darunter das Suchfenster der Werkzeugleiste,
+die Zeiträume im Dashboard, der Vorlagen-Editor, die SmartCode-Suche und die
+Zwischenseite für Links in E-Mails. 31 bisher getrennte Einzahl- und
+Mehrzahltexte sind jetzt echte Plurale („%s Kontakt“ / „%s Kontakte“).
+
+Der eigene Nachtrag fürs Suchfenster entfällt: FluentCRM liefert die drei Texte
+jetzt selbst.
+
+Setzt **FluentCRM 3.3.7** voraus (33 Texte von 3.3.5 sind entfallen), dazu wie
+2.6.37 **FluentSMTP 2.5.0** und **FluentCommunity 2.17.0**.
+
 ## 2.6.37
 
 **FluentSMTP 2.5.0:** 129 neue Texte. Neu sind vor allem
