@@ -7,6 +7,18 @@ sagt, ist beim Weitergeben wertlos.
 Frühere Fassungen liefen nicht öffentlich; diese Liste beginnt mit dem ersten
 veröffentlichten Stand.
 
+## 2.6.39
+
+**FluentCommunity:** Die Pfeile im Beitragsfenster heißen „Neuerer Beitrag“ und
+„Älterer Beitrag“ statt „Vorheriger Beitrag“ und „Nächster Beitrag“. Das passt
+zur üblichen Sortierung nach „Neueste“.
+
+Der Ersatz für das CRM-Profil in FluentCommunity entfällt: FluentCommunity Pro
+2.17 baut dieses Profil anders, der Ersatz griff nicht mehr.
+
+Setzt wie 2.6.38 **FluentCRM 3.3.7**, **FluentSMTP 2.5.0** und
+**FluentCommunity 2.17.0** voraus.
+
 ## 2.6.38
 
 **FluentCRM 3.3.7:** 37 neue Texte, darunter das Suchfenster der Werkzeugleiste,
