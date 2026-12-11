@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.38
+Stable tag: 2.6.39
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,11 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.39 =
+* FluentCommunity: Die Pfeile im Beitragsfenster heißen „Neuerer Beitrag“ und „Älterer Beitrag“ statt „Vorheriger Beitrag“ und „Nächster Beitrag“. Das passt zur üblichen Sortierung nach „Neueste“.
+* Der Ersatz für das CRM-Profil in FluentCommunity entfällt: FluentCommunity Pro 2.17 baut dieses Profil anders, der Ersatz griff nicht mehr.
+* Setzt wie 2.6.38 **FluentCRM 3.3.7**, **FluentSMTP 2.5.0** und **FluentCommunity 2.17.0** voraus.
 
 = 2.6.38 =
 * FluentCRM 3.3.7: 37 neue Texte übersetzt, darunter das Suchfenster der Werkzeugleiste, die Zeiträume im Dashboard, der Vorlagen-Editor, die SmartCode-Suche und die Zwischenseite für Links in E-Mails. 31 bisher getrennte Einzahl- und Mehrzahltexte sind jetzt echte Plurale („%s Kontakt“ / „%s Kontakte“).

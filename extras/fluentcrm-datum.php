@@ -59,9 +59,8 @@ if (!defined('ABSPATH')) {
  * Geprüft wird die Funktion, nicht der Plugin-Ordner: Sie existiert genau
  * dann, wenn das alte Plugin aktiv ist und seine Datei eingebunden hat.
  *
- * Beide `fluentcrm-*`-Dateien brauchen die Weiche, und keine soll auf die
- * Ladereihenfolge der anderen angewiesen sein. Deshalb definiert sie, wer
- * zuerst geladen wird, und die zweite lässt sie stehen.
+ * Bis 2.6.38 brauchte auch `fluentcrm-ausgaben.php` die Weiche, deshalb steht
+ * sie unter `function_exists`. Seit 2.6.39 ist diese Datei die einzige.
  *
  * @return bool
  */

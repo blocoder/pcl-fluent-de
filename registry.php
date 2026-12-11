@@ -143,12 +143,16 @@ function pcl_fluent_de_registry() {
             'titel'   => 'FluentCRM',
             'anreden' => array('de_DE', 'de_DE_formal'),
             'paket'   => 'sperren',
-            'extras'  => array('fluentcrm-datum.php', 'fluentcrm-ausgaben.php', 'fluentcrm-map.php'),
+            // `fluentcrm-ausgaben.php` ist seit 2.6.39 entfallen (09.12.2026):
+            // Das Suchfenster liefert FluentCRM 3.3.7 selbst, und das
+            // CRM-Profil baut FluentCommunity Pro 2.17 in Vue, der HTML-Ersatz
+            // griff nicht mehr.
+            'extras'  => array('fluentcrm-datum.php', 'fluentcrm-map.php'),
             // Weiter kein `vorgaenger`: `pcl-fluentcrm-de` gibt nur die freie
             // Domain ab und bleibt fuer `fluentcampaign-pro` aktiv. Ein
-            // Eintrag hier wuerde `fluent-crm` dauerhaft blockieren. Die
-            // beiden extras-Dateien pruefen stattdessen selbst, ob das alte
-            // Plugin ihre Ausgabe noch liefert.
+            // Eintrag hier wuerde `fluent-crm` dauerhaft blockieren.
+            // `fluentcrm-datum.php` prueft stattdessen selbst, ob das alte
+            // Plugin seine Ausgabe noch liefert.
             'vorgaenger' => '',
         ),
 

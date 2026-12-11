@@ -11646,7 +11646,7 @@ msgstr "Nächste Lektion"
 
 #: app/Services/TransStrings.php:1623
 msgid "Next post"
-msgstr "Nächster Beitrag"
+msgstr "Älterer Beitrag"
 
 #: app/Services/TransStrings.php:1624
 msgid "Next steps"
@@ -13073,7 +13073,7 @@ msgstr "Vorherige Lektion"
 
 #: app/Services/TransStrings.php:1976
 msgid "Previous post"
-msgstr "Vorheriger Beitrag"
+msgstr "Neuerer Beitrag"
 
 #: app/Services/TransStrings.php:1977
 msgid "Price"
