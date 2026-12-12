@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.40
+Stable tag: 2.6.41
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,10 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.41 =
+* FluentEvent 1.4.0: 68 neue Texte übersetzt, vor allem gespeicherte Veranstaltungsorte mit Adresse und Karte sowie hybride Events. Der „Meeting-Link“ heißt jetzt wie im Original „Online-Link“.
+* Setzt **FluentEvent 1.4.0** voraus, sonst wie 2.6.40 **FluentCommunity 2.18.0**, **Fluent Messaging 2.18.0**, **FluentCRM 3.3.7** und **FluentSMTP 2.5.0**. Mit FluentEvent 1.3.0 oder älter können einzelne Texte englisch erscheinen.
 
 = 2.6.40 =
 * FluentCommunity und Pro 2.18.0: 506 und 84 neue Texte übersetzt. Neu sind vor allem die umgebauten Einstellungen, der E-Mail-Editor mit seinen Vorlagen, die Einstellungen für das Aussehen der E-Mails und „Hilfreich“ bei Kursbewertungen.
