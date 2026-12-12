@@ -98,6 +98,33 @@ function pcl_fluent_de_editor_i18n($strings) {
 }
 add_filter('fluent_community/editor_i18n_strings', 'pcl_fluent_de_editor_i18n');
 
+/**
+ * Zwei Schalter in den Einstellungen, die in der Textliste fehlen (seit 2.6.40).
+ *
+ * FluentCommunity 2.18.0 fragt in `admin_app.js` nach `"Powered by
+ * FluentCommunity" link` (Look & Feel) und `Show "Powered by FluentCommunity"`
+ * (Design der E-Mails). Beide stehen weder in TransStrings.php noch im
+ * Katalog, also bleiben sie englisch. Deshalb steht der deutsche Text hier.
+ *
+ * Ergänzt wird nur, was fehlt. Liefert der Hersteller die Schlüssel nach, gilt
+ * sein Eintrag.
+ */
+function pcl_fluent_de_portal_i18n($vars) {
+    if (!is_array($vars) || !isset($vars['i18n']) || !is_array($vars['i18n'])) {
+        return $vars;
+    }
+
+    if (0 !== strpos(determine_locale(), 'de_')) {
+        return $vars;
+    }
+
+    return array_merge($vars, array('i18n' => $vars['i18n'] + array(
+        '"Powered by FluentCommunity" link'  => 'Link „Powered by FluentCommunity“',
+        'Show "Powered by FluentCommunity"' => '„Powered by FluentCommunity“ anzeigen',
+    )));
+}
+add_filter('fluent_community/portal_vars', 'pcl_fluent_de_portal_i18n', 20);
+
 /* -------------------------------------------------------------------------
  * Zustimmungs-Link bei der Registrierung
  * ---------------------------------------------------------------------- */
