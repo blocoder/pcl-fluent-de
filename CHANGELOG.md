@@ -7,6 +7,15 @@ sagt, ist beim Weitergeben wertlos.
 Frühere Fassungen liefen nicht öffentlich; diese Liste beginnt mit dem ersten
 veröffentlichten Stand.
 
+## 2.6.43
+
+**FluentCRM:** Die E-Mail-Vorschau ist im Dark Mode wieder lesbar. Bisher stand
+die schwarze Schrift direkt auf der dunklen Oberfläche, wenn die E-Mail keinen
+eigenen Hintergrund setzt. Die Vorschau ist jetzt weiß, die E-Mail selbst bleibt
+unverändert.
+
+Kataloge unverändert, Voraussetzungen wie 2.6.42.
+
 ## 2.6.39
 
 **FluentCommunity:** Die Pfeile im Beitragsfenster heißen „Neuerer Beitrag“ und

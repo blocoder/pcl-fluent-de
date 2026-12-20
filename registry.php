@@ -147,7 +147,9 @@ function pcl_fluent_de_registry() {
             // Das Suchfenster liefert FluentCRM 3.3.7 selbst, und das
             // CRM-Profil baut FluentCommunity Pro 2.17 in Vue, der HTML-Ersatz
             // griff nicht mehr.
-            'extras'  => array('fluentcrm-datum.php', 'fluentcrm-map.php'),
+            // `fluentcrm-vorschau.php` ist keine Übersetzung: weißer
+            // Hintergrund für die E-Mail-Vorschau im Dark Mode.
+            'extras'  => array('fluentcrm-datum.php', 'fluentcrm-map.php', 'fluentcrm-vorschau.php'),
             // Weiter kein `vorgaenger`: `pcl-fluentcrm-de` gibt nur die freie
             // Domain ab und bleibt fuer `fluentcampaign-pro` aktiv. Ein
             // Eintrag hier wuerde `fluent-crm` dauerhaft blockieren.

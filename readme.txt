@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.42
+Stable tag: 2.6.43
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,10 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.43 =
+* FluentCRM: Die E-Mail-Vorschau ist im Dark Mode wieder lesbar. Sie bekommt einen weißen Hintergrund, die E-Mail selbst bleibt unverändert.
+* Kataloge unverändert, Voraussetzungen wie 2.6.42.
 
 = 2.6.42 =
 * FluentCommunity 2.19.0: 184 neue Texte übersetzt, vor allem die neuen Blöcke für WordPress-Seiten (Kurskachel, Kursgliederung, Kurskatalog, Community-Beiträge und Community-Foren), Preise je Abrechnungszeitraum, die Bildbetrachter und das Pflichtfeld „Kategorie“ beim Veröffentlichen.
