@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FluentCommunity Pro\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fluent-community-pro\n"
-"POT-Creation-Date: 2026-12-12T13:38:19+01:00\n"
+"POT-Creation-Date: 2026-12-20T11:14:11+01:00\n"
 "PO-Revision-Date: 2026-07-25 15:08+0000\n"
 "Last-Translator: Peter Claus Lamprecht\n"
 "Language-Team: Deutsch\n"
@@ -23,23 +23,23 @@ msgstr ""
 "X-Poedit-WPHeader: fluent-community-pro.php\n"
 
 #. Plugin Name of the plugin
-#: fluent-community-pro.php
+#: fluent-community-pro.php:4
 msgid "FluentCommunity Pro"
 msgstr "FluentCommunity Pro"
 
 #. Plugin URI of the plugin
 #. Author URI of the plugin
-#: fluent-community-pro.php
+#: fluent-community-pro.php:9 fluent-community-pro.php:8
 msgid "https://fluentcommunity.co"
 msgstr "https://fluentcommunity.co"
 
 #. Description of the plugin
-#: fluent-community-pro.php
+#: fluent-community-pro.php:5
 msgid "The Pro version of FluentCommunity Plugin"
 msgstr "Die Pro-Version des FluentCommunity-Plugins"
 
 #. Author of the plugin
-#: fluent-community-pro.php
+#: fluent-community-pro.php:7
 msgid "WPManageNinja LLC"
 msgstr "WPManageNinja LLC"
 
@@ -90,7 +90,7 @@ msgstr "%1$s folgt Dir jetzt"
 msgid "%1$s - %2$s [%3$s]"
 msgstr "%1$s – %2$s [%3$s]"
 
-#: app/Hooks/Handlers/FollowHandler.php:406
+#: app/Hooks/Handlers/FollowHandler.php:405
 msgid "New post by someone you follow"
 msgstr "Neuer Beitrag von jemandem, dem Du folgst"
 
@@ -171,7 +171,6 @@ msgid "%1$s flagged a post %2$s for your review in %3$s"
 msgstr "%1$s hat einen Beitrag %2$s in %3$s zur Prüfung gemeldet"
 
 #. translators: %s is the comment excerpt (max 30 chars)
-#. translators: %s is the start of the comment
 #: app/Hooks/Handlers/ModerationHandler.php:655
 #: app/Services/Emails/ModerationReportEmail.php:88
 #, php-format
@@ -184,7 +183,6 @@ msgid "Review the comment"
 msgstr "Kommentar prüfen"
 
 #. translators: %s is the post excerpt (max 30 chars)
-#. translators: %s is the post title or its start
 #: app/Hooks/Handlers/ModerationHandler.php:719
 #: app/Services/Emails/ModerationReportEmail.php:90
 #, php-format
@@ -296,10 +294,10 @@ msgstr "Die Listen wurden aktualisiert."
 
 #: app/Http/Controllers/CrmProfileController.php:84
 #: app/Http/Controllers/FollowController.php:21
-#: app/Http/Controllers/FollowController.php:64
-#: app/Http/Controllers/FollowController.php:137
-#: app/Http/Controllers/FollowController.php:193
-#: app/Http/Controllers/FollowController.php:385
+#: app/Http/Controllers/FollowController.php:68
+#: app/Http/Controllers/FollowController.php:145
+#: app/Http/Controllers/FollowController.php:205
+#: app/Http/Controllers/FollowController.php:397
 msgid "Profile not found"
 msgstr "Profil nicht gefunden"
 
@@ -307,78 +305,83 @@ msgstr "Profil nicht gefunden"
 msgid "You cannot follow yourself."
 msgstr "Du kannst Dir nicht selbst folgen."
 
-#: app/Http/Controllers/FollowController.php:40
+#: app/Http/Controllers/FollowController.php:38
 msgid "You are already following or blocked this user."
 msgstr "Du folgst diesem Mitglied bereits oder hast es blockiert."
 
-#: app/Http/Controllers/FollowController.php:54
-#: app/Http/Controllers/FollowController.php:112
+#: app/Http/Controllers/FollowController.php:44
+#: app/Http/Controllers/FollowController.php:116
+msgid "You cannot follow this user."
+msgstr "Diesem Mitglied kannst Du nicht folgen."
+
+#: app/Http/Controllers/FollowController.php:58
+#: app/Http/Controllers/FollowController.php:120
 msgid "You followed this user successfully"
 msgstr "Du folgst diesem Mitglied jetzt"
 
-#: app/Http/Controllers/FollowController.php:74
-#: app/Http/Controllers/FollowController.php:395
+#: app/Http/Controllers/FollowController.php:78
+#: app/Http/Controllers/FollowController.php:407
 msgid "You are not currently following this user."
 msgstr "Du folgst diesem Mitglied gerade nicht."
 
-#: app/Http/Controllers/FollowController.php:85
-#: app/Http/Controllers/FollowController.php:114
+#: app/Http/Controllers/FollowController.php:89
+#: app/Http/Controllers/FollowController.php:122
 msgid "You unfollowed this user successfully"
 msgstr "Du folgst diesem Mitglied nicht mehr"
 
-#: app/Http/Controllers/FollowController.php:98
+#: app/Http/Controllers/FollowController.php:102
 msgid "You cannot follow/unfollow yourself."
 msgstr "Du kannst Dir nicht selbst folgen."
 
-#: app/Http/Controllers/FollowController.php:108
+#: app/Http/Controllers/FollowController.php:110
 msgid "You cannot follow/unfollow a blocked user"
 msgstr "Einem blockierten Mitglied kannst Du nicht folgen"
 
-#: app/Http/Controllers/FollowController.php:143
+#: app/Http/Controllers/FollowController.php:151
 msgid "You cannot block yourself."
 msgstr "Du kannst Dich nicht selbst blockieren."
 
-#: app/Http/Controllers/FollowController.php:149
+#: app/Http/Controllers/FollowController.php:157
 msgid "Sorry, You cannot block a moderator."
 msgstr "Moderatoren lassen sich nicht blockieren."
 
-#: app/Http/Controllers/FollowController.php:155
+#: app/Http/Controllers/FollowController.php:163
 msgid "Sorry, You cannot block a user as you are a moderator."
 msgstr "Als Moderator kannst Du niemanden blockieren."
 
-#: app/Http/Controllers/FollowController.php:183
+#: app/Http/Controllers/FollowController.php:195
 msgid "You blocked this user successfully"
 msgstr "Du hast dieses Mitglied blockiert"
 
-#: app/Http/Controllers/FollowController.php:203
+#: app/Http/Controllers/FollowController.php:215
 msgid "You are not currently blocking this user."
 msgstr "Du blockierst dieses Mitglied gerade nicht."
 
-#: app/Http/Controllers/FollowController.php:214
+#: app/Http/Controllers/FollowController.php:226
 msgid "You unblocked this user successfully"
 msgstr "Du hast die Blockierung aufgehoben"
 
-#: app/Http/Controllers/FollowController.php:224
-#: app/Http/Controllers/FollowController.php:291
-#: app/Http/Controllers/FollowController.php:358
+#: app/Http/Controllers/FollowController.php:236
+#: app/Http/Controllers/FollowController.php:303
+#: app/Http/Controllers/FollowController.php:370
 msgid "This profile is not active"
 msgstr "Dieses Profil ist nicht aktiv"
 
-#: app/Http/Controllers/FollowController.php:231
+#: app/Http/Controllers/FollowController.php:243
 msgid "You don't have permission to view the followers of this profile"
 msgstr ""
 "Du verfügst nicht über die Rechte, die Follower dieses Profils einzusehen"
 
-#: app/Http/Controllers/FollowController.php:298
+#: app/Http/Controllers/FollowController.php:310
 msgid "You don't have permission to view the followings of this profile"
 msgstr ""
 "Du verfügst nicht über die Rechte, die Follower dieses Profils einzusehen"
 
-#: app/Http/Controllers/FollowController.php:364
+#: app/Http/Controllers/FollowController.php:376
 msgid "You do not have permission to view this list."
 msgstr "Du darfst diese Liste nicht sehen."
 
-#: app/Http/Controllers/FollowController.php:404
+#: app/Http/Controllers/FollowController.php:416
 msgid "Notification has been updated successfully"
 msgstr "Die Benachrichtigung wurde gespeichert"
 
@@ -940,21 +943,18 @@ msgstr "Vorschau des Zertifikats"
 msgid "Buttons"
 msgstr "Buttons"
 
-#. translators: %s: certificate title
 #: app/Modules/Certificates/Services/CertificateEmail.php:151
 #: app/Modules/Certificates/Services/CertificateMailer.php:166
 #, php-format
 msgid "Your certificate: %s"
 msgstr "Dein Zertifikat: %s"
 
-#. translators: %s: course title
 #: app/Modules/Certificates/Services/CertificateEmail.php:153
 #: app/Modules/Certificates/Services/CertificateMailer.php:168
 #, php-format
 msgid "Your certificate for %s"
 msgstr "Dein Zertifikat für %s"
 
-#. translators: %s: student's first name
 #: app/Modules/Certificates/Services/CertificateEmail.php:174
 #: app/Modules/Certificates/Services/CertificateMailer.php:141
 #, php-format
@@ -967,13 +967,11 @@ msgstr "Herzlichen Glückwunsch, %s!"
 msgid "Congratulations!"
 msgstr "Glückwunsch!"
 
-#. translators: %s: certificate title
 #: app/Modules/Certificates/Services/CertificateEmail.php:182
 #, php-format
 msgid "You have been awarded the certificate %s."
 msgstr "Du hast das Zertifikat „%s“ bekommen."
 
-#. translators: %s: course title
 #: app/Modules/Certificates/Services/CertificateEmail.php:184
 #, php-format
 msgid "You completed %s and earned a certificate."
@@ -994,14 +992,12 @@ msgstr ""
 "Dieser Link ist nur für Dich: Über ihn kannst Du auch das Open Badge "
 "herunterladen. Um das Zertifikat zu teilen, nutze den Link auf dieser Seite."
 
-#. translators: %s: community name
 #: app/Modules/Certificates/Services/CertificateEmail.php:223
 #, php-format
 msgid "You got this because %s issued you a certificate."
 msgstr ""
 "Du bekommst diese E-Mail, weil Dir „%s“ ein Zertifikat ausgestellt hat."
 
-#. translators: %s: community name
 #: app/Modules/Certificates/Services/CertificateEmail.php:225
 #, php-format
 msgid "You got this because you completed a course in %s."
@@ -1056,7 +1052,6 @@ msgstr "Ein widerrufenes Zertifikat lässt sich nicht neu ausstellen."
 msgid "The certificate template is no longer published."
 msgstr "Die Zertifikatsvorlage ist nicht mehr veröffentlicht."
 
-#. translators: %s: certificate title
 #: app/Modules/Certificates/Services/CertificateMailer.php:148
 #, php-format
 msgid ""
@@ -1066,7 +1061,6 @@ msgstr ""
 "Dir wurde das Zertifikat %s verliehen. Du kannst es herunterladen, teilen "
 "oder Deinem LinkedIn-Profil hinzufügen."
 
-#. translators: %s: course title
 #: app/Modules/Certificates/Services/CertificateMailer.php:150
 #, php-format
 msgid ""
@@ -1218,7 +1212,6 @@ msgstr "Dieses Zertifikat ist gültig."
 msgid "This certificate expired on %s."
 msgstr "Dieses Zertifikat ist am %s abgelaufen."
 
-#. translators: %s: expiry date
 #: app/Modules/Certificates/Views/verification.php:24
 msgid "This certificate has expired."
 msgstr "Dieses Zertifikat ist abgelaufen."
@@ -1374,15 +1367,15 @@ msgstr "Beim Hochladen zu S3 ist ein unbekannter Fehler aufgetreten"
 msgid "Unknown error occurred when deleting from s3"
 msgstr "Beim Löschen aus S3 ist ein unbekannter Fehler aufgetreten"
 
-#: app/Modules/CourseReview/CourseReviewModule.php:99
+#: app/Modules/CourseReview/CourseReviewModule.php:102
 msgid "Reviews"
 msgstr "Bewertungen"
 
-#: app/Modules/CourseReview/CourseReviewModule.php:138
+#: app/Modules/CourseReview/CourseReviewModule.php:167
 msgid "Course Reviews"
 msgstr "Kursbewertungen"
 
-#: app/Modules/CourseReview/CourseReviewModule.php:151
+#: app/Modules/CourseReview/CourseReviewModule.php:180
 msgid ""
 "Course reviews are turned off for all courses. Existing reviews are kept but"
 " not shown. To turn them on, go to"
@@ -1390,7 +1383,7 @@ msgstr ""
 "Kursbewertungen sind für alle Kurse ausgeschaltet. Vorhandene Bewertungen "
 "bleiben erhalten, werden aber nicht angezeigt. Einschalten unter"
 
-#: app/Modules/CourseReview/CourseReviewModule.php:153
+#: app/Modules/CourseReview/CourseReviewModule.php:182
 msgid "Features & Addons → Course Module"
 msgstr "Module, Plugins und Add-ons → Kurs-Modul"
 
@@ -1936,91 +1929,91 @@ msgstr "Entfernen übersprungen, weil Mitglied oder Forum nicht gefunden wurde"
 msgid "You don't have permission to view the leaderboard members"
 msgstr "Du darfst die Rangliste nicht sehen"
 
-#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:93
+#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:84
 msgid "Last 7 days"
 msgstr "Letzte 7 Tage"
 
-#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:98
+#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:89
 msgid "Last 30 days"
 msgstr "Letzte 30 Tage"
 
-#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:103
+#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:94
 msgid "All time"
 msgstr "Gesamter Zeitraum"
 
-#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:197
+#: app/Modules/LeaderBoard/Http/Controllers/LeaderBoardController.php:188
 msgid "Leaderboard configuration has been updated."
 msgstr "Die Konfiguration des Leaderboard-Moduls wurde aktualisiert."
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:213
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:218
 msgid "Space Initiate"
 msgstr "Level 1 - Ist noch neu hier"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:214
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:219
 msgid "Taking the first steps into our vibrant world"
 msgstr "Die ersten Schritte in unserer lebendigen Welt"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:221
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:226
 msgid "Space Pathfinder"
 msgstr "Level 2 - Macht erste Schritte"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:222
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:227
 msgid "Uncovering the secrets of community mastery"
 msgstr "Entdeckt die Geheimnisse der Community"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:229
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:234
 msgid "Space Enthusiast"
 msgstr "Level 3 - Begeistert andere"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:230
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:235
 msgid "Igniting passion and fostering connections"
 msgstr "Entfacht Begeisterung und knüpft Verbindungen"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:237
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:242
 msgid "Space Contributor"
 msgstr "Level 4 - Gestaltet aktiv mit"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:238
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:243
 msgid "Weaving the fabric of shared knowledge"
 msgstr "Webt am Gewebe des gemeinsamen Wissens"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:245
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:250
 msgid "Space Advocate"
 msgstr "Level 5 - Unterstützt andere"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:246
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:251
 msgid "Championing the cause with unwavering spirit"
 msgstr "Kämpft mit unbeirrbarem Geist für die Sache"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:253
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:258
 msgid "Space Virtuoso"
 msgstr "Level 6 - Teilt Wissen"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:254
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:259
 msgid "Exemplifying mastery and skill"
 msgstr "Meisterschaft und Können in Person"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:261
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:266
 msgid "Space Sage"
 msgstr "Level 7 - Leitet andere an"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:262
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:267
 msgid "Imparting wisdom and guiding the way"
 msgstr "Gibt Wissen weiter und weist den Weg"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:269
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:274
 msgid "Space Hero"
 msgstr "Level 8 - Ist ausgezeichnet"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:270
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:275
 msgid "Leading with bold innovation and vision"
 msgstr "Führt mit Mut, Ideen und Weitblick"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:277
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:282
 msgid "Space Legend"
 msgstr "Level 9 - Ist legendär"
 
-#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:278
+#: app/Modules/LeaderBoard/Services/LeaderBoardHelper.php:283
 msgid "Eternally inspiring excellence and unity"
 msgstr "Inspiriert dauerhaft zu Bestleistung und Zusammenhalt"
 
@@ -2482,7 +2475,6 @@ msgstr "Bestanden"
 msgid "Not passed"
 msgstr "Nicht bestanden"
 
-#. translators: %s: quiz title
 #: app/Modules/Quiz/QuizGradedEmail.php:164
 #, php-format
 msgid "Quiz: %s"
@@ -2659,27 +2651,27 @@ msgstr[1] "%s Kommentare"
 msgid "Someone"
 msgstr "Jemand"
 
-#: app/Modules/SeoSiteMap/CoursePaywalls.php:138
+#: app/Modules/SeoSiteMap/CoursePaywalls.php:183
 msgid "day"
 msgstr "Tag"
 
-#: app/Modules/SeoSiteMap/CoursePaywalls.php:139
+#: app/Modules/SeoSiteMap/CoursePaywalls.php:184
 msgid "week"
 msgstr "Woche"
 
-#: app/Modules/SeoSiteMap/CoursePaywalls.php:140
+#: app/Modules/SeoSiteMap/CoursePaywalls.php:185
 msgid "month"
 msgstr "Monat"
 
-#: app/Modules/SeoSiteMap/CoursePaywalls.php:141
+#: app/Modules/SeoSiteMap/CoursePaywalls.php:186
 msgid "quarter"
 msgstr "Quartal"
 
-#: app/Modules/SeoSiteMap/CoursePaywalls.php:142
+#: app/Modules/SeoSiteMap/CoursePaywalls.php:187
 msgid "half year"
 msgstr "Halbjahr"
 
-#: app/Modules/SeoSiteMap/CoursePaywalls.php:143
+#: app/Modules/SeoSiteMap/CoursePaywalls.php:188
 msgid "year"
 msgstr "Jahr"
 
@@ -2883,7 +2875,6 @@ msgstr "%d Teilnehmende hinzugefügt."
 msgid "%d member(s) added successfully."
 msgstr "%d Mitglieder hinzugefügt."
 
-#. translators: %d: number of members added
 #: app/Services/BulkMemberHelper.php:343
 #, php-format
 msgid ""
@@ -3046,8 +3037,6 @@ msgid_plural "%d reports"
 msgstr[0] "%d Meldung"
 msgstr[1] "%d Meldungen"
 
-#. translators: %s is the space name
-#. translators: %s is the community name
 #: app/Services/Emails/ModerationReportEmail.php:174
 #: app/Services/Emails/ModerationReportEmail.php:176
 #, php-format
