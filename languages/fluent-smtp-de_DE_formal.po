@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FluentSMTP 2.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fluent-smtp\n"
-"POT-Creation-Date: 2026-12-07T22:41:37+01:00\n"
+"POT-Creation-Date: 2026-12-26T12:24:56+01:00\n"
 "PO-Revision-Date: \n"
 "Last-Translator: PC'L\n"
 "Language-Team: Deutsch\n"
@@ -18,31 +18,31 @@ msgstr ""
 
 # offen: Produktname
 #. Plugin Name of the plugin
-#: fluent-smtp.php app/Hooks/Handlers/AdminMenuHandler.php:146
+#: fluent-smtp.php:3 app/Hooks/Handlers/AdminMenuHandler.php:146
 msgid "FluentSMTP"
 msgstr ""
 
 # offen: URL
 #. Plugin URI of the plugin
 #. Author URI of the plugin
-#: fluent-smtp.php
+#: fluent-smtp.php:4 fluent-smtp.php:8
 msgid "https://fluentsmtp.com"
 msgstr ""
 
 #. Description of the plugin
-#: fluent-smtp.php
+#: fluent-smtp.php:5
 msgid "The Ultimate SMTP Connection Plugin for WordPress."
 msgstr "Das SMTP-Verbindungs-Plugin für WordPress."
 
 # offen: Autorenname
 #. Author of the plugin
-#: fluent-smtp.php
+#: fluent-smtp.php:7
 msgid "FluentSMTP & WPManageNinja Team"
 msgstr ""
 
 #. translators: 1: plugin name wrapped in <strong>, 2: link to the wp_mail()
 #. documentation
-#: app/Functions/helpers.php:1201
+#: app/Functions/helpers.php:1218
 #, php-format
 msgid ""
 "The %1$s plugin depends on the %2$s pluggable function and is not able to "
@@ -53,7 +53,7 @@ msgstr ""
 "erweitern. Bitte prüfen, ob ein anderes Plugin sie verwendet, und dieses "
 "deaktivieren, damit %1$s funktioniert."
 
-#: app/Functions/helpers.php:1208
+#: app/Functions/helpers.php:1225
 msgid "Possible Conflict: "
 msgstr "Möglicher Konflikt: "
 
@@ -65,7 +65,7 @@ msgstr "SMTP-/Mail-Einstellungen"
 msgid "Go to Fluent SMTP Settings page"
 msgstr "Zur Einstellungsseite von Fluent SMTP"
 
-#: app/Hooks/filters.php:18 app/Services/TransStrings.php:352
+#: app/Hooks/filters.php:18 app/Services/TransStrings.php:364
 msgid "Settings"
 msgstr "Einstellungen"
 
@@ -95,7 +95,7 @@ msgstr ""
 "nichts, was sich in FluentSMTP einfügen ließe."
 
 #: app/Hooks/Handlers/ActionsRegistrar.php:253
-#: app/Services/TransStrings.php:177
+#: app/Services/TransStrings.php:179
 msgid "Error"
 msgstr "Fehler"
 
@@ -262,12 +262,12 @@ msgid "Could not load the FluentSMTP report."
 msgstr "Der FluentSMTP-Bericht konnte nicht geladen werden."
 
 #: app/Hooks/Handlers/AdminMenuHandler.php:557
-#: app/Services/TransStrings.php:390
+#: app/Services/TransStrings.php:402
 msgid "Today"
 msgstr "Heute"
 
 #: app/Hooks/Handlers/AdminMenuHandler.php:564
-#: app/Services/TransStrings.php:229
+#: app/Services/TransStrings.php:234
 msgid "Last 7 Days"
 msgstr "Letzte 7 Tage"
 
@@ -281,26 +281,26 @@ msgid "Period"
 msgstr "Zeitraum"
 
 #: app/Hooks/Handlers/AdminMenuHandler.php:580
-#: app/Services/TransStrings.php:343
+#: app/Services/TransStrings.php:355
 msgid "Sent"
 msgstr "Gesendet"
 
 #: app/Hooks/Handlers/AdminMenuHandler.php:581
-#: app/Services/TransStrings.php:179
+#: app/Services/TransStrings.php:181
 msgid "Failed"
 msgstr "Fehlgeschlagen"
 
 #: app/Hooks/Handlers/AdminMenuHandler.php:596
-#: app/Services/TransStrings.php:411
+#: app/Services/TransStrings.php:425
 msgid "View All"
 msgstr "Alle ansehen"
 
-#: app/Hooks/Handlers/SchedulerHandler.php:125
+#: app/Hooks/Handlers/SchedulerHandler.php:134
 msgid "day"
 msgstr "1 Tag"
 
 #. translators: %s: number of days covered by the email summary
-#: app/Hooks/Handlers/SchedulerHandler.php:128
+#: app/Hooks/Handlers/SchedulerHandler.php:137
 #, php-format
 msgid "%s day"
 msgid_plural "%s days"
@@ -309,7 +309,7 @@ msgstr[1] "%s Tage"
 
 #. translators: 1: number of subject lines shown, 2: number of unique subject
 #. lines, 3: reporting period, e.g. "7 days"
-#: app/Hooks/Handlers/SchedulerHandler.php:134
+#: app/Hooks/Handlers/SchedulerHandler.php:143
 #, php-format
 msgid "Showing %1$s of %2$s different subject lines sent in the past %3$s"
 msgstr ""
@@ -318,31 +318,31 @@ msgstr ""
 
 #. translators: 1: number of subject lines shown, 2: number of unique subject
 #. lines, 3: reporting period, e.g. "7 days"
-#: app/Hooks/Handlers/SchedulerHandler.php:142
+#: app/Hooks/Handlers/SchedulerHandler.php:151
 #, php-format
 msgid "Showing %1$s of %2$s different subject lines failed in the past %3$s"
 msgstr ""
 "Angezeigt werden %1$s von %2$s verschiedenen Betreffzeilen, die "
 "fehlgeschlagen sind (Zeitraum: %3$s)"
 
-#: app/Hooks/Handlers/SchedulerHandler.php:148
+#: app/Hooks/Handlers/SchedulerHandler.php:157
 #: app/views/admin/digest_email.php:115
 msgid "Emails Sent"
 msgstr "Gesendete E-Mails"
 
-#: app/Hooks/Handlers/SchedulerHandler.php:152
+#: app/Hooks/Handlers/SchedulerHandler.php:161
 msgid "Email Failures"
 msgstr "Fehlgeschlagene E-Mails"
 
 #. translators: 1: reporting date range, 2: site domain name
-#: app/Hooks/Handlers/SchedulerHandler.php:179
+#: app/Hooks/Handlers/SchedulerHandler.php:188
 #, php-format
 msgid "%1$s email sending stats for %2$s"
 msgstr "Statistik zum E-Mail-Versand %1$s für %2$s"
 
 #. translators: 1: site name, 2: provider name, 3: sender email, 4: error
 #. message
-#: app/Hooks/Handlers/SchedulerHandler.php:286
+#: app/Hooks/Handlers/SchedulerHandler.php:295
 #, php-format
 msgid ""
 "FluentSMTP on %1$s cannot use the %2$s connection for %3$s any more: %4$s"
@@ -350,12 +350,18 @@ msgstr ""
 "FluentSMTP auf %1$s kann die Verbindung %2$s für %3$s nicht mehr nutzen: "
 "%4$s"
 
-#: app/Hooks/Handlers/SchedulerHandler.php:397
+#. translators: %s: site title
+#: app/Hooks/Handlers/SchedulerHandler.php:346
+#, php-format
+msgid "[%s] An email connection stopped working"
+msgstr "[%s] Eine E-Mail-Verbindung funktioniert nicht mehr"
+
+#: app/Hooks/Handlers/SchedulerHandler.php:429
 msgid "Failed to renew the token with the Gmail API"
 msgstr "Das Token konnte über die Gmail-API nicht erneuert werden"
 
 #. translators: %s: error message from the primary connection
-#: app/Hooks/Handlers/SchedulerHandler.php:457
+#: app/Hooks/Handlers/SchedulerHandler.php:494
 #, php-format
 msgid ""
 "Primary connection failed but the email was delivered by the fallback "
@@ -368,7 +374,7 @@ msgstr ""
 msgid "You do not have permission to do this."
 msgstr "Keine Berechtigung für diese Aktion."
 
-#: app/Http/Controllers/Controller.php:74 app/Services/TransStrings.php:328
+#: app/Http/Controllers/Controller.php:74 app/Services/TransStrings.php:340
 msgid "Security check failed. Please reload the page."
 msgstr "Sicherheitsprüfung fehlgeschlagen. Bitte die Seite neu laden."
 
@@ -386,8 +392,10 @@ msgstr "Ein Kanalname ist erforderlich."
 
 #: app/Http/Controllers/DiscordController.php:46
 #: app/Http/Controllers/PushoverController.php:37
-#: app/Http/Controllers/SettingsController.php:107
-#: app/Http/Controllers/SettingsController.php:902
+#: app/Http/Controllers/SettingsController.php:108
+#: app/Http/Controllers/SettingsController.php:914
+#: app/Http/Controllers/SlackController.php:90
+#: app/Http/Controllers/WebhookController.php:62
 msgid "Settings saved."
 msgstr "Einstellungen gespeichert."
 
@@ -397,8 +405,9 @@ msgstr "Discord-Benachrichtigungen sind nicht aktiviert."
 
 #: app/Http/Controllers/DiscordController.php:75
 #: app/Http/Controllers/PushoverController.php:66
-#: app/Http/Controllers/SlackController.php:83
+#: app/Http/Controllers/SlackController.php:119
 #: app/Http/Controllers/TelegramController.php:139
+#: app/Http/Controllers/WebhookController.php:88
 msgid "Test message sent."
 msgstr "Testnachricht gesendet."
 
@@ -411,17 +420,17 @@ msgstr "Die Verbindung zu Discord wurde getrennt."
 msgid "%s deleted successfully."
 msgstr "%s gelöscht."
 
-#: app/Http/Controllers/LoggerController.php:101
+#: app/Http/Controllers/LoggerController.php:105
 msgid "Email sent successfully."
 msgstr "E-Mail gesendet."
 
 #. translators: %s: comma separated list of email addresses
-#: app/Http/Controllers/LoggerController.php:106
+#: app/Http/Controllers/LoggerController.php:110
 #, php-format
 msgid "Email sent successfully to %s."
 msgstr "E-Mail gesendet an %s."
 
-#: app/Http/Controllers/LoggerController.php:125
+#: app/Http/Controllers/LoggerController.php:130
 #: app/Services/Mailer/Providers/AmazonSes/Handler.php:26
 #: app/Services/Mailer/Providers/Cloudflare/Handler.php:22
 #: app/Services/Mailer/Providers/DefaultMail/Handler.php:17
@@ -440,46 +449,46 @@ msgstr "E-Mail gesendet an %s."
 msgid "Something went wrong."
 msgstr "Es ist ein Fehler aufgetreten."
 
-#: app/Http/Controllers/LoggerController.php:160
-#: app/Http/Controllers/LoggerController.php:188
+#: app/Http/Controllers/LoggerController.php:167
+#: app/Http/Controllers/LoggerController.php:195
 msgid "Could not read the recipient list."
 msgstr "Die Empfängerliste konnte nicht gelesen werden."
 
 #. translators: %d: maximum number of recipients allowed
-#: app/Http/Controllers/LoggerController.php:176
+#: app/Http/Controllers/LoggerController.php:183
 #, php-format
 msgid "Please enter no more than %d email addresses."
 msgstr "Bitte höchstens %d E-Mail-Adressen eingeben."
 
-#: app/Http/Controllers/LoggerController.php:237
+#: app/Http/Controllers/LoggerController.php:244
 msgid ""
 "A resend to the original recipients cannot also name other email addresses."
 msgstr ""
 "Beim erneuten Senden an die ursprünglichen Empfänger lassen sich keine "
 "weiteren E-Mail-Adressen angeben."
 
-#: app/Http/Controllers/LoggerController.php:247
+#: app/Http/Controllers/LoggerController.php:254
 msgid "A resend to your account email cannot also name other email addresses."
 msgstr ""
 "Beim erneuten Senden an die E-Mail-Adresse des eigenen Kontos lassen sich "
 "keine weiteren E-Mail-Adressen angeben."
 
-#: app/Http/Controllers/LoggerController.php:258
+#: app/Http/Controllers/LoggerController.php:265
 msgid "Unknown resend target."
 msgstr "Unbekanntes Ziel für das erneute Senden."
 
-#: app/Http/Controllers/LoggerController.php:274
+#: app/Http/Controllers/LoggerController.php:281
 msgid "No email address was given for the resend."
 msgstr "Für das erneute Senden wurde keine E-Mail-Adresse angegeben."
 
-#: app/Http/Controllers/LoggerController.php:297
+#: app/Http/Controllers/LoggerController.php:304
 msgid "Your account has no email address to resend to."
 msgstr ""
 "Für das eigene Konto ist keine E-Mail-Adresse hinterlegt, an die erneut "
 "gesendet werden kann."
 
 #. translators: 1: character set name, 2: email address
-#: app/Http/Controllers/LoggerController.php:340
+#: app/Http/Controllers/LoggerController.php:347
 #, php-format
 msgid ""
 "This site sends email in %1$s, not UTF-8, so it cannot resend to an address "
@@ -490,7 +499,7 @@ msgstr ""
 "%2$s"
 
 #. translators: %s: email address
-#: app/Http/Controllers/LoggerController.php:363
+#: app/Http/Controllers/LoggerController.php:370
 #, php-format
 msgid ""
 "This server cannot send to an address with a non-ASCII domain, because the "
@@ -500,17 +509,17 @@ msgstr ""
 "Zeichen enthält, weil die PHP-Erweiterung intl oder mbstring fehlt: %s"
 
 #. translators: %s: email address
-#: app/Http/Controllers/LoggerController.php:383
+#: app/Http/Controllers/LoggerController.php:390
 #, php-format
 msgid "Invalid email address: %s"
 msgstr "Ungültige E-Mail-Adresse: %s"
 
-#: app/Http/Controllers/LoggerController.php:414
+#: app/Http/Controllers/LoggerController.php:435
 msgid "The selected emails have been resent."
 msgstr "Die ausgewählten E-Mails wurden erneut gesendet."
 
 #. translators: %d: number of emails
-#: app/Http/Controllers/LoggerController.php:419
+#: app/Http/Controllers/LoggerController.php:440
 #, php-format
 msgid ""
 " %d was sent without one or more attachments that could not be included "
@@ -525,26 +534,33 @@ msgstr[1] ""
 " %d wurden ohne einen oder mehrere Anhänge gesendet, die sich nicht erneut "
 "beifügen ließen."
 
-#: app/Http/Controllers/LoggerController.php:430
+#. translators: %d: number of emails
+#: app/Http/Controllers/LoggerController.php:452
+#, php-format
+msgid " %d had been sent in the meantime, and did not go out again."
+msgstr ""
+" %d wurden inzwischen schon gesendet und gingen nicht noch einmal raus."
+
+#: app/Http/Controllers/LoggerController.php:456
 #, php-format
 msgid " %d of them failed to send."
 msgstr " Bei %d davon ist der Versand fehlgeschlagen."
 
-#: app/Http/Controllers/LoggerController.php:434
+#: app/Http/Controllers/LoggerController.php:460
 #, php-format
 msgid " %d could not be prepared for sending."
 msgstr " %d ließen sich nicht für den Versand vorbereiten."
 
-#: app/Http/Controllers/LoggerController.php:456
+#: app/Http/Controllers/LoggerController.php:482
 msgid "created in memory by the sending plugin, not stored"
 msgstr "vom sendenden Plugin im Arbeitsspeicher erzeugt, nicht gespeichert"
 
-#: app/Http/Controllers/LoggerController.php:457
+#: app/Http/Controllers/LoggerController.php:483
 msgid "file no longer exists or can't be read"
 msgstr "Datei existiert nicht mehr oder ist nicht lesbar"
 
 #. translators: %s: list of attachment names with the reason each was left out
-#: app/Http/Controllers/LoggerController.php:464
+#: app/Http/Controllers/LoggerController.php:490
 #, php-format
 msgid "This attachment could not be included: %s."
 msgid_plural "These attachments could not be included: %s."
@@ -567,7 +583,7 @@ msgstr "Pushover-Benachrichtigungen sind nicht aktiviert."
 msgid "Pushover has been disconnected."
 msgstr "Die Verbindung zu Pushover wurde getrennt."
 
-#: app/Http/Controllers/SettingsController.php:97
+#: app/Http/Controllers/SettingsController.php:98
 msgid ""
 "Enter the SMTP password again. The host, port or username changed, or the "
 "connection security was lowered, so the saved password is not reused."
@@ -576,110 +592,116 @@ msgstr ""
 " geändert oder die Verbindungssicherheit herabgesetzt, deshalb wird das "
 "gespeicherte Passwort nicht wiederverwendet."
 
-#: app/Http/Controllers/SettingsController.php:185
+#: app/Http/Controllers/SettingsController.php:187
+msgid "The settings could not be saved. Please reload the page and try again."
+msgstr ""
+"Die Einstellungen konnten nicht gespeichert werden. Bitte die Seite neu "
+"laden und erneut versuchen."
+
+#: app/Http/Controllers/SettingsController.php:194
 msgid "General settings saved."
 msgstr "Allgemeine Einstellungen gespeichert."
 
-#: app/Http/Controllers/SettingsController.php:215
+#: app/Http/Controllers/SettingsController.php:224
 msgid "The email field is required."
 msgstr "Die E-Mail-Adresse ist erforderlich."
 
-#: app/Http/Controllers/SettingsController.php:236
+#: app/Http/Controllers/SettingsController.php:245
 msgid "Email delivered successfully."
 msgstr "E-Mail zugestellt."
 
-#: app/Http/Controllers/SettingsController.php:266
+#: app/Http/Controllers/SettingsController.php:276
 #, php-format
 msgid "Delivered in %s milliseconds"
 msgstr "Zugestellt in %s Millisekunden"
 
-#: app/Http/Controllers/SettingsController.php:272
+#: app/Http/Controllers/SettingsController.php:282
 #, php-format
 msgid "Delivered in %s seconds"
 msgstr "Zugestellt in %s Sekunden"
 
-#: app/Http/Controllers/SettingsController.php:332
-#: app/Http/Controllers/SettingsController.php:352
-#: app/Http/Controllers/SettingsController.php:389
+#: app/Http/Controllers/SettingsController.php:344
+#: app/Http/Controllers/SettingsController.php:364
+#: app/Http/Controllers/SettingsController.php:401
 msgid "No connection found. Please reload the page and try again."
 msgstr ""
 "Keine Verbindung gefunden. Bitte die Seite neu laden und es erneut "
 "versuchen."
 
-#: app/Http/Controllers/SettingsController.php:363
-#: app/Http/Controllers/SettingsController.php:400
+#: app/Http/Controllers/SettingsController.php:375
+#: app/Http/Controllers/SettingsController.php:412
 #: app/Http/Controllers/SlackController.php:22
 #: app/Http/Controllers/TelegramController.php:23
 msgid "Please provide a valid email address."
 msgstr "Bitte eine gültige E-Mail-Adresse angeben."
 
-#: app/Http/Controllers/SettingsController.php:376
+#: app/Http/Controllers/SettingsController.php:388
 msgid "Email address added."
 msgstr "E-Mail-Adresse hinzugefügt."
 
-#: app/Http/Controllers/SettingsController.php:413
+#: app/Http/Controllers/SettingsController.php:425
 msgid "Email address removed."
 msgstr "E-Mail-Adresse entfernt."
 
-#: app/Http/Controllers/SettingsController.php:430
+#: app/Http/Controllers/SettingsController.php:442
 msgid "Invalid plugin specified. Only approved plugins can be installed."
 msgstr ""
 "Ungültiges Plugin angegeben. Nur freigegebene Plugins lassen sich "
 "installieren."
 
-#: app/Http/Controllers/SettingsController.php:437
+#: app/Http/Controllers/SettingsController.php:449
 msgid "Sorry, you do not have permission to install plugins."
 msgstr "Keine Berechtigung zum Installieren von Plugins."
 
-#: app/Http/Controllers/SettingsController.php:444
+#: app/Http/Controllers/SettingsController.php:456
 msgid "Plugin installation is disabled on this site."
 msgstr "Die Installation von Plugins ist auf dieser Website deaktiviert."
 
-#: app/Http/Controllers/SettingsController.php:457
+#: app/Http/Controllers/SettingsController.php:469
 msgid "Go to Fluent Forms Dashboard"
 msgstr "Zum Dashboard von Fluent Forms"
 
-#: app/Http/Controllers/SettingsController.php:461
+#: app/Http/Controllers/SettingsController.php:473
 msgid "Go to FluentCRM Dashboard"
 msgstr "Zum Dashboard von FluentCRM"
 
-#: app/Http/Controllers/SettingsController.php:465
+#: app/Http/Controllers/SettingsController.php:477
 msgid "Go to Ninja Tables Dashboard"
 msgstr "Zum Dashboard von Ninja Tables"
 
-#: app/Http/Controllers/SettingsController.php:472
+#: app/Http/Controllers/SettingsController.php:484
 msgid "Plugin has been successfully installed."
 msgstr "Plugin installiert."
 
-#: app/Http/Controllers/SettingsController.php:608
+#: app/Http/Controllers/SettingsController.php:620
 msgid "That email address is not valid."
 msgstr "Diese E-Mail-Adresse ist ungültig."
 
-#: app/Http/Controllers/SettingsController.php:624
+#: app/Http/Controllers/SettingsController.php:636
 msgid "You are subscribed to release notes and monthly tips."
 msgstr "Versionshinweise und monatliche Tipps sind abonniert."
 
-#: app/Http/Controllers/SettingsController.php:689
+#: app/Http/Controllers/SettingsController.php:701
 msgid "Please define FLUENTMAIL_GMAIL_CLIENT_ID in your wp-config.php file"
 msgstr "Bitte FLUENTMAIL_GMAIL_CLIENT_ID in der wp-config.php definieren"
 
-#: app/Http/Controllers/SettingsController.php:698
+#: app/Http/Controllers/SettingsController.php:710
 msgid ""
 "Please define FLUENTMAIL_GMAIL_CLIENT_SECRET in your wp-config.php file"
 msgstr "Bitte FLUENTMAIL_GMAIL_CLIENT_SECRET in der wp-config.php definieren"
 
-#: app/Http/Controllers/SettingsController.php:707
-#: app/Http/Controllers/SettingsController.php:799
+#: app/Http/Controllers/SettingsController.php:719
+#: app/Http/Controllers/SettingsController.php:811
 msgid "Please provide the application client ID."
 msgstr "Bitte die Client-ID der Anwendung angeben."
 
-#: app/Http/Controllers/SettingsController.php:715
-#: app/Http/Controllers/SettingsController.php:807
+#: app/Http/Controllers/SettingsController.php:727
+#: app/Http/Controllers/SettingsController.php:819
 msgid "Please provide the application client secret."
 msgstr "Bitte das Client-Secret der Anwendung angeben."
 
-#: app/Http/Controllers/SettingsController.php:770
-#: app/Services/Mailer/Providers/Outlook/Handler.php:271
+#: app/Http/Controllers/SettingsController.php:782
+#: app/Services/Mailer/Providers/Outlook/Handler.php:272
 msgid ""
 "Directory (tenant) ID must be the tenant GUID, a verified domain such as "
 "contoso.onmicrosoft.com, or one of common, organizations, consumers."
@@ -688,37 +710,58 @@ msgstr ""
 "verifizierte Domain wie contoso.onmicrosoft.com oder einer der Werte common,"
 " organizations, consumers."
 
-#: app/Http/Controllers/SettingsController.php:781
+#: app/Http/Controllers/SettingsController.php:793
 msgid "Please define FLUENTMAIL_OUTLOOK_CLIENT_ID in your wp-config.php file"
 msgstr "Bitte FLUENTMAIL_OUTLOOK_CLIENT_ID in der wp-config.php definieren"
 
-#: app/Http/Controllers/SettingsController.php:790
+#: app/Http/Controllers/SettingsController.php:802
 msgid ""
 "Please define FLUENTMAIL_OUTLOOK_CLIENT_SECRET in your wp-config.php file"
 msgstr ""
 "Bitte FLUENTMAIL_OUTLOOK_CLIENT_SECRET in der wp-config.php definieren"
 
-#: app/Http/Controllers/SettingsController.php:874
+#: app/Http/Controllers/SettingsController.php:886
 msgid "No settings were submitted. Please reload the page and try again."
 msgstr ""
 "Es wurden keine Einstellungen übermittelt. Bitte die Seite neu laden und es "
 "erneut versuchen."
 
-#: app/Http/Controllers/SettingsController.php:959
+#: app/Http/Controllers/SettingsController.php:971
 msgid "Notification channel updated."
 msgstr "Benachrichtigungskanal aktualisiert."
 
-#: app/Http/Controllers/SlackController.php:53
+#: app/Http/Controllers/SlackController.php:51
+msgid "Could not get the address to connect Slack. Please try again later."
+msgstr ""
+"Die Adresse für die Verbindung mit Slack ließ sich nicht abrufen. Bitte "
+"später erneut versuchen."
+
+#: app/Http/Controllers/SlackController.php:62
 msgid "Redirecting you to Slack..."
 msgstr "Weiterleitung zu Slack …"
 
-#: app/Http/Controllers/SlackController.php:67
+#: app/Http/Controllers/SlackController.php:78
+msgid ""
+"Enter a Slack webhook URL. It starts with https://hooks.slack.com/services/."
+msgstr ""
+"Bitte eine Slack-Webhook-URL eingeben, die mit "
+"https://hooks.slack.com/services/ beginnt."
+
+#: app/Http/Controllers/SlackController.php:103
 msgid "Slack notifications are not enabled."
 msgstr "Slack-Benachrichtigungen sind nicht aktiviert."
 
-#: app/Http/Controllers/SlackController.php:98
+#: app/Http/Controllers/SlackController.php:134
 msgid "Slack has been disconnected."
 msgstr "Die Verbindung zu Slack wurde getrennt."
+
+#: app/Http/Controllers/TeamsController.php:16
+msgid ""
+"Microsoft has retired this type of webhook. Create a new one with the "
+"Workflows app in Teams."
+msgstr ""
+"Diese Art von Webhook hat Microsoft eingestellt. Bitte in Teams mit der App "
+"„Workflows“ einen neuen anlegen."
 
 #: app/Http/Controllers/TelegramController.php:46
 msgid "Now activate the connection from your Telegram account."
@@ -741,11 +784,46 @@ msgstr "Telegram-Benachrichtigungen sind nicht aktiviert."
 msgid "Telegram has been disconnected."
 msgstr "Die Verbindung zu Telegram wurde getrennt."
 
-#: app/Models/Logger.php:621
+#. translators: %s: alert channel name
+#: app/Http/Controllers/WebhookController.php:75
+#, php-format
+msgid "%s notifications are not enabled."
+msgstr "Benachrichtigungen über %s sind nicht aktiviert."
+
+#. translators: %s: alert channel name
+#: app/Http/Controllers/WebhookController.php:103
+#, php-format
+msgid "%s has been disconnected."
+msgstr "Die Verbindung zu %s wurde getrennt."
+
+#: app/Http/Controllers/WebhookController.php:118
+msgid ""
+"Enter a public address that starts with https://. Local and private network "
+"addresses are not allowed."
+msgstr ""
+"Bitte eine öffentliche Adresse eingeben, die mit https:// beginnt. Adressen "
+"aus lokalen und privaten Netzwerken sind nicht erlaubt."
+
+#: app/Http/Controllers/WebhookController.php:131
+#: app/Http/Controllers/WebhookController.php:136
+msgid "Test message"
+msgstr "Testnachricht"
+
+#: app/Http/Controllers/WebhookController.php:132
+msgid "This is a test. No email failed."
+msgstr "Das ist ein Test. Es ist keine E-Mail fehlgeschlagen."
+
+#: app/Models/Logger.php:668
 msgid "This email log no longer exists."
 msgstr "Dieser Protokolleintrag existiert nicht mehr."
 
-#: app/Models/Logger.php:630
+#: app/Models/Logger.php:672
+msgid "This email was sent in the meantime. Reload the log to see it."
+msgstr ""
+"Diese E-Mail wurde inzwischen gesendet. Nach dem Neuladen steht sie im "
+"Protokoll."
+
+#: app/Models/Logger.php:681
 msgid ""
 "This email can't be resent because its content could not be saved in the "
 "log."
@@ -753,61 +831,149 @@ msgstr ""
 "Diese E-Mail lässt sich nicht erneut senden, weil ihr Inhalt nicht im "
 "Protokoll gespeichert werden konnte."
 
-#: app/Models/Traits/SendTestEmailTrait.php:13
+#: app/Models/Logger.php:978
+msgid ""
+"FluentSMTP is trying this email again at this moment. Check the log again in"
+" a minute."
+msgstr ""
+"FluentSMTP versucht gerade, diese E-Mail erneut zu senden. In einer Minute "
+"noch einmal ins Protokoll sehen."
+
+#: app/Models/Traits/SendTestEmailTrait.php:15
 #, php-format
 msgid "Fluent SMTP: Test Email - %s"
 msgstr "Fluent SMTP: Test-E-Mail – %s"
 
-#: app/Models/Traits/SendTestEmailTrait.php:18
+#: app/Models/Traits/SendTestEmailTrait.php:20
 msgid "HTML Version"
 msgstr "HTML-Fassung"
 
-#: app/Models/Traits/SendTestEmailTrait.php:23
+#: app/Models/Traits/SendTestEmailTrait.php:25
 msgid "Text Version"
 msgstr "Textfassung"
 
+#. translators: 1: the email address the admin picked, 2: the email address
+#. that was used, 3: connection name, for example "Amazon SES"
+#: app/Models/Traits/SendTestEmailTrait.php:97
+#, php-format
+msgid ""
+"This test was meant to use %1$s, but it used %2$s through the %3$s "
+"connection."
+msgstr ""
+"Dieser Test sollte %1$s verwenden, lief aber mit %2$s über die Verbindung "
+"%3$s."
+
 #. translators: %s: email address
-#: app/Services/CliHandler.php:45
+#: app/Models/Traits/SendTestEmailTrait.php:105
+#, php-format
+msgid "No connection is set up for %s."
+msgstr "Für %s ist keine Verbindung eingerichtet."
+
+#: app/Models/Traits/SendTestEmailTrait.php:108
+msgid ""
+"Another plugin or your theme changes the From address, so your other emails "
+"may take the same route."
+msgstr ""
+"Ein anderes Plugin oder das Theme ändert die Absenderadresse. Andere E-Mails"
+" nehmen deshalb womöglich denselben Weg."
+
+#: app/Services/AutoRetry.php:308
+msgid ""
+"The last automatic retry was interrupted, so FluentSMTP cannot tell if the "
+"email was sent. It will not try again."
+msgstr ""
+"Der letzte automatische Versuch wurde unterbrochen, deshalb ist unklar, ob "
+"die E-Mail gesendet wurde. FluentSMTP versucht es nicht noch einmal."
+
+#: app/Services/AutoRetry.php:312
+msgid "Automatic retry was turned off before this email was sent."
+msgstr ""
+"Das automatische Wiederholen wurde ausgeschaltet, bevor diese E-Mail "
+"gesendet war."
+
+#: app/Services/AutoRetry.php:316
+msgid ""
+"The automatic retries did not run in time, so this email was not tried "
+"again."
+msgstr ""
+"Die automatische Wiederholung lief nicht rechtzeitig, deshalb wurde diese "
+"E-Mail nicht erneut gesendet."
+
+#: app/Services/AutoRetry.php:322
+msgid ""
+"FluentSMTP did not try again, because an attachment of this email was "
+"changed or is no longer on the server."
+msgstr ""
+"FluentSMTP hat es nicht erneut versucht, weil ein Anhang dieser E-Mail "
+"geändert wurde oder nicht mehr auf dem Server liegt."
+
+#: app/Services/AutoRetry.php:373
+msgid ""
+"FluentSMTP will not try again, because the service may have accepted this "
+"email."
+msgstr ""
+"FluentSMTP versucht es nicht erneut, weil der Anbieter diese E-Mail "
+"womöglich schon angenommen hat."
+
+#: app/Services/AutoRetry.php:379
+msgid "The automatic retry failed too."
+msgstr "Auch der automatische Versuch ist fehlgeschlagen."
+
+#. translators: %d: number of tries
+#: app/Services/AutoRetry.php:387
+#, php-format
+msgid "The automatic retry failed too. FluentSMTP will try %d more time."
+msgid_plural ""
+"The automatic retry failed too. FluentSMTP will try %d more times."
+msgstr[0] ""
+"Auch der automatische Versuch ist fehlgeschlagen. FluentSMTP versucht es "
+"noch %d Mal."
+msgstr[1] ""
+"Auch der automatische Versuch ist fehlgeschlagen. FluentSMTP versucht es "
+"noch %d Mal."
+
+#. translators: %s: email address
+#: app/Services/CliHandler.php:46
 #, php-format
 msgid "%s is not a valid email address."
 msgstr "%s ist keine gültige E-Mail-Adresse."
 
 #. translators: 1: seconds elapsed, 2: error message
-#: app/Services/CliHandler.php:80
+#: app/Services/CliHandler.php:85
 #, php-format
 msgid "Sending failed after %1$ss: %2$s"
 msgstr "Versand nach %1$s s fehlgeschlagen: %2$s"
 
 #. translators: %s: seconds elapsed
-#: app/Services/CliHandler.php:85
+#: app/Services/CliHandler.php:90
 #, php-format
 msgid "Sending failed after %ss for an unreported reason."
 msgstr "Versand nach %s s aus unbekanntem Grund fehlgeschlagen."
 
 #. translators: 1: recipient email address, 2: seconds elapsed
-#: app/Services/CliHandler.php:89
+#: app/Services/CliHandler.php:94
 #, php-format
 msgid "Test email handed to the provider for %1$s in %2$ss."
 msgstr "Test-E-Mail für %1$s in %2$s s an den Anbieter übergeben."
 
-#: app/Services/CliHandler.php:115
+#: app/Services/CliHandler.php:120
 msgid "No connections are configured."
 msgstr "Es sind keine Verbindungen eingerichtet."
 
 #. translators: 1: number of failing connections, 2: total number of
 #. connections
-#: app/Services/CliHandler.php:142
+#: app/Services/CliHandler.php:147
 #, php-format
 msgid "%1$d of %2$d connection(s) need attention."
 msgstr "Bei %1$d von %2$d Verbindung(en) besteht Handlungsbedarf."
 
 #. translators: %d: number of connections
-#: app/Services/CliHandler.php:145
+#: app/Services/CliHandler.php:150
 #, php-format
 msgid "All %d connection(s) are healthy."
 msgstr "Alle %d Verbindung(en) sind funktionsfähig."
 
-#: app/Services/CliHandler.php:202
+#: app/Services/CliHandler.php:207
 msgid ""
 "Provide a positive --days value, or configure a log retention period first."
 msgstr ""
@@ -815,7 +981,7 @@ msgstr ""
 "Aufbewahrungsdauer für das Protokoll einstellen."
 
 #. translators: %d: number of days
-#: app/Services/CliHandler.php:207
+#: app/Services/CliHandler.php:212
 #, php-format
 msgid "Permanently delete every logged email older than %d day(s)?"
 msgstr ""
@@ -823,7 +989,7 @@ msgstr ""
 "löschen?"
 
 #. translators: %d: number of deleted log entries
-#: app/Services/CliHandler.php:213
+#: app/Services/CliHandler.php:218
 #, php-format
 msgid "Deleted %d log entry."
 msgid_plural "Deleted %d log entries."
@@ -865,57 +1031,66 @@ msgstr ""
 "Die Dokumentation konnte nicht geladen werden. Bitte gleich noch einmal "
 "versuchen."
 
-#: app/Services/Mailer/BaseHandler.php:897
+#: app/Services/Mailer/BaseHandler.php:1009
+msgid ""
+"The saved password or API key cannot be read, because the security keys in "
+"wp-config.php changed. Enter it again in this connection."
+msgstr ""
+"Das gespeicherte Passwort oder der API-Schlüssel ist nicht lesbar, weil sich"
+" die Sicherheitsschlüssel in der wp-config.php geändert haben. Bitte in "
+"dieser Verbindung neu eingeben."
+
+#: app/Services/Mailer/BaseHandler.php:1093
 msgid "Sent using fallback connection "
 msgstr "Gesendet über die Ausweichverbindung "
 
-#: app/Services/Mailer/BaseHandler.php:900
+#: app/Services/Mailer/BaseHandler.php:1096
 msgid "Tried to send using fallback but failed. "
 msgstr "Versand über die Ausweichverbindung fehlgeschlagen. "
 
-#: app/Services/Mailer/BaseHandler.php:1011
+#: app/Services/Mailer/BaseHandler.php:1233
 msgid "The email log could not be saved."
 msgstr "Der Protokolleintrag der E-Mail konnte nicht gespeichert werden."
 
-#: app/Services/Mailer/BaseHandler.php:1083
+#: app/Services/Mailer/BaseHandler.php:1305
 msgid "Invalid Data: Array cannot contain an object or resource."
 msgstr ""
 "Ungültige Daten: Ein Array darf weder Objekte noch Ressourcen enthalten."
 
-#: app/Services/Mailer/BaseHandler.php:1090
+#: app/Services/Mailer/BaseHandler.php:1312
 msgid "Invalid Data: Array cannot contain serialized data."
 msgstr "Ungültige Daten: Ein Array darf keine serialisierten Daten enthalten."
 
-#: app/Services/Mailer/BaseHandler.php:1154
-#: app/Services/Mailer/BaseHandler.php:1159
+#: app/Services/Mailer/BaseHandler.php:1376
+#: app/Services/Mailer/BaseHandler.php:1381
 msgid "Not implemented"
 msgstr "Nicht implementiert"
 
-#: app/Services/Mailer/BaseHandler.php:1692
+#: app/Services/Mailer/BaseHandler.php:1914
 msgid "Invalid file path"
 msgstr "Ungültiger Dateipfad"
 
-#: app/Services/Mailer/BaseHandler.php:1704
+#: app/Services/Mailer/BaseHandler.php:1926
 #, php-format
 msgid "Invalid file path: %s"
 msgstr "Ungültiger Dateipfad: %s"
 
-#: app/Services/Mailer/BaseHandler.php:1711
+#: app/Services/Mailer/BaseHandler.php:1933
 #, php-format
 msgid "Path is not a file: %s"
 msgstr "Pfad ist keine Datei: %s"
 
-#: app/Services/Mailer/BaseHandler.php:1718
+#: app/Services/Mailer/BaseHandler.php:1940
 #, php-format
 msgid "File is not readable: %s"
 msgstr "Datei ist nicht lesbar: %s"
 
-#: app/Services/Mailer/BaseHandler.php:1755
+#: app/Services/Mailer/BaseHandler.php:1977
 msgid "Access to this file location is restricted for security reasons"
 msgstr ""
 "Der Zugriff auf diesen Speicherort ist aus Sicherheitsgründen eingeschränkt"
 
-#: app/Services/Mailer/BaseHandler.php:1779
+#: app/Services/Mailer/BaseHandler.php:2001
 #, php-format
 msgid "Failed to read file: %s"
 msgstr "Datei konnte nicht gelesen werden: %s"
@@ -992,7 +1167,7 @@ msgid "Email sent successfully via Cloudflare"
 msgstr "E-Mail über Cloudflare gesendet"
 
 #: app/Services/Mailer/Providers/Cloudflare/Handler.php:94
-#: app/Services/Mailer/Providers/Gmail/Handler.php:216
+#: app/Services/Mailer/Providers/Gmail/Handler.php:217
 #: app/Services/Mailer/Providers/PepiPost/Handler.php:114
 #: app/Services/Mailer/Providers/Postmark/Handler.php:107
 #: app/Services/Mailer/Providers/SendGrid/Handler.php:79
@@ -1002,7 +1177,7 @@ msgid "Unknown Error"
 msgstr "Unbekannter Fehler"
 
 #: app/Services/Mailer/Providers/Cloudflare/Handler.php:134
-#: app/Services/TransStrings.php:98
+#: app/Services/TransStrings.php:99
 msgid "Cloudflare Account ID"
 msgstr "Cloudflare-Konto-ID"
 
@@ -1087,7 +1262,7 @@ msgid "Paste it here and save."
 msgstr "Hier einfügen und speichern."
 
 #: app/Services/Mailer/Providers/config.php:29
-#: app/Services/TransStrings.php:397
+#: app/Services/TransStrings.php:409
 msgid "Transactional and opt-in marketing email for WordPress sites."
 msgstr ""
 "Transaktionale E-Mails und Marketing-E-Mails mit Einwilligung für WordPress-"
@@ -1115,7 +1290,7 @@ msgstr "danach 5 $ im Monat"
 #: app/Services/Mailer/Providers/config.php:283
 #: app/Services/Mailer/Providers/config.php:311
 #: app/Services/Mailer/Providers/config.php:336
-#: app/Services/TransStrings.php:294
+#: app/Services/TransStrings.php:301
 msgid "Read the documentation"
 msgstr "Dokumentation lesen"
 
@@ -1773,12 +1948,12 @@ msgstr ""
 "verbessert die Zustellung von E-Mails der Website deshalb nicht."
 
 #. translators: %d: HTTP status code
-#: app/Services/Mailer/Providers/ElasticMail/Handler.php:182
+#: app/Services/Mailer/Providers/ElasticMail/Handler.php:183
 #, php-format
 msgid "Elastic Email returned HTTP %d."
 msgstr "Elastic Email hat HTTP %d zurückgegeben."
 
-#: app/Services/Mailer/Providers/ElasticMail/Handler.php:369
+#: app/Services/Mailer/Providers/ElasticMail/Handler.php:370
 msgid "API Key is invalid"
 msgstr "Der API-Schlüssel ist ungültig"
 
@@ -1807,47 +1982,47 @@ msgstr "Unbekannter E-Mail-Anbieter."
 msgid "There is no matching provider found by email: "
 msgstr "Kein passender Anbieter gefunden für die E-Mail-Adresse: "
 
-#: app/Services/Mailer/Providers/Gmail/Handler.php:119
-#: app/Services/Mailer/Providers/Outlook/Handler.php:276
+#: app/Services/Mailer/Providers/Gmail/Handler.php:120
+#: app/Services/Mailer/Providers/Outlook/Handler.php:277
 msgid "Application Client ID is required."
 msgstr "Die Client-ID der Anwendung ist erforderlich."
 
-#: app/Services/Mailer/Providers/Gmail/Handler.php:123
-#: app/Services/Mailer/Providers/Outlook/Handler.php:280
+#: app/Services/Mailer/Providers/Gmail/Handler.php:124
+#: app/Services/Mailer/Providers/Outlook/Handler.php:281
 msgid "Application Client Secret is required."
 msgstr "Das Client-Secret der Anwendung ist erforderlich."
 
-#: app/Services/Mailer/Providers/Gmail/Handler.php:127
+#: app/Services/Mailer/Providers/Gmail/Handler.php:128
 msgid "Please define FLUENTMAIL_GMAIL_CLIENT_ID in wp-config.php file."
 msgstr "Bitte FLUENTMAIL_GMAIL_CLIENT_ID in der wp-config.php definieren."
 
-#: app/Services/Mailer/Providers/Gmail/Handler.php:133
+#: app/Services/Mailer/Providers/Gmail/Handler.php:134
 msgid "Please define FLUENTMAIL_GMAIL_CLIENT_SECRET in wp-config.php file."
 msgstr "Bitte FLUENTMAIL_GMAIL_CLIENT_SECRET in der wp-config.php definieren."
 
-#: app/Services/Mailer/Providers/Gmail/Handler.php:179
-#: app/Services/Mailer/Providers/Outlook/Handler.php:340
+#: app/Services/Mailer/Providers/Gmail/Handler.php:180
+#: app/Services/Mailer/Providers/Outlook/Handler.php:341
 msgid "Please provide an auth token."
 msgstr "Bitte ein Authentifizierungstoken angeben."
 
-#: app/Services/Mailer/Providers/Gmail/Handler.php:284
+#: app/Services/Mailer/Providers/Gmail/Handler.php:285
 msgid "Could not renew the token with the Gmail API."
 msgstr "Das Token konnte über die Gmail-API nicht erneuert werden."
 
-#: app/Services/Mailer/Providers/Gmail/Handler.php:336
-#: app/Services/Mailer/Providers/Outlook/Handler.php:478
+#: app/Services/Mailer/Providers/Gmail/Handler.php:337
+#: app/Services/Mailer/Providers/Outlook/Handler.php:479
 msgid "Token Validity"
 msgstr "Gültigkeit des Tokens"
 
 #. translators: %s: number of minutes until the access token expires
-#: app/Services/Mailer/Providers/Gmail/Handler.php:339
-#: app/Services/Mailer/Providers/Outlook/Handler.php:481
+#: app/Services/Mailer/Providers/Gmail/Handler.php:340
+#: app/Services/Mailer/Providers/Outlook/Handler.php:482
 #, php-format
 msgid "Valid (%s minutes)"
 msgstr "Gültig (%s Minuten)"
 
-#: app/Services/Mailer/Providers/Gmail/Handler.php:347
-#: app/Services/Mailer/Providers/Outlook/Handler.php:489
+#: app/Services/Mailer/Providers/Gmail/Handler.php:348
+#: app/Services/Mailer/Providers/Outlook/Handler.php:490
 msgid "Invalid. Please authenticate again."
 msgstr "Ungültig. Bitte erneut authentifizieren."
 
@@ -1867,23 +2042,23 @@ msgstr "Bitte FLUENTMAIL_MAILGUN_API_KEY in der wp-config.php definieren."
 msgid "Please define FLUENTMAIL_MAILGUN_DOMAIN in wp-config.php file."
 msgstr "Bitte FLUENTMAIL_MAILGUN_DOMAIN in der wp-config.php definieren."
 
-#: app/Services/Mailer/Providers/Outlook/API.php:202
+#: app/Services/Mailer/Providers/Outlook/API.php:204
 msgid ""
 "Something went wrong with the Outlook API. Please check your API Settings"
 msgstr ""
 "Bei der Outlook-API ist ein Fehler aufgetreten. Bitte die API-Einstellungen "
 "prüfen"
 
-#: app/Services/Mailer/Providers/Outlook/Handler.php:284
+#: app/Services/Mailer/Providers/Outlook/Handler.php:285
 msgid "Please define FLUENTMAIL_OUTLOOK_CLIENT_ID in wp-config.php file."
 msgstr "Bitte FLUENTMAIL_OUTLOOK_CLIENT_ID in der wp-config.php definieren."
 
-#: app/Services/Mailer/Providers/Outlook/Handler.php:290
+#: app/Services/Mailer/Providers/Outlook/Handler.php:291
 msgid "Please define FLUENTMAIL_OUTLOOK_CLIENT_SECRET in wp-config.php file."
 msgstr ""
 "Bitte FLUENTMAIL_OUTLOOK_CLIENT_SECRET in der wp-config.php definieren."
 
-#: app/Services/Mailer/Providers/Outlook/Handler.php:312
+#: app/Services/Mailer/Providers/Outlook/Handler.php:313
 msgid ""
 "The Directory (tenant) ID changed, so the existing Microsoft authentication "
 "no longer applies. Please authenticate with Office365 again before saving."
@@ -1893,7 +2068,7 @@ msgstr ""
 "Office365 authentifizieren."
 
 #. translators: %s: error message returned by Microsoft
-#: app/Services/Mailer/Providers/Outlook/Handler.php:440
+#: app/Services/Mailer/Providers/Outlook/Handler.php:441
 #, php-format
 msgid ""
 "Could not renew the Microsoft access token: %s. Please reconnect this "
@@ -1902,7 +2077,7 @@ msgstr ""
 "Das Microsoft-Zugriffstoken konnte nicht erneuert werden: %s. Bitte diese "
 "Outlook-Verbindung in den Einstellungen von FluentSMTP neu verbinden."
 
-#: app/Services/Mailer/Providers/Outlook/Handler.php:453
+#: app/Services/Mailer/Providers/Outlook/Handler.php:454
 msgid ""
 "No usable Microsoft access token is available for this connection. Please "
 "reconnect this Outlook connection in FluentSMTP settings."
@@ -1934,6 +2109,171 @@ msgstr "Bitte FLUENTMAIL_SENDINBLUE_API_KEY in der wp-config.php definieren."
 #: app/Services/Mailer/Providers/Simulator/Handler.php:31
 msgid "Sending was simulated. No email was actually sent."
 msgstr "Der Versand wurde simuliert. Es wurde keine E-Mail gesendet."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:341
+msgid ""
+"The server refused some of the recipients. The others got the email. Check "
+"the refused addresses, and send it again only to those."
+msgstr ""
+"Der Server hat einige Empfänger abgelehnt, die übrigen haben die E-Mail "
+"bekommen. Die abgelehnten Adressen prüfen und nur an diese erneut senden."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:344
+msgid ""
+"The server got the message but did not confirm it, so the email may have "
+"been delivered. Ask the recipient before you send it again."
+msgstr ""
+"Der Server hat die Nachricht bekommen, aber nicht bestätigt. Die E-Mail kann"
+" also angekommen sein. Vor dem erneuten Senden beim Empfänger nachfragen."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:349
+msgid ""
+"The server stopped answering. It may be overloaded. Send again in a few "
+"minutes, and ask your email service if it keeps happening."
+msgstr ""
+"Der Server antwortet nicht mehr, vielleicht ist er überlastet. In ein paar "
+"Minuten erneut senden und beim E-Mail-Anbieter nachfragen, falls es wieder "
+"passiert."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:350
+msgid ""
+"The server accepted the connection but said nothing. The Encryption setting "
+"may not match the port: port 465 needs SSL, port 587 needs TLS."
+msgstr ""
+"Der Server hat die Verbindung angenommen, aber nichts geantwortet. "
+"Vielleicht passt die Einstellung „Verschlüsselung“ nicht zum Port: Port 465 "
+"braucht SSL, Port 587 braucht TLS."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:361
+msgid "The SMTP Host was not found. Check it for typing mistakes."
+msgstr "Der SMTP-Host wurde nicht gefunden. Bitte auf Tippfehler prüfen."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:365
+msgid ""
+"The encrypted connection could not be set up. Port 465 needs SSL and port "
+"587 needs TLS. If they match, check that the SMTP Host is the name on the "
+"server's certificate."
+msgstr ""
+"Die verschlüsselte Verbindung kam nicht zustande. Port 465 braucht SSL, Port"
+" 587 braucht TLS. Stimmt das, bitte prüfen, ob der SMTP-Host dem Namen im "
+"Zertifikat des Servers entspricht."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:369
+msgid ""
+"The server could not be reached. Check the SMTP Host and SMTP Port. If they "
+"are correct, your hosting company may be blocking the port. Ask them, or use"
+" an email service that connects through an API."
+msgstr ""
+"Der Server ist nicht erreichbar. Bitte SMTP-Host und SMTP-Port prüfen. "
+"Stimmen beide, sperrt vielleicht der Webhoster den Port. Dort nachfragen "
+"oder einen E-Mail-Anbieter verwenden, der über eine API angebunden ist."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:373
+msgid ""
+"The server offers no login on this connection. Set Encryption to TLS for "
+"port 587 or SSL for port 465. If the server needs no login, turn off "
+"Authentication."
+msgstr ""
+"Der Server bietet auf dieser Verbindung keine Anmeldung an. Die "
+"„Verschlüsselung“ für Port 587 auf TLS oder für Port 465 auf SSL stellen. "
+"Braucht der Server keine Anmeldung, die „Authentifizierung“ ausschalten."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:381
+msgid ""
+"The server only accepts email over an encrypted connection. Set Encryption "
+"to TLS for port 587 or SSL for port 465."
+msgstr ""
+"Der Server nimmt E-Mails nur über eine verschlüsselte Verbindung an. Die "
+"„Verschlüsselung“ für Port 587 auf TLS oder für Port 465 auf SSL stellen."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:385
+msgid ""
+"The server refused for now. This is often a sending limit or a temporary "
+"block. Send again later, and ask your email service if it keeps happening."
+msgstr ""
+"Der Server lehnt im Moment ab. Oft liegt das an einem Versandlimit oder "
+"einer vorübergehenden Sperre. Später erneut senden und beim E-Mail-Anbieter "
+"nachfragen, falls es wieder passiert."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:389
+msgid ""
+"The server does not offer TLS on this port. Port 587 needs TLS and port 465 "
+"needs SSL."
+msgstr ""
+"Der Server bietet auf diesem Port kein TLS an. Port 587 braucht TLS, Port "
+"465 braucht SSL."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:393
+msgid ""
+"The server refused the login. Check the SMTP Username and SMTP Password. "
+"Many services need an app password or a separate SMTP password, and some "
+"need SMTP turned on for the account first."
+msgstr ""
+"Der Server hat die Anmeldung abgelehnt. Bitte SMTP-Benutzername und SMTP-"
+"Passwort prüfen. Viele Anbieter verlangen ein App-Passwort oder ein eigenes "
+"SMTP-Passwort, bei manchen muss SMTP für das Konto erst eingeschaltet "
+"werden."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:399
+msgid ""
+"The server needs a login. Turn on Authentication and enter your SMTP "
+"Username and SMTP Password."
+msgstr ""
+"Der Server verlangt eine Anmeldung. Die „Authentifizierung“ einschalten und "
+"SMTP-Benutzername und SMTP-Passwort eingeben."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:404
+msgid ""
+"The server does not accept the From address. Use an address this account may"
+" send from, or verify its domain with your email service. \"Force From "
+"Email\" in the connection settings replaces addresses set by other plugins."
+msgstr ""
+"Der Server akzeptiert die Absenderadresse nicht. Eine Adresse verwenden, von"
+" der dieses Konto senden darf, oder ihre Domain beim E-Mail-Anbieter "
+"verifizieren. „Absenderadresse erzwingen“ in den Verbindungseinstellungen "
+"ersetzt Adressen, die andere Plugins setzen."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:408
+msgid ""
+"The server refused the recipient. Check the address. On a trial account, "
+"some services only send to addresses you have verified."
+msgstr ""
+"Der Server hat den Empfänger abgelehnt. Bitte die Adresse prüfen. In der "
+"Testphase senden manche Anbieter nur an verifizierte Adressen."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:413
+msgid ""
+"The message is larger than the server accepts. Send smaller or fewer "
+"attachments."
+msgstr ""
+"Die Nachricht ist größer, als der Server erlaubt. Kleinere oder weniger "
+"Anhänge senden."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:414
+msgid ""
+"The server refused the message itself. The log of your email service usually"
+" shows why, for example spam filtering or a sending limit."
+msgstr ""
+"Der Server hat die Nachricht selbst abgelehnt. Den Grund zeigt meist das "
+"Protokoll des E-Mail-Anbieters, zum Beispiel ein Spamfilter oder ein "
+"Versandlimit."
+
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:417
+msgid ""
+"The server refuses connections from this website. Check the SMTP Host, or "
+"ask your email service whether the IP address of your website is blocked."
+msgstr ""
+"Der Server lehnt Verbindungen von dieser Website ab. Den SMTP-Host prüfen "
+"oder beim E-Mail-Anbieter nachfragen, ob die IP-Adresse der Website gesperrt"
+" ist."
+
+#. translators: %d: number of seconds
+#: app/Services/Mailer/Providers/Smtp/ServerReplies.php:433
+#, php-format
+msgid "The server did not reply within %d second."
+msgid_plural "The server did not reply within %d seconds."
+msgstr[0] "Der Server hat innerhalb von %d Sekunde nicht geantwortet."
+msgstr[1] "Der Server hat innerhalb von %d Sekunden nicht geantwortet."
 
 #: app/Services/Mailer/Providers/Smtp/ValidatorTrait.php:19
 msgid "SMTP host is required."
@@ -2165,25 +2505,54 @@ msgstr ""
 msgid "Pushover"
 msgstr ""
 
+#: app/Services/Notification/config.php:65
+msgid "Microsoft Teams"
+msgstr "Microsoft Teams"
+
+#: app/Services/Notification/config.php:79
+msgid "Webhook"
+msgstr "Webhook"
+
 #. translators: %s: the site URL
-#: app/Services/NotificationHelper.php:55
+#: app/Services/NotificationHelper.php:64
 #, php-format
 msgid "Test message from %s. If you can read this, the connection is working."
 msgstr ""
 "Testnachricht von %s. Wenn diese Nachricht ankommt, funktioniert die "
 "Verbindung."
 
-#: app/Services/NotificationHelper.php:159
-#: app/Services/NotificationHelper.php:197
+#: app/Services/NotificationHelper.php:168
+#: app/Services/NotificationHelper.php:206
 msgid "Something went wrong"
 msgstr "Es ist ein Fehler aufgetreten"
 
-#: app/Services/NotificationHelper.php:329
+#. translators: %d: HTTP status code
+#: app/Services/NotificationHelper.php:323
+#, php-format
+msgid "The message was not accepted (HTTP %d)."
+msgstr "Die Nachricht wurde nicht angenommen (HTTP %d)."
+
+#: app/Services/NotificationHelper.php:369
+msgid ""
+"Nothing was sent. The webhook does not lead to a public https:// address."
+msgstr ""
+"Es wurde nichts gesendet. Der Webhook führt nicht zu einer öffentlichen "
+"https://-Adresse."
+
+#: app/Services/NotificationHelper.php:377
+msgid ""
+"Nothing was sent. This channel needs the cURL extension for PHP. Ask your "
+"hosting company to turn it on."
+msgstr ""
+"Es wurde nichts gesendet. Dieser Kanal braucht die PHP-Erweiterung cURL. Der"
+" Webhoster kann sie einschalten."
+
+#: app/Services/NotificationHelper.php:530
 msgid "Pushover API error"
 msgstr "Pushover-API-Fehler"
 
 #. translators: %s: site title
-#: app/Services/NotificationHelper.php:351
+#: app/Services/NotificationHelper.php:552
 #, php-format
 msgid "[%s] Email sent via fallback after primary failure"
 msgstr ""
@@ -2191,63 +2560,82 @@ msgstr ""
 "Verbindung fehlschlug"
 
 #. translators: %s: site title
-#: app/Services/NotificationHelper.php:358
+#: app/Services/NotificationHelper.php:559
 #, php-format
 msgid "[%s] Failed to send email"
 msgstr "[%s] E-Mail konnte nicht gesendet werden"
 
-#: app/Services/NotificationHelper.php:373
+#: app/Services/NotificationHelper.php:574
 msgid "View Email Logs"
 msgstr "E-Mail-Protokoll ansehen"
 
-#: app/Services/NotificationHelper.php:373
+#: app/Services/NotificationHelper.php:574
 msgid "View Failed Email(s)"
 msgstr "Fehlgeschlagene E-Mails ansehen"
 
-#: app/Services/NotificationHelper.php:423
-#: app/Services/NotificationHelper.php:499
+#: app/Services/NotificationHelper.php:624
+#: app/Services/NotificationHelper.php:702
+#: app/Services/NotificationHelper.php:726
 msgid "Website URL:"
 msgstr "Website-URL:"
 
-#: app/Services/NotificationHelper.php:427
-#: app/Services/NotificationHelper.php:500
+#: app/Services/NotificationHelper.php:628
+#: app/Services/NotificationHelper.php:703
+#: app/Services/NotificationHelper.php:727
 msgid "Email Service:"
 msgstr "E-Mail-Anbieter:"
 
-#: app/Services/NotificationHelper.php:431
-#: app/Services/NotificationHelper.php:501
+#: app/Services/NotificationHelper.php:632
+#: app/Services/NotificationHelper.php:704
+#: app/Services/NotificationHelper.php:728
 msgid "To Email Address:"
 msgstr "Empfängeradresse:"
 
-#: app/Services/NotificationHelper.php:435
-#: app/Services/NotificationHelper.php:502
+#: app/Services/NotificationHelper.php:636
+#: app/Services/NotificationHelper.php:705
+#: app/Services/NotificationHelper.php:729
 msgid "Email Subject:"
 msgstr "Betreff:"
 
-#: app/Services/NotificationHelper.php:443
-#: app/Services/NotificationHelper.php:503
+#: app/Services/NotificationHelper.php:644
+#: app/Services/NotificationHelper.php:706
+#: app/Services/NotificationHelper.php:730
 msgid "Error Message:"
 msgstr "Fehlermeldung:"
 
-#: app/Services/NotificationHelper.php:474
+#: app/Services/NotificationHelper.php:675
 msgid "**Website URL:** "
 msgstr "**Website-URL:** "
 
-#: app/Services/NotificationHelper.php:475
+#: app/Services/NotificationHelper.php:676
 msgid "**Email Service:** "
 msgstr "**E-Mail-Anbieter:** "
 
-#: app/Services/NotificationHelper.php:476
+#: app/Services/NotificationHelper.php:677
 msgid "**To Email Address:** "
 msgstr "**Empfängeradresse:** "
 
-#: app/Services/NotificationHelper.php:477
+#: app/Services/NotificationHelper.php:678
 msgid "**Email Subject:** "
 msgstr "**Betreff:** "
 
-#: app/Services/NotificationHelper.php:478
+#: app/Services/NotificationHelper.php:681
 msgid "**Error Message:** ```"
 msgstr "**Fehlermeldung:** ```"
+
+#. translators: %s: the unknown placeholder, for example {{name}}
+#: app/Services/NotificationHelper.php:893
+#, php-format
+msgid "This placeholder does not exist: %s"
+msgstr "Diesen Platzhalter gibt es nicht: %s"
+
+#: app/Services/NotificationHelper.php:900
+msgid ""
+"The request body is not valid JSON. Check the commas and brackets, and keep "
+"every placeholder inside double quotes."
+msgstr ""
+"Der Inhalt der Anfrage ist kein gültiges JSON. Bitte Kommas und Klammern "
+"prüfen und jeden Platzhalter in doppelten Anführungszeichen lassen."
 
 #: app/Services/TransStrings.php:11
 msgid " in your PHP code, so this switch has no effect."
@@ -2549,161 +2937,169 @@ msgid "Authorized Redirect URIs"
 msgstr "Autorisierte Weiterleitungs-URIs"
 
 #: app/Services/TransStrings.php:83
+msgid "Automatic Retries"
+msgstr "Automatische Wiederholung"
+
+#: app/Services/TransStrings.php:84
 msgid "Back to Alerts"
 msgstr "Zurück zu den Benachrichtigungen"
 
-#: app/Services/TransStrings.php:84
+#: app/Services/TransStrings.php:85
 msgid "Back to Settings"
 msgstr "Zurück zu den Einstellungen"
 
-#: app/Services/TransStrings.php:85
+#: app/Services/TransStrings.php:86
 msgid "Bar chart"
 msgstr "Balkendiagramm"
 
-#: app/Services/TransStrings.php:86
+#: app/Services/TransStrings.php:87
 msgid "Browse the documentation site"
 msgstr "Zur Dokumentation"
 
-#: app/Services/TransStrings.php:87
+#: app/Services/TransStrings.php:88
 msgid "Bulk Action"
 msgstr "Mehrfachaktion"
 
-#: app/Services/TransStrings.php:88
+#: app/Services/TransStrings.php:89
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: app/Services/TransStrings.php:89
+#: app/Services/TransStrings.php:90
 msgid "Changing this requires authenticating with Office365 again."
 msgstr ""
 "Nach einer Änderung ist eine erneute Authentifizierung mit Office365 nötig."
 
-#: app/Services/TransStrings.php:90
+#: app/Services/TransStrings.php:91
 msgid "Channel Name (for your own reference)"
 msgstr "Kanalname (zur eigenen Orientierung)"
 
-#: app/Services/TransStrings.php:91
+#: app/Services/TransStrings.php:92
 msgid "Channel Webhook URL"
 msgstr "Webhook-URL des Kanals"
 
-#: app/Services/TransStrings.php:92
+#: app/Services/TransStrings.php:93
 msgid "Chart type"
 msgstr "Diagrammtyp"
 
-#: app/Services/TransStrings.php:93
+#: app/Services/TransStrings.php:94
 msgid "Check your inbox and confirm your subscription."
 msgstr "Bitte im Posteingang nachsehen und das Abonnement bestätigen."
 
-#: app/Services/TransStrings.php:94
+#: app/Services/TransStrings.php:95
 msgid "Checking these settings..."
 msgstr "Einstellungen werden geprüft …"
 
-#: app/Services/TransStrings.php:95
+#: app/Services/TransStrings.php:96
 msgid "Choose another service"
 msgstr "Anderen Dienst wählen"
 
-#: app/Services/TransStrings.php:96
+#: app/Services/TransStrings.php:97
 msgid "Clear Fallback"
 msgstr "Ausweichverbindung entfernen"
 
-#: app/Services/TransStrings.php:97
+#: app/Services/TransStrings.php:98
 msgid "Close"
 msgstr "Schließen"
 
-#: app/Services/TransStrings.php:99
+#: app/Services/TransStrings.php:100
 msgid "Cloudflare Email API Settings"
 msgstr "API-Einstellungen für Cloudflare Email"
 
-#: app/Services/TransStrings.php:100
+#: app/Services/TransStrings.php:101
 msgid "Community"
 msgstr "Community"
 
-#: app/Services/TransStrings.php:101
+#: app/Services/TransStrings.php:102
 msgid "Confirm"
 msgstr "Bestätigen"
 
-#: app/Services/TransStrings.php:102
+#: app/Services/TransStrings.php:103
+msgid "Connect"
+msgstr "Verbinden"
+
+#: app/Services/TransStrings.php:104
 #, php-format
 msgid "Connect %s"
 msgstr "%s verbinden"
 
-#: app/Services/TransStrings.php:103
+#: app/Services/TransStrings.php:105
 msgid "Connect Discord"
 msgstr "Discord verbinden"
 
-#: app/Services/TransStrings.php:104
+#: app/Services/TransStrings.php:106
 msgid "Connect Pushover"
 msgstr "Pushover verbinden"
 
-#: app/Services/TransStrings.php:105
+#: app/Services/TransStrings.php:107
 msgid "Connected"
 msgstr "Verbunden"
 
-#: app/Services/TransStrings.php:106
+#: app/Services/TransStrings.php:108
 msgid "Connection Details"
 msgstr "Verbindungsdetails"
 
-#: app/Services/TransStrings.php:107
+#: app/Services/TransStrings.php:109
 msgid "Connection deleted."
 msgstr "Verbindung gelöscht."
 
-#: app/Services/TransStrings.php:108
+#: app/Services/TransStrings.php:110
 msgid "Connection needs attention"
 msgstr "Verbindung muss geprüft werden"
 
-#: app/Services/TransStrings.php:109
+#: app/Services/TransStrings.php:111
 msgid "Continue"
 msgstr "Weiter"
 
-#: app/Services/TransStrings.php:110
+#: app/Services/TransStrings.php:112
 msgid "Continue to Slack"
 msgstr "Weiter zu Slack"
 
-#: app/Services/TransStrings.php:111
+#: app/Services/TransStrings.php:113
 msgid "Contributors"
 msgstr "Mitwirkende"
 
-#: app/Services/TransStrings.php:112
+#: app/Services/TransStrings.php:114
 msgid "Could not change that channel. Please try again."
 msgstr "Der Kanal konnte nicht geändert werden. Bitte erneut versuchen."
 
-#: app/Services/TransStrings.php:113
+#: app/Services/TransStrings.php:115
 msgid "Could not deactivate that channel. Please try again."
 msgstr "Der Kanal konnte nicht deaktiviert werden. Bitte erneut versuchen."
 
-#: app/Services/TransStrings.php:114
+#: app/Services/TransStrings.php:116
 msgid "Could not delete this connection. Please try again."
 msgstr "Die Verbindung konnte nicht gelöscht werden. Bitte erneut versuchen."
 
-#: app/Services/TransStrings.php:115
+#: app/Services/TransStrings.php:117
 msgid "Could not load alert settings."
 msgstr "Die Benachrichtigungseinstellungen konnten nicht geladen werden."
 
-#: app/Services/TransStrings.php:116
+#: app/Services/TransStrings.php:118
 msgid "Could not load recent activity."
 msgstr "Die letzten Aktivitäten konnten nicht geladen werden."
 
-#: app/Services/TransStrings.php:117
+#: app/Services/TransStrings.php:119
 msgid "Could not load the notification channels."
 msgstr "Die Benachrichtigungskanäle konnten nicht geladen werden."
 
-#: app/Services/TransStrings.php:118
+#: app/Services/TransStrings.php:120
 msgid "Could not load your connections. Please reload the page."
 msgstr ""
 "Die Verbindungen konnten nicht geladen werden. Bitte die Seite neu laden."
 
-#: app/Services/TransStrings.php:119
+#: app/Services/TransStrings.php:121
 msgid "Could not reach Telegram. Please try again."
 msgstr "Telegram ist nicht erreichbar. Bitte erneut versuchen."
 
-#: app/Services/TransStrings.php:120
+#: app/Services/TransStrings.php:122
 msgid "Could not save. Please try again."
 msgstr "Speichern fehlgeschlagen. Bitte erneut versuchen."
 
-#: app/Services/TransStrings.php:121
+#: app/Services/TransStrings.php:123
 msgid "Create a toSend account"
 msgstr "toSend-Konto anlegen"
 
-#: app/Services/TransStrings.php:122
+#: app/Services/TransStrings.php:124
 msgid ""
 "Created in memory by the sending plugin. It was not stored, so it can't be "
 "resent."
@@ -2711,420 +3107,432 @@ msgstr ""
 "Vom sendenden Plugin im Arbeitsspeicher erzeugt. Der Anhang wurde nicht "
 "gespeichert und lässt sich deshalb nicht erneut senden."
 
-#: app/Services/TransStrings.php:123
+#: app/Services/TransStrings.php:125
 msgid "Dark"
 msgstr "Dunkel"
 
-#: app/Services/TransStrings.php:124
+#: app/Services/TransStrings.php:126
 msgid "Dashboard"
 msgstr "Dashboard"
 
-#: app/Services/TransStrings.php:125
+#: app/Services/TransStrings.php:127
 msgid "Date"
 msgstr "Datum"
 
-#: app/Services/TransStrings.php:126
+#: app/Services/TransStrings.php:128
 msgid "Date range"
 msgstr "Zeitraum"
 
-#: app/Services/TransStrings.php:127
+#: app/Services/TransStrings.php:129
 msgid "Deactivate"
 msgstr "Deaktivieren"
 
-#: app/Services/TransStrings.php:128
+#: app/Services/TransStrings.php:130
 msgid "Default"
 msgstr "Standard"
 
-#: app/Services/TransStrings.php:129
+#: app/Services/TransStrings.php:131
 msgid "Default connection updated."
 msgstr "Standardverbindung aktualisiert."
 
-#: app/Services/TransStrings.php:130
+#: app/Services/TransStrings.php:132
 msgid "Define a constant. The key never enters the database."
 msgstr "Als Konstante definieren. Der Schlüssel gelangt nie in die Datenbank."
 
-#: app/Services/TransStrings.php:131
+#: app/Services/TransStrings.php:133
 msgid "Delete"
 msgstr "Löschen"
 
-#: app/Services/TransStrings.php:132
+#: app/Services/TransStrings.php:134
 msgid "Delete All Logs"
 msgstr "Alle Protokolle löschen"
 
-#: app/Services/TransStrings.php:133
+#: app/Services/TransStrings.php:135
 msgid "Delete Logs"
 msgstr "Protokolle löschen"
 
-#: app/Services/TransStrings.php:134
+#: app/Services/TransStrings.php:136
 msgid "Delete Selected"
 msgstr "Auswahl löschen"
 
-#: app/Services/TransStrings.php:135
+#: app/Services/TransStrings.php:137
 msgid "Delete every logged email? This cannot be undone."
 msgstr ""
 "Alle protokollierten E-Mails löschen? Das lässt sich nicht rückgängig "
 "machen."
 
-#: app/Services/TransStrings.php:136
+#: app/Services/TransStrings.php:138
 msgid "Delete this?"
 msgstr "Wirklich löschen?"
 
-#: app/Services/TransStrings.php:137
+#: app/Services/TransStrings.php:139
 msgid "Directory (tenant) ID"
 msgstr "Verzeichnis-ID (Mandant)"
 
-#: app/Services/TransStrings.php:138
+#: app/Services/TransStrings.php:140
 msgid "Disable Encryption for API Key (Not Recommended)"
 msgstr "Verschlüsselung für den API-Schlüssel deaktivieren (nicht empfohlen)"
 
-#: app/Services/TransStrings.php:139
+#: app/Services/TransStrings.php:141
 msgid "Disable Encryption for API Token (Not Recommended)"
 msgstr "Verschlüsselung für das API-Token deaktivieren (nicht empfohlen)"
 
-#: app/Services/TransStrings.php:140
+#: app/Services/TransStrings.php:142
 msgid "Disable Encryption for Application Client Secret (Not Recommended)"
 msgstr ""
 "Verschlüsselung für das Client-Secret der Anwendung deaktivieren (nicht "
 "empfohlen)"
 
-#: app/Services/TransStrings.php:141
+#: app/Services/TransStrings.php:143
 msgid "Disable Encryption for SMTP Password (Not Recommended)"
 msgstr "Verschlüsselung für das SMTP-Passwort deaktivieren (nicht empfohlen)"
 
-#: app/Services/TransStrings.php:142
+#: app/Services/TransStrings.php:144
 msgid "Disable Encryption for Secret Key (Not Recommended)"
 msgstr ""
 "Verschlüsselung für den geheimen Schlüssel deaktivieren (nicht empfohlen)"
 
-#: app/Services/TransStrings.php:143
+#: app/Services/TransStrings.php:145
 msgid "Disconnect"
 msgstr "Trennen"
 
-#: app/Services/TransStrings.php:144
+#: app/Services/TransStrings.php:146
 msgid "Disconnect & Reconnect"
 msgstr "Trennen und neu verbinden"
 
-#: app/Services/TransStrings.php:145
+#: app/Services/TransStrings.php:147
 msgid "Discord Webhook URL"
 msgstr "Discord-Webhook-URL"
 
-#: app/Services/TransStrings.php:146
+#: app/Services/TransStrings.php:148
 msgid "Discord channel: "
 msgstr "Discord-Kanal: "
 
-#: app/Services/TransStrings.php:147
+#: app/Services/TransStrings.php:149
 msgid "Dismiss"
 msgstr "Ausblenden"
 
-#: app/Services/TransStrings.php:148
+#: app/Services/TransStrings.php:150
 msgid "Documentation"
 msgstr "Dokumentation"
 
-#: app/Services/TransStrings.php:149
+#: app/Services/TransStrings.php:151
 msgid "Domain Name"
 msgstr "Domainname"
 
-#: app/Services/TransStrings.php:150
+#: app/Services/TransStrings.php:152
 msgid "Done"
 msgstr "Erledigt"
 
-#: app/Services/TransStrings.php:151
+#: app/Services/TransStrings.php:153
 msgid "EU (api.eu.sendgrid.com)"
 msgstr ""
 
-#: app/Services/TransStrings.php:152
+#: app/Services/TransStrings.php:154
 msgid "EU (app.eu.sparkpost.com)"
 msgstr ""
 
-#: app/Services/TransStrings.php:153
+#: app/Services/TransStrings.php:155
 msgid "EU (eu-api.smtp2go.com)"
 msgstr ""
 
-#: app/Services/TransStrings.php:154
+#: app/Services/TransStrings.php:156
 msgid "Edit"
 msgstr "Bearbeiten"
 
-#: app/Services/TransStrings.php:155
+#: app/Services/TransStrings.php:157
 msgid "Edit Connection"
 msgstr "Verbindung bearbeiten"
 
-#: app/Services/TransStrings.php:156
+#: app/Services/TransStrings.php:158
 msgid "Elastic Email API Settings"
 msgstr "API-Einstellungen für Elastic Email"
 
-#: app/Services/TransStrings.php:157
+#: app/Services/TransStrings.php:159
 msgid "Email Address"
 msgstr "E-Mail-Adresse"
 
-#: app/Services/TransStrings.php:158
+#: app/Services/TransStrings.php:160
 msgid "Email Body"
 msgstr "E-Mail-Inhalt"
 
-#: app/Services/TransStrings.php:159
+#: app/Services/TransStrings.php:161
 msgid "Email Body (sanitized)"
 msgstr "E-Mail-Inhalt (bereinigt)"
 
-#: app/Services/TransStrings.php:160
+#: app/Services/TransStrings.php:162
 msgid "Email Headers"
 msgstr "E-Mail-Header"
 
-#: app/Services/TransStrings.php:161
+#: app/Services/TransStrings.php:163
 msgid "Email Log"
 msgstr "E-Mail-Protokoll"
 
-#: app/Services/TransStrings.php:162
+#: app/Services/TransStrings.php:164
 msgid "Email Logs"
 msgstr "E-Mail-Protokoll"
 
-#: app/Services/TransStrings.php:163
+#: app/Services/TransStrings.php:165
 msgid "Email Marketing Automation and CRM Plugin for WordPress"
 msgstr "E-Mail-Marketing-Automation und CRM-Plugin für WordPress"
 
-#: app/Services/TransStrings.php:164
+#: app/Services/TransStrings.php:166
 msgid "Email Sending Error Notifications"
 msgstr "Benachrichtigungen bei Versandfehlern"
 
-#: app/Services/TransStrings.php:165
+#: app/Services/TransStrings.php:167
 msgid "Email Service"
 msgstr "E-Mail-Anbieter"
 
-#: app/Services/TransStrings.php:166
+#: app/Services/TransStrings.php:168
 msgid "Email Simulation"
 msgstr "E-Mail-Simulation"
 
-#: app/Services/TransStrings.php:167
+#: app/Services/TransStrings.php:169
 msgid "Email Test"
 msgstr "E-Mail-Test"
 
-#: app/Services/TransStrings.php:168
+#: app/Services/TransStrings.php:170
 msgid "Email Type"
 msgstr "E-Mail-Typ"
 
-#: app/Services/TransStrings.php:169
+#: app/Services/TransStrings.php:171
 msgid "Emails failed"
 msgstr "Fehlgeschlagene E-Mails"
 
-#: app/Services/TransStrings.php:170
+#: app/Services/TransStrings.php:172
 msgid "Emails per hour"
 msgstr "E-Mails pro Stunde"
 
-#: app/Services/TransStrings.php:171
+#: app/Services/TransStrings.php:173
 msgid "Emails per minute"
 msgstr "E-Mails pro Minute"
 
-#: app/Services/TransStrings.php:172
+#: app/Services/TransStrings.php:174
 msgid "Emails per second"
 msgstr "E-Mails pro Sekunde"
 
-#: app/Services/TransStrings.php:173
+#: app/Services/TransStrings.php:175
 msgid "Emails sent"
 msgstr "Gesendete E-Mails"
 
-#: app/Services/TransStrings.php:174
+#: app/Services/TransStrings.php:176
 msgid "Enable Email Summary"
 msgstr "E-Mail-Zusammenfassung aktivieren"
 
-#: app/Services/TransStrings.php:175
+#: app/Services/TransStrings.php:177
 msgid "Encryption"
 msgstr "Verschlüsselung"
 
-#: app/Services/TransStrings.php:176
+#: app/Services/TransStrings.php:178
 msgid "End date"
 msgstr "Enddatum"
 
-#: app/Services/TransStrings.php:178
+#: app/Services/TransStrings.php:180
 msgid "Exclude FluentCRM Emails"
 msgstr "FluentCRM-E-Mails ausschließen"
 
-#: app/Services/TransStrings.php:180
+#: app/Services/TransStrings.php:182
 msgid "Failure Alerts"
 msgstr "Fehlerbenachrichtigungen"
 
-#: app/Services/TransStrings.php:181
+#: app/Services/TransStrings.php:183
 msgid "Fallback"
 msgstr "Ausweichverbindung"
 
-#: app/Services/TransStrings.php:182
+#: app/Services/TransStrings.php:184
 msgid "Fallback connection cleared."
 msgstr "Ausweichverbindung entfernt."
 
-#: app/Services/TransStrings.php:183
+#: app/Services/TransStrings.php:185
 msgid "Fallback connection updated."
 msgstr "Ausweichverbindung aktualisiert."
 
-#: app/Services/TransStrings.php:184
+#: app/Services/TransStrings.php:186
 msgid "Fastest Contact Form Builder Plugin for WordPress"
 msgstr ""
 "Das schnellste Plugin zum Erstellen von Kontaktformularen für WordPress"
 
-#: app/Services/TransStrings.php:185
+#: app/Services/TransStrings.php:187
 msgid "File unavailable"
 msgstr "Datei nicht verfügbar"
 
-#: app/Services/TransStrings.php:186
+#: app/Services/TransStrings.php:188
 msgid "Filter"
 msgstr "Filtern"
 
-#: app/Services/TransStrings.php:187
+#: app/Services/TransStrings.php:189
 msgid "Find your sending domain in Mailgun:"
 msgstr "Die Versanddomain steht in Mailgun:"
 
-#: app/Services/TransStrings.php:188
+#: app/Services/TransStrings.php:190
 msgid "FluentSMTP does not store your notification data."
 msgstr "FluentSMTP speichert keine Benachrichtigungsdaten."
 
-#: app/Services/TransStrings.php:189
+#: app/Services/TransStrings.php:191
 msgid "FluentSMTP does not store your notification data. "
 msgstr "FluentSMTP speichert keine Benachrichtigungsdaten. "
 
-#: app/Services/TransStrings.php:190
+#: app/Services/TransStrings.php:192
 msgid "FluentSMTP is built with these open-source libraries:"
 msgstr "FluentSMTP baut auf diesen Open-Source-Bibliotheken auf:"
 
-#: app/Services/TransStrings.php:191
+#: app/Services/TransStrings.php:193
+msgid "For Google Chat or Mattermost, use:"
+msgstr "Für Google Chat oder Mattermost:"
+
+#: app/Services/TransStrings.php:194
 msgid "For your connections"
 msgstr "Passend zu den Verbindungen"
 
-#: app/Services/TransStrings.php:192
+#: app/Services/TransStrings.php:195
 msgid "Force From Email (recommended)"
 msgstr "Absenderadresse erzwingen (empfohlen)"
 
-#: app/Services/TransStrings.php:193
+#: app/Services/TransStrings.php:196
 #: app/views/admin/general_connection_info.php:16
 #: app/views/admin/ses_connection_info.php:42
 #: app/views/admin/tosend_mailer_connection_info.php:56
 msgid "Force Sender Name"
 msgstr "Absendernamen erzwingen"
 
-#: app/Services/TransStrings.php:194
+#: app/Services/TransStrings.php:197
 msgid "Fri"
 msgstr "Fr."
 
-#: app/Services/TransStrings.php:195
+#: app/Services/TransStrings.php:198
 msgid "Friday"
 msgstr "Freitag"
 
-#: app/Services/TransStrings.php:196
+#: app/Services/TransStrings.php:199
 msgid "From"
 msgstr "Von"
 
-#: app/Services/TransStrings.php:197
+#: app/Services/TransStrings.php:200
 msgid "From Email"
 msgstr "Absenderadresse"
 
-#: app/Services/TransStrings.php:198
+#: app/Services/TransStrings.php:201
 msgid "From Name"
 msgstr "Absendername"
 
-#: app/Services/TransStrings.php:199
+#: app/Services/TransStrings.php:202
 msgid "Full Screen"
 msgstr "Vollbild"
 
-#: app/Services/TransStrings.php:200
+#: app/Services/TransStrings.php:203
 msgid "General Settings"
 msgstr "Allgemeine Einstellungen"
 
-#: app/Services/TransStrings.php:201
+#: app/Services/TransStrings.php:204
 msgid "Get API Key."
 msgstr "API-Schlüssel abrufen."
 
-#: app/Services/TransStrings.php:202
+#: app/Services/TransStrings.php:205
 msgid "Get a Domain Name."
 msgstr "Domainnamen abrufen."
 
-#: app/Services/TransStrings.php:203
+#: app/Services/TransStrings.php:206
 msgid "Get an API key:"
 msgstr "API-Schlüssel holen:"
 
-#: app/Services/TransStrings.php:204
+#: app/Services/TransStrings.php:207
 msgid "Get v3 API Key."
 msgstr "v3-API-Schlüssel abrufen."
 
-#: app/Services/TransStrings.php:205
+#: app/Services/TransStrings.php:208
 msgid "Global (api.sendgrid.com)"
 msgstr "Weltweit (api.sendgrid.com)"
 
-#: app/Services/TransStrings.php:206
+#: app/Services/TransStrings.php:209
 msgid "Global (api.smtp2go.com)"
 msgstr "Weltweit (api.smtp2go.com)"
 
-#: app/Services/TransStrings.php:207
+#: app/Services/TransStrings.php:210
 msgid "Gmail / Google Workspace API Settings"
 msgstr "API-Einstellungen für Gmail / Google Workspace"
 
-#: app/Services/TransStrings.php:208
+#: app/Services/TransStrings.php:211
 msgid "Good afternoon"
 msgstr "Guten Tag"
 
-#: app/Services/TransStrings.php:209
+#: app/Services/TransStrings.php:212
 msgid "Good evening"
 msgstr "Guten Abend"
 
-#: app/Services/TransStrings.php:210
+#: app/Services/TransStrings.php:213
 msgid "Good morning"
 msgstr "Guten Morgen"
 
 # offen: Formatbezeichnung, bleibt unverändert
-#: app/Services/TransStrings.php:211
+#: app/Services/TransStrings.php:214
 msgid "HTML"
 msgstr ""
 
-#: app/Services/TransStrings.php:212
+#: app/Services/TransStrings.php:215
 msgid "Here's how your site's email sending is doing."
 msgstr "So läuft der E-Mail-Versand der Website."
 
-#: app/Services/TransStrings.php:213
+#: app/Services/TransStrings.php:216
 msgid ""
 "How long a logged email is kept before FluentSMTP deletes it automatically."
 msgstr ""
 "Wie lange eine protokollierte E-Mail aufbewahrt wird, bevor FluentSMTP sie "
 "automatisch löscht."
 
-#: app/Services/TransStrings.php:214
+#: app/Services/TransStrings.php:217
+msgid "How to create a Slack webhook"
+msgstr "So entsteht ein Slack-Webhook"
+
+#: app/Services/TransStrings.php:218
+msgid "How to create a Teams webhook"
+msgstr "So entsteht ein Teams-Webhook"
+
+#: app/Services/TransStrings.php:219
 msgid "I have sent the code"
 msgstr "Ich habe den Code gesendet"
 
-#: app/Services/TransStrings.php:215
+#: app/Services/TransStrings.php:220
 msgid "If you find an issue or have a suggestion please "
 msgstr "Fehler gefunden oder einen Vorschlag? Dann bitte "
 
-#: app/Services/TransStrings.php:216
+#: app/Services/TransStrings.php:221
 msgid "If you have a minute, please "
 msgstr "Eine Minute Zeit? Dann bitte "
 
-#: app/Services/TransStrings.php:217
+#: app/Services/TransStrings.php:222
 msgid "In the database"
 msgstr "In der Datenbank"
 
-#: app/Services/TransStrings.php:218
+#: app/Services/TransStrings.php:223
 msgid "In wp-config.php"
 msgstr "In der wp-config.php"
 
-#: app/Services/TransStrings.php:219
+#: app/Services/TransStrings.php:224
 msgid "Install Fluent Forms (Free)"
 msgstr "Fluent Forms installieren (kostenlos)"
 
-#: app/Services/TransStrings.php:220
+#: app/Services/TransStrings.php:225
 msgid "Install FluentCRM (Free)"
 msgstr "FluentCRM installieren (kostenlos)"
 
-#: app/Services/TransStrings.php:221
+#: app/Services/TransStrings.php:226
 msgid "Install Ninja Tables (Free)"
 msgstr "Ninja Tables installieren (kostenlos)"
 
-#: app/Services/TransStrings.php:222
+#: app/Services/TransStrings.php:227
 msgid "Installing..."
 msgstr "Wird installiert …"
 
-#: app/Services/TransStrings.php:223
+#: app/Services/TransStrings.php:228
 msgid "Join FluentCRM Facebook Community"
 msgstr "Der FluentCRM-Community auf Facebook beitreten"
 
-#: app/Services/TransStrings.php:224
+#: app/Services/TransStrings.php:229
 msgid "Join FluentForms Facebook Community"
 msgstr "Der FluentForms-Community auf Facebook beitreten"
 
-#: app/Services/TransStrings.php:225
+#: app/Services/TransStrings.php:230
 msgid ""
 "Keep a record of every email this site sends, so you can review, search and "
 "resend it."
@@ -3132,7 +3540,7 @@ msgstr ""
 "Jede E-Mail, die diese Website sendet, wird protokolliert und lässt sich "
 "ansehen, durchsuchen und erneut senden."
 
-#: app/Services/TransStrings.php:226
+#: app/Services/TransStrings.php:231
 msgid ""
 "Keep campaign and automation emails sent by FluentCRM out of this log. "
 "FluentCRM keeps its own record of them."
@@ -3140,27 +3548,27 @@ msgstr ""
 "Kampagnen- und Automations-E-Mails von FluentCRM nicht in dieses Protokoll "
 "aufnehmen. FluentCRM protokolliert sie selbst."
 
-#: app/Services/TransStrings.php:227
+#: app/Services/TransStrings.php:232
 msgid "Kept for"
 msgstr "Aufbewahrungsdauer"
 
-#: app/Services/TransStrings.php:228
+#: app/Services/TransStrings.php:233
 msgid "Last 30 Days"
 msgstr "Letzte 30 Tage"
 
-#: app/Services/TransStrings.php:230
+#: app/Services/TransStrings.php:235
 msgid "Last 90 Days"
 msgstr "Letzte 90 Tage"
 
-#: app/Services/TransStrings.php:231
+#: app/Services/TransStrings.php:236
 msgid "Last Step"
 msgstr "Letzter Schritt"
 
-#: app/Services/TransStrings.php:232
+#: app/Services/TransStrings.php:237
 msgid "Leave a review on WordPress.org"
 msgstr "Bewertung auf WordPress.org abgeben"
 
-#: app/Services/TransStrings.php:233
+#: app/Services/TransStrings.php:238
 msgid ""
 "Leave empty unless your Entra app registration is single-tenant. Paste the "
 "Directory (tenant) ID from the app overview page, or a verified domain such "
@@ -3177,51 +3585,51 @@ msgstr ""
 "richtig, wenn die App-Registrierung nur persönliche Microsoft-Konten wie "
 "outlook.com oder hotmail.com zulässt."
 
-#: app/Services/TransStrings.php:234
+#: app/Services/TransStrings.php:239
 msgid "Less"
 msgstr "Weniger"
 
-#: app/Services/TransStrings.php:235
+#: app/Services/TransStrings.php:240
 msgid "Light"
 msgstr "Hell"
 
-#: app/Services/TransStrings.php:236
+#: app/Services/TransStrings.php:241
 msgid "Line chart"
 msgstr "Liniendiagramm"
 
-#: app/Services/TransStrings.php:237
+#: app/Services/TransStrings.php:242
 msgid "Loading connection details..."
 msgstr "Verbindungsdetails werden geladen …"
 
-#: app/Services/TransStrings.php:238
+#: app/Services/TransStrings.php:243
 msgid "Log Emails"
 msgstr "E-Mails protokollieren"
 
-#: app/Services/TransStrings.php:239
+#: app/Services/TransStrings.php:244
 msgid "Logging"
 msgstr "Protokollierung"
 
-#: app/Services/TransStrings.php:240
+#: app/Services/TransStrings.php:245
 msgid "Mailgun API Settings"
 msgstr "API-Einstellungen für Mailgun"
 
-#: app/Services/TransStrings.php:241
+#: app/Services/TransStrings.php:246
 msgid "Manage"
 msgstr "Verwalten"
 
-#: app/Services/TransStrings.php:242
+#: app/Services/TransStrings.php:247
 msgid "Manage Additional Senders"
 msgstr "Weitere Absender verwalten"
 
-#: app/Services/TransStrings.php:243
+#: app/Services/TransStrings.php:248
 msgid "Manage additional sender addresses"
 msgstr "Weitere Absenderadressen verwalten"
 
-#: app/Services/TransStrings.php:244
+#: app/Services/TransStrings.php:249
 msgid "Marketing"
 msgstr "Marketing"
 
-#: app/Services/TransStrings.php:245
+#: app/Services/TransStrings.php:250
 msgid ""
 "Marketing emails get an unsubscribe link from Elastic Email, and every "
 "recipient, CC and BCC included, gets a copy of their own. Emails with their "
@@ -3233,75 +3641,79 @@ msgstr ""
 " List-Unsubscribe-Header, etwa Newsletter, werden immer als Marketing "
 "gesendet."
 
-#: app/Services/TransStrings.php:246
+#: app/Services/TransStrings.php:251
 msgid "Maximum sending speed on this connection"
 msgstr "Höchste Versandgeschwindigkeit dieser Verbindung"
 
-#: app/Services/TransStrings.php:247
+#: app/Services/TransStrings.php:252
 msgid "Meet "
 msgstr "Das ist "
 
-#: app/Services/TransStrings.php:248
+#: app/Services/TransStrings.php:253
 msgid "Menu"
 msgstr "Menü"
 
-#: app/Services/TransStrings.php:249
+#: app/Services/TransStrings.php:254
 msgid "Message Stream"
 msgstr "Message Stream"
 
-#: app/Services/TransStrings.php:250
+#: app/Services/TransStrings.php:255
 msgid "Mon"
 msgstr "Mo."
 
-#: app/Services/TransStrings.php:251
+#: app/Services/TransStrings.php:256
 msgid "Monday"
 msgstr "Montag"
 
-#: app/Services/TransStrings.php:252
+#: app/Services/TransStrings.php:257
 msgid "More"
 msgstr "Mehr"
 
-#: app/Services/TransStrings.php:253
+#: app/Services/TransStrings.php:258
 msgid "My account email"
 msgstr "E-Mail-Adresse meines Kontos"
 
-#: app/Services/TransStrings.php:254
+#: app/Services/TransStrings.php:259
 msgid "Needs re-authentication"
 msgstr "Erneute Authentifizierung nötig"
 
-#: app/Services/TransStrings.php:255
+#: app/Services/TransStrings.php:260
 msgid "New email address, e.g. sender@"
 msgstr "Neue E-Mail-Adresse, z. B. absender@"
 
-#: app/Services/TransStrings.php:256
+#: app/Services/TransStrings.php:261
 msgid "New to toSend?"
 msgstr "Neu bei toSend?"
 
-#: app/Services/TransStrings.php:257
+#: app/Services/TransStrings.php:262
 msgid "Next"
 msgstr "Weiter"
 
-#: app/Services/TransStrings.php:258
+#: app/Services/TransStrings.php:263
+msgid "Next Automatic Retry"
+msgstr "Nächster automatischer Versuch"
+
+#: app/Services/TransStrings.php:264
 msgid "No"
 msgstr "Nein"
 
-#: app/Services/TransStrings.php:259
+#: app/Services/TransStrings.php:265
 msgid "No card needed to start"
 msgstr "Zum Start keine Kreditkarte nötig"
 
-#: app/Services/TransStrings.php:260
+#: app/Services/TransStrings.php:266
 msgid "No documentation matched that."
 msgstr "Dazu passt keine Dokumentation."
 
-#: app/Services/TransStrings.php:261
+#: app/Services/TransStrings.php:267
 msgid "No emails in this range."
 msgstr "Keine E-Mails in diesem Zeitraum."
 
-#: app/Services/TransStrings.php:262
+#: app/Services/TransStrings.php:268
 msgid "No emails were sent in this date range."
 msgstr "In diesem Zeitraum wurden keine E-Mails gesendet."
 
-#: app/Services/TransStrings.php:263
+#: app/Services/TransStrings.php:269
 msgid ""
 "No verified sending domain was found on this connection, so there are no "
 "additional senders to add yet. Verify a domain with your email provider "
@@ -3311,39 +3723,39 @@ msgstr ""
 "lassen sich noch keine weiteren Absender hinzufügen. Zuerst eine Domain beim"
 " E-Mail-Anbieter verifizieren."
 
-#: app/Services/TransStrings.php:264
+#: app/Services/TransStrings.php:270
 msgid "None"
 msgstr "Keine"
 
-#: app/Services/TransStrings.php:265
+#: app/Services/TransStrings.php:271
 msgid "Not checked yet"
 msgstr "Noch nicht geprüft"
 
-#: app/Services/TransStrings.php:266
+#: app/Services/TransStrings.php:272
 msgid "Not connected"
 msgstr "Nicht verbunden"
 
-#: app/Services/TransStrings.php:267
+#: app/Services/TransStrings.php:273
 msgid "Not stored"
 msgstr "Nicht gespeichert"
 
-#: app/Services/TransStrings.php:268
+#: app/Services/TransStrings.php:274
 msgid "Notifications"
 msgstr "Benachrichtigungen"
 
-#: app/Services/TransStrings.php:269
+#: app/Services/TransStrings.php:275
 msgid "Notify on failure"
 msgstr "Bei Fehlern benachrichtigen"
 
-#: app/Services/TransStrings.php:270
+#: app/Services/TransStrings.php:276
 msgid "Off"
 msgstr "Aus"
 
-#: app/Services/TransStrings.php:271
+#: app/Services/TransStrings.php:277
 msgid "On"
 msgstr "An"
 
-#: app/Services/TransStrings.php:272
+#: app/Services/TransStrings.php:278
 msgid ""
 "One of the selected emails has attachments that can't be included. It will "
 "be resent without them."
@@ -3351,11 +3763,11 @@ msgstr ""
 "Eine der ausgewählten E-Mails hat Anhänge, die sich nicht beifügen lassen. "
 "Diese E-Mail wird ohne die Anhänge erneut gesendet."
 
-#: app/Services/TransStrings.php:273
+#: app/Services/TransStrings.php:279
 msgid "Optional"
 msgstr "Optional"
 
-#: app/Services/TransStrings.php:274
+#: app/Services/TransStrings.php:280
 msgid ""
 "Optional: send us non-sensitive details about this install, to help us "
 "improve the integrations."
@@ -3363,19 +3775,19 @@ msgstr ""
 "Optional: unkritische Angaben zu dieser Installation an uns senden, damit "
 "wir die Integrationen verbessern können."
 
-#: app/Services/TransStrings.php:275
+#: app/Services/TransStrings.php:281
 msgid "Or choose another service"
 msgstr "Oder einen anderen Dienst wählen"
 
-#: app/Services/TransStrings.php:276
+#: app/Services/TransStrings.php:282
 msgid "Original recipient(s)"
 msgstr "Ursprüngliche Empfänger"
 
-#: app/Services/TransStrings.php:277
+#: app/Services/TransStrings.php:283
 msgid "Outlook / Office365 API Settings"
 msgstr "API-Einstellungen für Outlook / Office365"
 
-#: app/Services/TransStrings.php:278
+#: app/Services/TransStrings.php:284
 msgid ""
 "Outlook / Office365 is connected and nothing else is needed here. To "
 "authenticate again, "
@@ -3383,23 +3795,23 @@ msgstr ""
 "Outlook / Office365 ist verbunden, hier ist nichts weiter zu tun. Für eine "
 "erneute Authentifizierung "
 
-#: app/Services/TransStrings.php:279
+#: app/Services/TransStrings.php:285
 msgid "Paste it below. Encrypted with your WordPress SALT keys."
 msgstr "Unten einfügen. Verschlüsselt mit den SALT-Schlüsseln von WordPress."
 
-#: app/Services/TransStrings.php:280
+#: app/Services/TransStrings.php:286
 msgid "Pending"
 msgstr "Ausstehend"
 
-#: app/Services/TransStrings.php:281
+#: app/Services/TransStrings.php:287
 msgid "Pepipost API Settings"
 msgstr "API-Einstellungen für Pepipost"
 
-#: app/Services/TransStrings.php:282
-msgid "Pick an address, or type one"
-msgstr "Adresse auswählen oder eingeben"
+#: app/Services/TransStrings.php:288
+msgid "Pick an address"
+msgstr "Adresse auswählen"
 
-#: app/Services/TransStrings.php:283
+#: app/Services/TransStrings.php:289
 msgid ""
 "Pick the region your SparkPost account was created in. US and EU are "
 "separate accounts, and an EU API key works only with EU."
@@ -3407,241 +3819,267 @@ msgstr ""
 "Die Region wählen, in der das SparkPost-Konto angelegt wurde. US und EU sind"
 " getrennte Konten, ein EU-API-Schlüssel funktioniert nur mit EU."
 
-#: app/Services/TransStrings.php:284
+#: app/Services/TransStrings.php:290
 msgid "Pin copied to clipboard"
 msgstr "PIN in die Zwischenablage kopiert"
 
-#: app/Services/TransStrings.php:285
+#: app/Services/TransStrings.php:291
+msgid "Placeholders:"
+msgstr "Platzhalter:"
+
+#: app/Services/TransStrings.php:292
 msgid "Plain Text Alternative (beta)"
 msgstr "Nur-Text-Alternative (Beta)"
 
-#: app/Services/TransStrings.php:286
+#: app/Services/TransStrings.php:293
 msgid "Please enter a valid email address."
 msgstr "Bitte eine gültige E-Mail-Adresse eingeben."
 
-#: app/Services/TransStrings.php:287
+#: app/Services/TransStrings.php:294
 msgid "Please enter an email address."
 msgstr "Bitte eine E-Mail-Adresse eingeben."
 
-#: app/Services/TransStrings.php:288
+#: app/Services/TransStrings.php:295
 msgid "Postmark API Settings"
 msgstr "API-Einstellungen für Postmark"
 
-#: app/Services/TransStrings.php:289
+#: app/Services/TransStrings.php:296
 msgid "Postmark Server."
 msgstr "Postmark-Server."
 
-#: app/Services/TransStrings.php:290
+#: app/Services/TransStrings.php:297
 msgid "Prev"
 msgstr "Zurück"
 
-#: app/Services/TransStrings.php:291
+#: app/Services/TransStrings.php:298
 msgid "Private API Key"
 msgstr "Privater API-Schlüssel"
 
-#: app/Services/TransStrings.php:292
+#: app/Services/TransStrings.php:299
 msgid "Pushover API Token"
 msgstr "Pushover-API-Token"
 
-#: app/Services/TransStrings.php:293
+#: app/Services/TransStrings.php:300
 msgid "Pushover User Key"
 msgstr "Pushover-Benutzerschlüssel"
 
-#: app/Services/TransStrings.php:295
+#: app/Services/TransStrings.php:302
 msgid "Read the full guide"
 msgstr "Vollständige Anleitung lesen"
 
-#: app/Services/TransStrings.php:296
+#: app/Services/TransStrings.php:303
 msgid "Recent Activity"
 msgstr "Letzte Aktivitäten"
 
-#: app/Services/TransStrings.php:297
+#: app/Services/TransStrings.php:304
 msgid "Recommended"
 msgstr "Empfohlen"
 
-#: app/Services/TransStrings.php:298
+#: app/Services/TransStrings.php:305
 msgid "Recommended Plugin"
 msgstr "Empfohlenes Plugin"
 
-#: app/Services/TransStrings.php:299
+#: app/Services/TransStrings.php:306
 msgid "Recommended provider"
 msgstr "Empfohlener Anbieter"
 
-#: app/Services/TransStrings.php:300
+#: app/Services/TransStrings.php:307
 msgid "Refresh"
 msgstr "Aktualisieren"
 
-#: app/Services/TransStrings.php:301
+#: app/Services/TransStrings.php:308
 msgid "Region "
 msgstr "Region "
 
-#: app/Services/TransStrings.php:302
+#: app/Services/TransStrings.php:309
 msgid "Remove"
 msgstr "Entfernen"
 
-#: app/Services/TransStrings.php:303
+#: app/Services/TransStrings.php:310
 msgid "Replace"
 msgstr "Ersetzen"
 
-#: app/Services/TransStrings.php:304
+#: app/Services/TransStrings.php:311
+msgid "Request body (JSON)"
+msgstr "Inhalt der Anfrage (JSON)"
+
+#: app/Services/TransStrings.php:312
 msgid "Resend"
 msgstr "Erneut senden"
 
-#: app/Services/TransStrings.php:305
+#: app/Services/TransStrings.php:313
 msgid "Resend Email"
 msgstr "E-Mail erneut senden"
 
-#: app/Services/TransStrings.php:306
+#: app/Services/TransStrings.php:314
 msgid "Resend History"
 msgstr "Verlauf des erneuten Sendens"
 
-#: app/Services/TransStrings.php:307
+#: app/Services/TransStrings.php:315
 msgid "Resend Selected"
 msgstr "Auswahl erneut senden"
 
-#: app/Services/TransStrings.php:308
+#: app/Services/TransStrings.php:316
 msgid "Resend without some attachments?"
 msgstr "Ohne einige Anhänge erneut senden?"
 
-#: app/Services/TransStrings.php:309
+#: app/Services/TransStrings.php:317
 msgid "Resend without them"
 msgstr "Ohne diese Anhänge erneut senden"
 
-#: app/Services/TransStrings.php:310
+#: app/Services/TransStrings.php:318
 msgid "Resent"
 msgstr "Erneut gesendet"
 
-#: app/Services/TransStrings.php:311
+#: app/Services/TransStrings.php:319
 msgid "Retry"
 msgstr "Erneut versuchen"
 
-#: app/Services/TransStrings.php:312
+#: app/Services/TransStrings.php:320
+msgid "Retry Failed Emails"
+msgstr "Fehlgeschlagene E-Mails erneut senden"
+
+#: app/Services/TransStrings.php:321
 msgid "SMTP Host"
 msgstr "SMTP-Host"
 
-#: app/Services/TransStrings.php:313
+#: app/Services/TransStrings.php:322
 msgid "SMTP Password"
 msgstr "SMTP-Passwort"
 
-#: app/Services/TransStrings.php:314
+#: app/Services/TransStrings.php:323
 msgid "SMTP Port"
 msgstr "SMTP-Port"
 
-#: app/Services/TransStrings.php:315
+#: app/Services/TransStrings.php:324
 msgid "SMTP Server Settings"
 msgstr "SMTP-Servereinstellungen"
 
-#: app/Services/TransStrings.php:316
+#: app/Services/TransStrings.php:325
 msgid "SMTP Username"
 msgstr "SMTP-Benutzername"
 
-#: app/Services/TransStrings.php:317
+#: app/Services/TransStrings.php:326
 msgid "SMTP2GO API Settings"
 msgstr "API-Einstellungen für SMTP2GO"
 
 # offen: Protokollbezeichnung, bleibt unverändert
-#: app/Services/TransStrings.php:318
+#: app/Services/TransStrings.php:327
 msgid "SSL"
 msgstr ""
 
-#: app/Services/TransStrings.php:319
+#: app/Services/TransStrings.php:328
 msgid "Sat"
 msgstr "Sa."
 
-#: app/Services/TransStrings.php:320
+#: app/Services/TransStrings.php:329
 msgid "Saturday"
 msgstr "Samstag"
 
-#: app/Services/TransStrings.php:321
+#: app/Services/TransStrings.php:330
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+
+#: app/Services/TransStrings.php:331
 msgid "Save Connection Settings"
 msgstr "Verbindungseinstellungen speichern"
 
-#: app/Services/TransStrings.php:322
+#: app/Services/TransStrings.php:332
 msgid "Save Settings"
 msgstr "Einstellungen speichern"
 
-#: app/Services/TransStrings.php:323
+#: app/Services/TransStrings.php:333
+msgid "Save your changes first. The test uses the saved settings."
+msgstr ""
+"Zuerst die Änderungen speichern. Der Test verwendet die gespeicherten "
+"Einstellungen."
+
+#: app/Services/TransStrings.php:334
+msgid "Saved. Leave empty to keep it."
+msgstr "Gespeichert. Leer lassen, um den Wert zu behalten."
+
+#: app/Services/TransStrings.php:335
 msgid "Search"
 msgstr "Suchen"
 
-#: app/Services/TransStrings.php:324
+#: app/Services/TransStrings.php:336
 msgid "Search Results for"
 msgstr "Suchergebnisse für"
 
-#: app/Services/TransStrings.php:325
+#: app/Services/TransStrings.php:337
 msgid "Search logs"
 msgstr "Protokoll durchsuchen"
 
-#: app/Services/TransStrings.php:326
+#: app/Services/TransStrings.php:338
 msgid "Search the documentation"
 msgstr "Dokumentation durchsuchen"
 
-#: app/Services/TransStrings.php:327
+#: app/Services/TransStrings.php:339
 msgid "Secret Key"
 msgstr "Geheimer Schlüssel"
 
-#: app/Services/TransStrings.php:329
+#: app/Services/TransStrings.php:341
 msgid "Select Region"
 msgstr "Region auswählen"
 
-#: app/Services/TransStrings.php:330
+#: app/Services/TransStrings.php:342
 msgid "Send Another Test"
 msgstr "Weiteren Test senden"
 
-#: app/Services/TransStrings.php:331
+#: app/Services/TransStrings.php:343
 msgid "Send On"
 msgstr "Versandtage"
 
-#: app/Services/TransStrings.php:332
+#: app/Services/TransStrings.php:344
 msgid "Send Test Email"
 msgstr "Test-E-Mail senden"
 
-#: app/Services/TransStrings.php:333
+#: app/Services/TransStrings.php:345
 msgid "Send Test Message"
 msgstr "Testnachricht senden"
 
-#: app/Services/TransStrings.php:334
+#: app/Services/TransStrings.php:346
 msgid "Send To"
 msgstr "Senden an"
 
-#: app/Services/TransStrings.php:335
+#: app/Services/TransStrings.php:347
 msgid "Send a test email to confirm the connection works."
 msgstr ""
 "Eine Test-E-Mail senden, um zu prüfen, ob die Verbindung funktioniert."
 
-#: app/Services/TransStrings.php:336
+#: app/Services/TransStrings.php:348
 msgid "Send the test as HTML. Turn this off to send plain text."
 msgstr "Test als HTML senden. Ausgeschaltet geht er als Nur-Text hinaus."
 
-#: app/Services/TransStrings.php:337
+#: app/Services/TransStrings.php:349
 msgid "Send this email to:"
 msgstr "Diese E-Mail senden an:"
 
-#: app/Services/TransStrings.php:338
+#: app/Services/TransStrings.php:350
 msgid "SendGrid API Settings"
 msgstr "API-Einstellungen für SendGrid"
 
-#: app/Services/TransStrings.php:339
+#: app/Services/TransStrings.php:351
 msgid "Sender Settings"
 msgstr "Absendereinstellungen"
 
-#: app/Services/TransStrings.php:340
+#: app/Services/TransStrings.php:352
 msgid "Sendinblue API Settings"
 msgstr "API-Einstellungen für Sendinblue"
 
-#: app/Services/TransStrings.php:341
+#: app/Services/TransStrings.php:353
 msgid "Sending Stats"
 msgstr "Versandstatistik"
 
-#: app/Services/TransStrings.php:342
+#: app/Services/TransStrings.php:354
 msgid "Sending by time of day"
 msgstr "Versand nach Tageszeit"
 
-#: app/Services/TransStrings.php:344
+#: app/Services/TransStrings.php:356
 msgid "Sent without some attachments"
 msgstr "Ohne einige Anhänge gesendet"
 
-#: app/Services/TransStrings.php:345
+#: app/Services/TransStrings.php:357
 msgid ""
 "Separate multiple addresses with commas. Use {site_admin} for the site admin"
 " address."
@@ -3649,136 +4087,136 @@ msgstr ""
 "Mehrere Adressen durch Kommas trennen. {site_admin} steht für die Adresse "
 "des Website-Administrators."
 
-#: app/Services/TransStrings.php:346
+#: app/Services/TransStrings.php:358
 msgid "Separate multiple email addresses with commas."
 msgstr "Mehrere E-Mail-Adressen durch Kommas trennen."
 
-#: app/Services/TransStrings.php:347
+#: app/Services/TransStrings.php:359
 msgid "Server Response"
 msgstr "Serverantwort"
 
-#: app/Services/TransStrings.php:348
+#: app/Services/TransStrings.php:360
 msgid "Set Up"
 msgstr "Einrichten"
 
-#: app/Services/TransStrings.php:349
+#: app/Services/TransStrings.php:361
 msgid "Set as Default"
 msgstr "Als Standard festlegen"
 
-#: app/Services/TransStrings.php:350
+#: app/Services/TransStrings.php:362
 msgid "Set as Fallback"
 msgstr "Als Ausweichverbindung festlegen"
 
-#: app/Services/TransStrings.php:351
+#: app/Services/TransStrings.php:363
 msgid "Set the return-path to match the From Email"
 msgstr "Return-Path auf die Absenderadresse setzen"
 
-#: app/Services/TransStrings.php:353
+#: app/Services/TransStrings.php:365
 msgid "Simulated"
 msgstr "Simuliert"
 
-#: app/Services/TransStrings.php:354
+#: app/Services/TransStrings.php:366
 msgid "Simulation is turned on by "
 msgstr "Die Simulation ist über "
 
-#: app/Services/TransStrings.php:355
+#: app/Services/TransStrings.php:367
 msgid "Skip"
 msgstr "Überspringen"
 
-#: app/Services/TransStrings.php:356
+#: app/Services/TransStrings.php:368
 msgid "Slack channel: "
 msgstr "Slack-Kanal: "
 
-#: app/Services/TransStrings.php:357
+#: app/Services/TransStrings.php:369
 msgid "Some attachments can't be included"
 msgstr "Einige Anhänge lassen sich nicht beifügen"
 
-#: app/Services/TransStrings.php:358
+#: app/Services/TransStrings.php:370
 msgid "SparkPost API Settings"
 msgstr "API-Einstellungen für SparkPost"
 
-#: app/Services/TransStrings.php:359
+#: app/Services/TransStrings.php:371
 msgid "Start date"
 msgstr "Startdatum"
 
-#: app/Services/TransStrings.php:360
+#: app/Services/TransStrings.php:372
 msgid "Status"
 msgstr "Status"
 
-#: app/Services/TransStrings.php:361
+#: app/Services/TransStrings.php:373
 msgid "Store in Database"
 msgstr "In der Datenbank speichern"
 
-#: app/Services/TransStrings.php:362
+#: app/Services/TransStrings.php:374
 msgid "Store in wp-config.php"
 msgstr "In der wp-config.php speichern"
 
-#: app/Services/TransStrings.php:363
+#: app/Services/TransStrings.php:375
 msgid ""
 "Store without encryption (only if a security plugin rotates your SALT keys)"
 msgstr ""
 "Ohne Verschlüsselung speichern (nur, wenn ein Sicherheits-Plugin die SALT-"
 "Schlüssel wechselt)"
 
-#: app/Services/TransStrings.php:364 app/views/admin/digest_email.php:114
+#: app/Services/TransStrings.php:376 app/views/admin/digest_email.php:114
 #: app/views/admin/digest_email.php:164
 msgid "Subject"
 msgstr "Betreff"
 
-#: app/Services/TransStrings.php:365
+#: app/Services/TransStrings.php:377
 msgid "Subscribe To Updates"
 msgstr "Updates abonnieren"
 
-#: app/Services/TransStrings.php:366
+#: app/Services/TransStrings.php:378
 msgid "Summary Email"
 msgstr "E-Mail-Zusammenfassung"
 
-#: app/Services/TransStrings.php:367
+#: app/Services/TransStrings.php:379
 msgid "Sun"
 msgstr "So."
 
-#: app/Services/TransStrings.php:368
+#: app/Services/TransStrings.php:380
 msgid "Sunday"
 msgstr "Sonntag"
 
-#: app/Services/TransStrings.php:369
+#: app/Services/TransStrings.php:381
 msgid "System"
 msgstr "System"
 
 # offen: Protokollbezeichnung, bleibt unverändert
-#: app/Services/TransStrings.php:370
+#: app/Services/TransStrings.php:382
 msgid "TLS"
 msgstr ""
 
-#: app/Services/TransStrings.php:371
+#: app/Services/TransStrings.php:383
 msgid "Telegram connection status: "
 msgstr "Telegram-Verbindungsstatus: "
 
-#: app/Services/TransStrings.php:372
+#: app/Services/TransStrings.php:384
 msgid "Telegram username: "
 msgstr "Telegram-Benutzername: "
 
-#: app/Services/TransStrings.php:373
+#: app/Services/TransStrings.php:385
 msgid "Test email sent"
 msgstr "Test-E-Mail gesendet"
 
-#: app/Services/TransStrings.php:374
+#: app/Services/TransStrings.php:386
 msgid "That address is already in the list."
 msgstr "Diese Adresse steht bereits in der Liste."
 
-#: app/Services/TransStrings.php:375
+#: app/Services/TransStrings.php:387
 msgid "The Best Data Table Plugin for WordPress"
 msgstr "Das beste Tabellen-Plugin für WordPress"
 
-#: app/Services/TransStrings.php:376
+#: app/Services/TransStrings.php:388
 msgid "The email address must match the domain: "
 msgstr "Die E-Mail-Adresse muss zu dieser Domain gehören: "
 
-#: app/Services/TransStrings.php:377
+#: app/Services/TransStrings.php:389
 msgid "The email will be resent without them."
 msgstr "Die E-Mail wird ohne diese Anhänge erneut gesendet."
 
-#: app/Services/TransStrings.php:378
+#: app/Services/TransStrings.php:390
 msgid ""
 "The file no longer exists on the server or can't be read, so it can't be "
 "resent."
@@ -3786,20 +4224,20 @@ msgstr ""
 "Die Datei existiert nicht mehr auf dem Server oder ist nicht lesbar und "
 "lässt sich deshalb nicht erneut senden."
 
-#: app/Services/TransStrings.php:379
+#: app/Services/TransStrings.php:391
 msgid "The guides for the services this site sends through."
 msgstr "Die Anleitungen zu den Diensten, über die diese Website sendet."
 
-#: app/Services/TransStrings.php:380
+#: app/Services/TransStrings.php:392
 #, php-format
 msgid "Theme: %s"
 msgstr "Farbschema: %s"
 
-#: app/Services/TransStrings.php:381
+#: app/Services/TransStrings.php:393
 msgid "Then $5 a month, 12,500 emails included"
 msgstr "Danach 5 $ im Monat, 12.500 E-Mails inklusive"
 
-#: app/Services/TransStrings.php:382
+#: app/Services/TransStrings.php:394
 #, php-format
 msgid ""
 "These attachments can't be included and the email will go out without them: "
@@ -3808,60 +4246,60 @@ msgstr ""
 "Diese Anhänge lassen sich nicht beifügen, die E-Mail wird ohne sie gesendet:"
 " %s"
 
-#: app/Services/TransStrings.php:383
+#: app/Services/TransStrings.php:395
 msgid "This email is already in the list."
 msgstr "Diese E-Mail-Adresse steht bereits in der Liste."
 
-#: app/Services/TransStrings.php:384
+#: app/Services/TransStrings.php:396
 msgid "This email is already the primary sender."
 msgstr "Diese E-Mail-Adresse ist bereits der Hauptabsender."
 
-#: app/Services/TransStrings.php:385
+#: app/Services/TransStrings.php:397
 msgid "Thu"
 msgstr "Do."
 
-#: app/Services/TransStrings.php:386
+#: app/Services/TransStrings.php:398
 msgid "Thursday"
 msgstr "Donnerstag"
 
-#: app/Services/TransStrings.php:387
+#: app/Services/TransStrings.php:399
 msgid "Time to Send"
 msgstr "Versanddauer"
 
-#: app/Services/TransStrings.php:388
+#: app/Services/TransStrings.php:400
 msgid "Times Resent"
 msgstr "Erneut gesendet"
 
-#: app/Services/TransStrings.php:389
+#: app/Services/TransStrings.php:401
 msgid "To"
 msgstr "An"
 
-#: app/Services/TransStrings.php:391
+#: app/Services/TransStrings.php:403
 #, php-format
 msgid "Total %s"
 msgstr "Insgesamt %s"
 
-#: app/Services/TransStrings.php:392
+#: app/Services/TransStrings.php:404
 msgid "Track Links"
 msgstr "Linkklicks erfassen"
 
-#: app/Services/TransStrings.php:393
+#: app/Services/TransStrings.php:405
 msgid "Track Opens"
 msgstr "Öffnungen erfassen"
 
-#: app/Services/TransStrings.php:394
+#: app/Services/TransStrings.php:406
 msgid "Track link clicks in Postmark (HTML emails only)."
 msgstr "Linkklicks in Postmark erfassen (nur HTML-E-Mails)."
 
-#: app/Services/TransStrings.php:395
+#: app/Services/TransStrings.php:407
 msgid "Track opens in Postmark (HTML emails only)."
 msgstr "Öffnungen in Postmark erfassen (nur HTML-E-Mails)."
 
-#: app/Services/TransStrings.php:396
+#: app/Services/TransStrings.php:408
 msgid "Transactional"
 msgstr "Transaktional"
 
-#: app/Services/TransStrings.php:398
+#: app/Services/TransStrings.php:410
 msgid ""
 "Transactional mail, such as password resets, gets no SparkPost unsubscribe "
 "link. Emails with their own List-Unsubscribe header, such as newsletters, "
@@ -3871,77 +4309,89 @@ msgstr ""
 "Abmeldelink von SparkPost. E-Mails mit eigenem List-Unsubscribe-Header, etwa"
 " Newsletter, werden immer als Marketing gesendet."
 
-#: app/Services/TransStrings.php:399
+#: app/Services/TransStrings.php:411
 msgid "Try Again"
 msgstr "Erneut versuchen"
 
-#: app/Services/TransStrings.php:400
+#: app/Services/TransStrings.php:412
 msgid "Tue"
 msgstr "Di."
 
-#: app/Services/TransStrings.php:401
+#: app/Services/TransStrings.php:413
 msgid "Tuesday"
 msgstr "Dienstag"
 
-#: app/Services/TransStrings.php:402
+#: app/Services/TransStrings.php:414
 msgid "Turn On"
 msgstr "Aktivieren"
 
-#: app/Services/TransStrings.php:403
+#: app/Services/TransStrings.php:415
 msgid "US (app.sparkpost.com)"
 msgstr ""
 
-#: app/Services/TransStrings.php:404
+#: app/Services/TransStrings.php:416
 msgid "US (us-api.smtp2go.com)"
 msgstr ""
 
-#: app/Services/TransStrings.php:405
+#: app/Services/TransStrings.php:417
 msgid "Unknown"
 msgstr "Unbekannt"
 
-#: app/Services/TransStrings.php:406
+#: app/Services/TransStrings.php:418
 #, php-format
 msgid "Use %s"
 msgstr "%s verwenden"
 
-#: app/Services/TransStrings.php:407
+#: app/Services/TransStrings.php:419
 msgid "Use Auto TLS"
 msgstr "Automatisches TLS verwenden"
 
-#: app/Services/TransStrings.php:408
+#: app/Services/TransStrings.php:420
+msgid "Use my own Slack webhook URL instead"
+msgstr "Stattdessen eine eigene Slack-Webhook-URL verwenden"
+
+#: app/Services/TransStrings.php:421
+msgid "Use the FluentSMTP Slack bot instead"
+msgstr "Stattdessen den Slack-Bot von FluentSMTP verwenden"
+
+#: app/Services/TransStrings.php:422
 msgid "User Key"
 msgstr "Benutzerschlüssel"
 
-#: app/Services/TransStrings.php:409
+#: app/Services/TransStrings.php:423
 msgid "Verified senders"
 msgstr "Verifizierte Absender"
 
-#: app/Services/TransStrings.php:410
+#: app/Services/TransStrings.php:424
 msgid "View"
 msgstr "Ansehen"
 
-#: app/Services/TransStrings.php:412
+#: app/Services/TransStrings.php:426
 msgid "View all contributors on GitHub"
 msgstr "Alle Mitwirkenden auf GitHub ansehen"
 
-#: app/Services/TransStrings.php:413
+#: app/Services/TransStrings.php:427
 msgid "Warning"
 msgstr "Warnung"
 
-#: app/Services/TransStrings.php:414
+#: app/Services/TransStrings.php:428
 msgid "We recommend activating only one notification channel at a time."
 msgstr ""
 "Es empfiehlt sich, immer nur einen Benachrichtigungskanal zu aktivieren."
 
-#: app/Services/TransStrings.php:415
+#: app/Services/TransStrings.php:429
+msgid "Webhook URL"
+msgstr "Webhook-URL"
+
+#: app/Services/TransStrings.php:430
 msgid "Wed"
 msgstr "Mi."
 
-#: app/Services/TransStrings.php:416
+#: app/Services/TransStrings.php:431
 msgid "Wednesday"
 msgstr "Mittwoch"
 
-#: app/Services/TransStrings.php:417
+#: app/Services/TransStrings.php:432
 msgid ""
 "What is sent: the email service you connected, the names of your installed "
 "plugins, and your PHP and MySQL versions."
@@ -3949,45 +4399,49 @@ msgstr ""
 "Was gesendet wird: der verbundene E-Mail-Anbieter, die Namen der "
 "installierten Plugins sowie die PHP- und MySQL-Version."
 
-#: app/Services/TransStrings.php:418
+#: app/Services/TransStrings.php:433
 msgid "Where should FluentSMTP keep it?"
 msgstr "Wo soll FluentSMTP den Schlüssel aufbewahren?"
 
-#: app/Services/TransStrings.php:419
+#: app/Services/TransStrings.php:434
 msgid "Which address to send from. Leave empty to use the default connection."
 msgstr ""
 "Von welcher Adresse gesendet wird. Leer lassen, um die Standardverbindung zu"
 " verwenden."
 
-#: app/Services/TransStrings.php:420
+#: app/Services/TransStrings.php:435
 msgid "Why it failed"
 msgstr "Grund des Fehlschlags"
 
-#: app/Services/TransStrings.php:421
+#: app/Services/TransStrings.php:436
+msgid "Will retry"
+msgstr "Neuer Versuch folgt"
+
+#: app/Services/TransStrings.php:437
 msgid "Working"
 msgstr "Funktionsfähig"
 
-#: app/Services/TransStrings.php:422
+#: app/Services/TransStrings.php:438
 msgid "Yes"
 msgstr "Ja"
 
-#: app/Services/TransStrings.php:423
+#: app/Services/TransStrings.php:439
 msgid "Yes, Deactivate"
 msgstr "Ja, deaktivieren"
 
-#: app/Services/TransStrings.php:424
+#: app/Services/TransStrings.php:440
 msgid "Yes, Disconnect"
 msgstr "Ja, trennen"
 
-#: app/Services/TransStrings.php:425
+#: app/Services/TransStrings.php:441
 msgid "Yesterday"
 msgstr "Gestern"
 
-#: app/Services/TransStrings.php:426
+#: app/Services/TransStrings.php:442
 msgid "You can resend up to 20 emails at a time."
 msgstr "Bis zu 20 E-Mails lassen sich auf einmal erneut senden."
 
-#: app/Services/TransStrings.php:427
+#: app/Services/TransStrings.php:443
 msgid ""
 "Your API key will be stored as readable text in the database. Only turn this"
 " on if a security plugin on this site rotates the WordPress SALT keys, which"
@@ -3997,7 +4451,7 @@ msgstr ""
 "einschalten, wenn ein Sicherheits-Plugin auf dieser Website die WordPress-"
 "SALT-Schlüssel wechselt. Der verschlüsselte Wert würde sonst ungültig."
 
-#: app/Services/TransStrings.php:428
+#: app/Services/TransStrings.php:444
 msgid ""
 "Your API token will be stored as readable text in the database. Only turn "
 "this on if a security plugin on this site rotates the WordPress SALT keys, "
@@ -4007,7 +4461,7 @@ msgstr ""
 "einschalten, wenn ein Sicherheits-Plugin auf dieser Website die WordPress-"
 "SALT-Schlüssel wechselt. Der verschlüsselte Wert würde sonst ungültig."
 
-#: app/Services/TransStrings.php:429
+#: app/Services/TransStrings.php:445
 msgid ""
 "Your Application Client Secret will be stored as readable text in the "
 "database. Only turn this on if a security plugin on this site rotates the "
@@ -4018,27 +4472,27 @@ msgstr ""
 " die WordPress-SALT-Schlüssel wechselt. Der verschlüsselte Wert würde sonst "
 "ungültig."
 
-#: app/Services/TransStrings.php:430
+#: app/Services/TransStrings.php:446
 msgid "Your Cloudflare Account ID"
 msgstr "Cloudflare-Konto-ID"
 
-#: app/Services/TransStrings.php:431
+#: app/Services/TransStrings.php:447
 msgid "Your Email"
 msgstr "E-Mail-Adresse"
 
-#: app/Services/TransStrings.php:432
+#: app/Services/TransStrings.php:448
 msgid "Your Email Address"
 msgstr "E-Mail-Adresse"
 
-#: app/Services/TransStrings.php:433
+#: app/Services/TransStrings.php:449
 msgid "Your Name"
 msgstr "Name"
 
-#: app/Services/TransStrings.php:434
+#: app/Services/TransStrings.php:450
 msgid "Your SMTP Username"
 msgstr "SMTP-Benutzername"
 
-#: app/Services/TransStrings.php:435
+#: app/Services/TransStrings.php:451
 msgid ""
 "Your SMTP password will be stored as readable text in the database. Only "
 "turn this on if a security plugin on this site rotates the WordPress SALT "
@@ -4048,7 +4502,7 @@ msgstr ""
 "einschalten, wenn ein Sicherheits-Plugin auf dieser Website die WordPress-"
 "SALT-Schlüssel wechselt. Der verschlüsselte Wert würde sonst ungültig."
 
-#: app/Services/TransStrings.php:436
+#: app/Services/TransStrings.php:452
 msgid ""
 "Your Secret Key will be stored as readable text in the database. Only turn "
 "this on if a security plugin on this site rotates the WordPress SALT keys, "
@@ -4059,7 +4513,7 @@ msgstr ""
 "WordPress-SALT-Schlüssel wechselt. Der verschlüsselte Wert würde sonst "
 "ungültig."
 
-#: app/Services/TransStrings.php:437
+#: app/Services/TransStrings.php:453
 msgid ""
 "FluentSMTP is free, and it will stay free. That is our pledge to the "
 "WordPress community, from WPManageNinja LLC."
@@ -4067,7 +4521,7 @@ msgstr ""
 "FluentSMTP ist kostenlos und bleibt kostenlos. Das verspricht WPManageNinja "
 "LLC der WordPress-Community."
 
-#: app/Services/TransStrings.php:438
+#: app/Services/TransStrings.php:454
 msgid ""
 "We build FluentSMTP in the open, and what our users tell us is what we build"
 " next."
@@ -4075,7 +4529,7 @@ msgstr ""
 "Wir entwickeln FluentSMTP öffentlich, und was die Anwender uns sagen, bauen "
 "wir als Nächstes."
 
-#: app/Services/TransStrings.php:439
+#: app/Services/TransStrings.php:455
 msgid ""
 "is a free, open-source WordPress plugin. It connects your site to the email "
 "service you already use, so the mail WordPress sends is delivered rather "
@@ -4085,11 +4539,11 @@ msgstr ""
 "Website mit dem bereits genutzten E-Mail-Anbieter, damit die Mails von "
 "WordPress zugestellt werden, statt verloren zu gehen."
 
-#: app/Services/TransStrings.php:440
+#: app/Services/TransStrings.php:456
 msgid "Join one of our communities and ask us anything."
 msgstr "In unseren Communitys beantworten wir gern jede Frage."
 
-#: app/Services/TransStrings.php:441
+#: app/Services/TransStrings.php:457
 msgid ""
 "FluentSMTP is built by the people who use it. Thanks to everyone who has "
 "contributed."
@@ -4097,13 +4551,28 @@ msgstr ""
 "FluentSMTP entsteht durch die Menschen, die es nutzen. Danke an alle, die "
 "dazu beigetragen haben."
 
-#: app/Services/TransStrings.php:442
+#: app/Services/TransStrings.php:458
 msgid "Another connection already uses this address. Saving will replace it."
 msgstr ""
 "Eine andere Verbindung nutzt diese Adresse bereits. Beim Speichern wird sie "
 "ersetzt."
 
-#: app/Services/TransStrings.php:443
+#: app/Services/TransStrings.php:459
+msgid ""
+"FluentSMTP does not try again when the service may have accepted the email, "
+"so nobody gets it twice. The failure alert waits for this retry. FluentCRM "
+"campaign emails are not included, because FluentCRM can resend them itself."
+msgstr ""
+"Hat der Anbieter die E-Mail womöglich schon angenommen, versucht FluentSMTP "
+"es nicht erneut. So bekommt sie niemand doppelt. Die Fehlerbenachrichtigung "
+"wartet diesen Versuch ab. Kampagnen-E-Mails von FluentCRM sind ausgenommen, "
+"weil FluentCRM sie selbst erneut senden kann."
+
+#: app/Services/TransStrings.php:460
+msgid "When an email fails, try to send it once more after 5 minutes."
+msgstr "Schlägt eine E-Mail fehl, nach 5 Minuten noch einmal versuchen."
+
+#: app/Services/TransStrings.php:461
 msgid ""
 "Default and Fallback connection cannot be the same. Please select different "
 "connections."
@@ -4111,7 +4580,7 @@ msgstr ""
 "Standard- und Ausweichverbindung dürfen nicht gleich sein. Bitte "
 "unterschiedliche Verbindungen auswählen."
 
-#: app/Services/TransStrings.php:444
+#: app/Services/TransStrings.php:462
 msgid ""
 "The Default (none) option does not use SMTP and will not improve delivery on"
 " your site."
@@ -4119,7 +4588,7 @@ msgstr ""
 "Die Option „Standard (keine)“ nutzt kein SMTP und verbessert die Zustellung "
 "auf der Website nicht."
 
-#: app/Services/TransStrings.php:445
+#: app/Services/TransStrings.php:463
 msgid ""
 "Get a Discord message whenever an email fails to send. Add a webhook for the"
 " channel you want them in."
@@ -4127,7 +4596,7 @@ msgstr ""
 "Bei jeder fehlgeschlagenen E-Mail kommt eine Nachricht in Discord. Dazu "
 "einen Webhook für den gewünschten Kanal hinzufügen."
 
-#: app/Services/TransStrings.php:446
+#: app/Services/TransStrings.php:464
 msgid ""
 "FluentSMTP is connected to your Discord channel. When an email fails to "
 "send, you will get a message there."
@@ -4135,13 +4604,13 @@ msgstr ""
 "FluentSMTP ist mit dem Discord-Kanal verbunden. Schlägt der Versand einer "
 "E-Mail fehl, kommt dort eine Nachricht."
 
-#: app/Services/TransStrings.php:447
+#: app/Services/TransStrings.php:465
 msgid "Email logging is off. Only failed and resent emails appear here."
 msgstr ""
 "Das E-Mail-Protokoll ist ausgeschaltet. Hier erscheinen nur fehlgeschlagene "
 "und erneut gesendete E-Mails."
 
-#: app/Services/TransStrings.php:448
+#: app/Services/TransStrings.php:466
 msgid ""
 "See how many emails were sent or failed, and the most frequent subject lines"
 " for each."
@@ -4149,7 +4618,7 @@ msgstr ""
 "Wie viele E-Mails gesendet wurden oder fehlgeschlagen sind, dazu jeweils die"
 " häufigsten Betreffzeilen."
 
-#: app/Services/TransStrings.php:449
+#: app/Services/TransStrings.php:467
 msgid ""
 "Stop delivering email. Messages are still written to the log, so you can see"
 " what would have been sent."
@@ -4157,11 +4626,11 @@ msgstr ""
 "Keine E-Mails zustellen. Die Nachrichten werden weiter protokolliert, sodass"
 " sichtbar bleibt, was gesendet worden wäre."
 
-#: app/Services/TransStrings.php:450
+#: app/Services/TransStrings.php:468
 msgid "No email is leaving this site."
 msgstr "Diese Website versendet keine E-Mails."
 
-#: app/Services/TransStrings.php:451
+#: app/Services/TransStrings.php:469
 msgid ""
 "Send a plain text copy alongside each HTML email, for clients that cannot "
 "show HTML. Still in beta."
@@ -4169,7 +4638,7 @@ msgstr ""
 "Zu jeder HTML-E-Mail eine Nur-Text-Kopie mitsenden, für Programme, die kein "
 "HTML anzeigen. Noch in der Beta."
 
-#: app/Services/TransStrings.php:452
+#: app/Services/TransStrings.php:470
 msgid ""
 "is the best and complete feature-rich Email Marketing & CRM solution. It is "
 "also the simplest and fastest CRM and Marketing Plugin on WordPress. Manage "
@@ -4183,7 +4652,7 @@ msgstr ""
 "Kampagnen senden, Funnels bauen, mehr Gewinn erzielen und die "
 "Konversionsrate steigern. (Und ja, es ist kostenlos.)"
 
-#: app/Services/TransStrings.php:453
+#: app/Services/TransStrings.php:471
 msgid ""
 "is the ultimate user-friendly, fast, customizable drag-and-drop WordPress "
 "Contact Form Plugin that offers you all the premium features, plus many more"
@@ -4193,7 +4662,7 @@ msgstr ""
 "Kontaktformular-Plugin für WordPress, mit allen Premium-Funktionen und "
 "vielen einzigartigen Zusatzfunktionen."
 
-#: app/Services/TransStrings.php:454
+#: app/Services/TransStrings.php:472
 msgid ""
 "When on, this From Name is used for every email, whatever name the sending "
 "plugin set."
@@ -4201,38 +4670,38 @@ msgstr ""
 "Wenn aktiv, gilt dieser Absendername für jede E-Mail, egal welchen Namen das"
 " sendende Plugin gesetzt hat."
 
-#: app/Services/TransStrings.php:455
+#: app/Services/TransStrings.php:473
 #, php-format
 msgid "Please %s to create API keys on the Google Cloud Platform."
 msgstr ""
 "Wie die API-Schlüssel auf der Google Cloud Platform entstehen, steht in der "
 "%s."
 
-#: app/Services/TransStrings.php:455
+#: app/Services/TransStrings.php:473
 msgid "check the documentation"
 msgstr "Dokumentation"
 
-#: app/Services/TransStrings.php:456
+#: app/Services/TransStrings.php:474
 #, php-format
 msgid "Google API version has been upgraded. Please %s."
 msgstr "Die Google-API-Version wurde aktualisiert. Bitte %s."
 
-#: app/Services/TransStrings.php:456
+#: app/Services/TransStrings.php:474
 msgid "read the doc and upgrade your API connection"
 msgstr "Dokumentation lesen und die API-Verbindung aktualisieren"
 
-#: app/Services/TransStrings.php:457
+#: app/Services/TransStrings.php:475
 #, php-format
 msgid ""
 "If you are a developer and would like to contribute to the project, please "
 "%s"
 msgstr "Wer als Entwickler zum Projekt beitragen möchte: %s"
 
-#: app/Services/TransStrings.php:457
+#: app/Services/TransStrings.php:475
 msgid "contribute on GitHub"
 msgstr "auf GitHub mitwirken"
 
-#: app/Services/TransStrings.php:458 app/Services/TransStrings.php:493
+#: app/Services/TransStrings.php:476 app/Services/TransStrings.php:518
 msgid ""
 "Copy the snippet below, replace the stars with your own credentials, and "
 "paste it into your site's wp-config.php file."
@@ -4240,7 +4709,7 @@ msgstr ""
 "Das Snippet unten kopieren, die Sternchen durch die eigenen Zugangsdaten "
 "ersetzen und alles in die wp-config.php der Website einfügen."
 
-#: app/Services/TransStrings.php:459
+#: app/Services/TransStrings.php:477
 msgid ""
 "Gmail / Google Workspace is connected and nothing else is needed here. To "
 "authenticate again,"
@@ -4248,7 +4717,7 @@ msgstr ""
 "Gmail / Google Workspace ist verbunden, hier ist nichts weiter zu tun. Für "
 "eine erneute Authentifizierung"
 
-#: app/Services/TransStrings.php:460
+#: app/Services/TransStrings.php:478
 #, php-format
 msgid ""
 "If you are operating under EU laws, you may be required to use the EU "
@@ -4256,15 +4725,15 @@ msgid ""
 msgstr ""
 "Wer unter EU-Recht arbeitet, muss unter Umständen die EU-Region nutzen. %s."
 
-#: app/Services/TransStrings.php:460
+#: app/Services/TransStrings.php:478
 msgid "More information on Mailgun.com"
 msgstr "Mehr dazu auf Mailgun.com"
 
-#: app/Services/TransStrings.php:461
+#: app/Services/TransStrings.php:479
 msgid "Which Mailgun endpoint to send through."
 msgstr "Über welchen Mailgun-Endpunkt gesendet wird."
 
-#: app/Services/TransStrings.php:462
+#: app/Services/TransStrings.php:480
 msgid ""
 "Looking for a WordPress table plugin for your website? Then you’re in the "
 "right place."
@@ -4272,7 +4741,7 @@ msgstr ""
 "Ein Tabellen-Plugin für die WordPress-Website gesucht? Dann ist dies die "
 "richtige Stelle."
 
-#: app/Services/TransStrings.php:463
+#: app/Services/TransStrings.php:481
 msgid ""
 "the best WP table plugin that comes with all the solutions to the problems "
 "you face while creating tables on your posts/pages."
@@ -4280,47 +4749,52 @@ msgstr ""
 "das beste Tabellen-Plugin für WordPress, mit Lösungen für alle Probleme beim"
 " Erstellen von Tabellen in Beiträgen und Seiten."
 
-#: app/Services/TransStrings.php:464
+#: app/Services/TransStrings.php:482
 msgid ""
 "This value is encrypted with your WordPress SALT keys before it is saved."
 msgstr ""
 "Dieser Wert wird vor dem Speichern mit den WordPress-SALT-Schlüsseln "
 "verschlüsselt."
 
-#: app/Services/TransStrings.php:465
+#: app/Services/TransStrings.php:483
 msgid ""
-"Changing your WordPress SALT keys makes this credential unreadable. Enter it"
-" again whenever the SALT keys change."
+"Changing your WordPress SALT keys makes this credential unreadable, and you "
+"have to enter it again. If a security plugin changes them regularly, define "
+"FLUENTMAIL_ENCRYPT_KEY and FLUENTMAIL_ENCRYPT_SALT in wp-config.php with "
+"your own random values, then save this connection again."
 msgstr ""
 "Werden die WordPress-SALT-Schlüssel geändert, sind diese Zugangsdaten nicht "
-"mehr lesbar. Nach jeder Änderung der SALT-Schlüssel neu eingeben."
+"mehr lesbar und müssen neu eingegeben werden. Ändert ein Sicherheits-Plugin "
+"die Schlüssel regelmäßig, in der wp-config.php FLUENTMAIL_ENCRYPT_KEY und "
+"FLUENTMAIL_ENCRYPT_SALT mit eigenen Zufallswerten definieren und diese "
+"Verbindung danach erneut speichern."
 
-#: app/Services/TransStrings.php:466
+#: app/Services/TransStrings.php:484
 msgid ""
 "Your API key is on the Pepipost settings page - click Show to reveal it:"
 msgstr ""
 "Der API-Schlüssel steht auf der Einstellungsseite von Pepipost. Ein Klick "
 "auf „Show“ zeigt ihn an:"
 
-#: app/Services/TransStrings.php:467
+#: app/Services/TransStrings.php:485
 msgid "Adds Postmark's link tracking header to each email."
 msgstr "Fügt jeder E-Mail den Link-Tracking-Header von Postmark hinzu."
 
-#: app/Services/TransStrings.php:468
+#: app/Services/TransStrings.php:486
 msgid "Your API key is on the API Tokens tab of your Postmark server:"
 msgstr "Der API-Schlüssel steht im Tab „API Tokens“ des Postmark-Servers:"
 
-#: app/Services/TransStrings.php:469
+#: app/Services/TransStrings.php:487
 msgid "Adds Postmark's open tracking header to each email."
 msgstr "Fügt jeder E-Mail den Open-Tracking-Header von Postmark hinzu."
 
-#: app/Services/TransStrings.php:470
+#: app/Services/TransStrings.php:488
 msgid ""
 "Pushover delivers notifications to your Android, iPhone, iPad and desktop."
 msgstr ""
 "Pushover stellt Benachrichtigungen auf Android, iPhone, iPad und Desktop zu."
 
-#: app/Services/TransStrings.php:471
+#: app/Services/TransStrings.php:489
 msgid ""
 "FluentSMTP is connected to Pushover. When an email fails to send, you will "
 "get a push notification."
@@ -4328,7 +4802,7 @@ msgstr ""
 "FluentSMTP ist mit Pushover verbunden. Schlägt der Versand einer E-Mail "
 "fehl, kommt eine Push-Benachrichtigung."
 
-#: app/Services/TransStrings.php:472
+#: app/Services/TransStrings.php:490
 msgid ""
 "Get a message when an email fails to send, on a channel you already watch. "
 "Set up any one of these to start."
@@ -4336,7 +4810,7 @@ msgstr ""
 "Bei einer fehlgeschlagenen E-Mail kommt eine Nachricht über einen Kanal, der"
 " ohnehin im Blick ist. Zum Start genügt einer davon."
 
-#: app/Services/TransStrings.php:473
+#: app/Services/TransStrings.php:491
 msgid ""
 "The request did not complete. Please reload the page and check whether the "
 "change was saved before trying again."
@@ -4344,7 +4818,7 @@ msgstr ""
 "Die Anfrage wurde nicht abgeschlossen. Bitte die Seite neu laden und vor "
 "einem neuen Versuch prüfen, ob die Änderung gespeichert wurde."
 
-#: app/Services/TransStrings.php:474
+#: app/Services/TransStrings.php:492
 msgid ""
 "The Return-Path is the address bounce notices are sent to. With this on, a "
 "message that bounces comes back to your From Email; with it off, the notice "
@@ -4354,7 +4828,7 @@ msgstr ""
 " aktiv, kommt eine unzustellbare Nachricht an die Absenderadresse zurück; "
 "ist sie aus, kann die Meldung verloren gehen."
 
-#: app/Services/TransStrings.php:475
+#: app/Services/TransStrings.php:493
 #, php-format
 msgid ""
 "The Return-Path is the address bounce notices are sent to.%1$s With this on,"
@@ -4365,7 +4839,7 @@ msgstr ""
 "Option aktiv, kommt eine unzustellbare Nachricht an die Absenderadresse "
 "zurück.%2$s Ist sie aus, kann die Meldung verloren gehen."
 
-#: app/Services/TransStrings.php:476
+#: app/Services/TransStrings.php:494
 msgid ""
 "Saved and hidden. This credential is never sent back to your browser - press"
 " Replace to enter a new one."
@@ -4373,7 +4847,7 @@ msgstr ""
 "Gespeichert und verborgen. Diese Zugangsdaten werden nie an den Browser "
 "zurückgesendet. Mit „Ersetzen“ lassen sich neue eingeben."
 
-#: app/Services/TransStrings.php:477
+#: app/Services/TransStrings.php:495
 msgid ""
 "Choose EU if your SendGrid account or subuser uses EU data residency. "
 "SendGrid refuses those accounts on the global API with \"not authorized to "
@@ -4383,7 +4857,7 @@ msgstr ""
 " gilt. SendGrid weist solche Konten auf der globalen API mit „not authorized"
 " to send mail based on their regional attribute“ ab."
 
-#: app/Services/TransStrings.php:478
+#: app/Services/TransStrings.php:496
 msgid ""
 "Get a Slack message whenever an email fails to send. Connect the FluentSMTP "
 "Slack bot to start."
@@ -4391,7 +4865,7 @@ msgstr ""
 "Bei jeder fehlgeschlagenen E-Mail kommt eine Nachricht in Slack. Zum Start "
 "den Slack-Bot von FluentSMTP verbinden."
 
-#: app/Services/TransStrings.php:479
+#: app/Services/TransStrings.php:497
 msgid ""
 "FluentSMTP is connected to your Slack channel. When an email fails to send, "
 "you will get a message there."
@@ -4399,16 +4873,25 @@ msgstr ""
 "FluentSMTP ist mit dem Slack-Kanal verbunden. Schlägt der Versand einer "
 "E-Mail fehl, kommt dort eine Nachricht."
 
-#: app/Services/TransStrings.php:480
+#: app/Services/TransStrings.php:498
 #, php-format
 msgid "I agree to the %1$s of this Slack integration."
 msgstr "Ich stimme den %1$s dieser Slack-Integration zu."
 
-#: app/Services/TransStrings.php:480 app/Services/TransStrings.php:490
+#: app/Services/TransStrings.php:498 app/Services/TransStrings.php:511
 msgid "terms and conditions"
 msgstr "Nutzungsbedingungen"
 
-#: app/Services/TransStrings.php:481
+#: app/Services/TransStrings.php:499
+msgid ""
+"Create an incoming webhook in your own Slack app and paste its URL here. "
+"Alerts then go straight from your site to Slack."
+msgstr ""
+"In der eigenen Slack-App einen eingehenden Webhook anlegen und seine URL "
+"hier einfügen. Benachrichtigungen gehen dann direkt von der Website an "
+"Slack."
+
+#: app/Services/TransStrings.php:500
 msgid ""
 "Sends through the SMTP2GO API servers in this region. Pick the one closest "
 "to your web server; your API key works with every region."
@@ -4417,7 +4900,7 @@ msgstr ""
 "Region wählen, die dem Webserver am nächsten liegt; der API-Schlüssel "
 "funktioniert in jeder Region."
 
-#: app/Services/TransStrings.php:482
+#: app/Services/TransStrings.php:501
 msgid ""
 "Turn this on to send a username and password to the SMTP server. Most "
 "servers require it."
@@ -4425,7 +4908,7 @@ msgstr ""
 "Einschalten, um Benutzername und Passwort an den SMTP-Server zu senden. Die "
 "meisten Server verlangen das."
 
-#: app/Services/TransStrings.php:483
+#: app/Services/TransStrings.php:502
 msgid ""
 "Select <strong>ssl</strong> on port <strong>465</strong>, or "
 "<strong>tls</strong> on port <strong>25</strong> or <strong>587</strong>"
@@ -4433,11 +4916,11 @@ msgstr ""
 "<strong>ssl</strong> mit Port <strong>465</strong> wählen oder "
 "<strong>tls</strong> mit Port <strong>25</strong> oder <strong>587</strong>"
 
-#: app/Services/TransStrings.php:484
+#: app/Services/TransStrings.php:503
 msgid "Get an email when there is a new release, and the occasional tip."
 msgstr "Eine E-Mail bei jeder neuen Version und ab und zu ein Tipp."
 
-#: app/Services/TransStrings.php:485
+#: app/Services/TransStrings.php:504
 #, php-format
 msgid ""
 "Start with the %1$s. If the answer is not there, %2$s and we will help."
@@ -4445,15 +4928,32 @@ msgstr ""
 "Erste Anlaufstelle ist die %1$s. Steht die Antwort nicht dort, helfen wir "
 "über ein %2$s weiter."
 
-#: app/Services/TransStrings.php:485
+#: app/Services/TransStrings.php:504
 msgid "documentation"
 msgstr "Dokumentation"
 
-#: app/Services/TransStrings.php:485
+#: app/Services/TransStrings.php:504
 msgid "open a GitHub issue"
 msgstr "Issue auf GitHub"
 
-#: app/Services/TransStrings.php:486
+#: app/Services/TransStrings.php:505
+msgid ""
+"Get a Microsoft Teams message whenever an email fails to send. Create a "
+"webhook with the Workflows app in Teams and paste its URL here."
+msgstr ""
+"Bei jeder fehlgeschlagenen E-Mail kommt eine Nachricht in Microsoft Teams. "
+"Dazu in Teams mit der App „Workflows“ einen Webhook anlegen und seine URL "
+"hier einfügen."
+
+#: app/Services/TransStrings.php:506
+msgid ""
+"FluentSMTP is connected to Microsoft Teams. When an email fails to send, you"
+" will get a message there."
+msgstr ""
+"FluentSMTP ist mit Microsoft Teams verbunden. Schlägt der Versand einer "
+"E-Mail fehl, kommt dort eine Nachricht."
+
+#: app/Services/TransStrings.php:507
 #, php-format
 msgid ""
 "FluentSMTP is connected to Telegram. When an email fails to send, %s will "
@@ -4462,7 +4962,7 @@ msgstr ""
 "FluentSMTP ist mit Telegram verbunden. Schlägt der Versand einer E-Mail "
 "fehl, schreibt %s dort eine Nachricht."
 
-#: app/Services/TransStrings.php:487
+#: app/Services/TransStrings.php:508
 #, php-format
 msgid ""
 "Get a message on %1$s whenever an email fails to send. Connect FluentSMTP's "
@@ -4471,7 +4971,7 @@ msgstr ""
 "Bei jeder fehlgeschlagenen E-Mail kommt eine Nachricht über %1$s. Zum Start "
 "den offiziellen %2$s von FluentSMTP verbinden."
 
-#: app/Services/TransStrings.php:488
+#: app/Services/TransStrings.php:509
 #, php-format
 msgid ""
 "Please find %s on Telegram and send the following text to activate this "
@@ -4480,25 +4980,25 @@ msgstr ""
 "Bitte %s in Telegram suchen und den folgenden Text senden, um diese "
 "Verbindung zu aktivieren."
 
-#: app/Services/TransStrings.php:489
+#: app/Services/TransStrings.php:510
 msgid "Could not read the Telegram connection status. The server said: "
 msgstr ""
 "Der Status der Telegram-Verbindung ließ sich nicht lesen. Antwort des "
 "Servers: "
 
-#: app/Services/TransStrings.php:490
+#: app/Services/TransStrings.php:511
 #, php-format
 msgid "I agree to the %s of this Telegram integration."
 msgstr "Ich stimme den %s dieser Telegram-Integration zu."
 
-#: app/Services/TransStrings.php:491
+#: app/Services/TransStrings.php:512
 msgid ""
 "Where to send the test. Your own account email is filled in by default."
 msgstr ""
 "Wohin die Test-E-Mail geht. Vorausgefüllt ist die E-Mail-Adresse des eigenen"
 " Kontos."
 
-#: app/Services/TransStrings.php:492
+#: app/Services/TransStrings.php:513
 msgid ""
 "TLS is used automatically when the server supports it. A few servers do not "
 "handle it well and need this turned off."
@@ -4506,15 +5006,53 @@ msgstr ""
 "TLS wird automatisch verwendet, wenn der Server es unterstützt. Einige "
 "Server kommen damit nicht zurecht und brauchen diese Option ausgeschaltet."
 
-#: app/Services/TransStrings.php:494
+#: app/Services/TransStrings.php:514
 msgid ""
-"Get told when an email fails, on Slack, Telegram, Discord or Pushover, "
-"without watching the log."
+"Send a JSON request to any URL whenever an email fails to send. It works "
+"with Zapier, Make, n8n, ntfy, Google Chat, Mattermost or your own service. "
+"You can change the format of the request."
 msgstr ""
-"Benachrichtigung über fehlgeschlagene E-Mails per Slack, Telegram, Discord "
-"oder Pushover, ohne das Protokoll im Blick behalten zu müssen."
+"Bei jeder fehlgeschlagenen E-Mail geht eine JSON-Anfrage an eine beliebige "
+"URL. Das funktioniert mit Zapier, Make, n8n, ntfy, Google Chat, Mattermost "
+"oder einem eigenen Dienst. Das Format der Anfrage lässt sich anpassen."
 
-#: app/Services/TransStrings.php:495
+#: app/Services/TransStrings.php:515
+msgid ""
+"FluentSMTP is connected to your webhook. When an email fails to send, it "
+"gets a JSON request."
+msgstr ""
+"FluentSMTP ist mit dem Webhook verbunden. Schlägt der Versand einer E-Mail "
+"fehl, bekommt er eine JSON-Anfrage."
+
+#: app/Services/TransStrings.php:516
+msgid ""
+"Alerts include the site address, the recipient, the subject and the error. "
+"Keep the URL private."
+msgstr ""
+"Die Benachrichtigungen enthalten die Adresse der Website, den Empfänger, den"
+" Betreff und den Fehler. Die URL nicht weitergeben."
+
+#: app/Services/TransStrings.php:517
+msgid ""
+"Change this to the format your service expects. FluentSMTP fills in the "
+"placeholders for each alert. Keep them inside double quotes. Clear the box "
+"and save to go back to the default."
+msgstr ""
+"An das Format anpassen, das der Dienst erwartet. FluentSMTP füllt die "
+"Platzhalter bei jeder Benachrichtigung aus, in der Anfrage müssen sie in "
+"doppelten Anführungszeichen stehen. Feld leeren und speichern stellt den "
+"Standard wieder her."
+
+#: app/Services/TransStrings.php:519
+msgid ""
+"Get told when an email fails, on Slack, Microsoft Teams, Telegram, Discord, "
+"Pushover or a webhook, without watching the log."
+msgstr ""
+"Benachrichtigung über fehlgeschlagene E-Mails per Slack, Microsoft Teams, "
+"Telegram, Discord, Pushover oder Webhook, ohne das Protokoll im Blick "
+"behalten zu müssen."
+
+#: app/Services/TransStrings.php:520
 msgid ""
 "The connection that sends everything not already routed by its own From "
 "address."
@@ -4522,7 +5060,7 @@ msgstr ""
 "Die Verbindung für alle E-Mails, die nicht schon über ihre eigene "
 "Absenderadresse einer Verbindung zugeordnet sind."
 
-#: app/Services/TransStrings.php:496
+#: app/Services/TransStrings.php:521
 msgid ""
 "This connection will be removed and any email routed to it will fall back to"
 " the default connection. Delete it?"
@@ -4530,7 +5068,7 @@ msgstr ""
 "Diese Verbindung wird entfernt, und alle ihr zugeordneten E-Mails laufen "
 "dann über die Standardverbindung. Verbindung löschen?"
 
-#: app/Services/TransStrings.php:497
+#: app/Services/TransStrings.php:522
 msgid ""
 "Used when an email fails to send on another connection. Pick a different "
 "connection from the default."
@@ -4538,7 +5076,7 @@ msgstr ""
 "Kommt zum Einsatz, wenn der Versand über eine andere Verbindung fehlschlägt."
 " Bitte eine andere Verbindung als die Standardverbindung wählen."
 
-#: app/Services/TransStrings.php:498
+#: app/Services/TransStrings.php:523
 msgid ""
 "When on, any email that is not already routed to another connection is sent "
 "from this address, whatever From address the sending plugin set."
@@ -4547,11 +5085,11 @@ msgstr ""
 "zugeordnet ist, von dieser Adresse gesendet, egal welche Absenderadresse das"
 " sendende Plugin gesetzt hat."
 
-#: app/Services/TransStrings.php:499
+#: app/Services/TransStrings.php:524
 msgid "routes its own From address"
 msgstr "eigene Absenderadresse zugeordnet"
 
-#: app/Services/TransStrings.php:500
+#: app/Services/TransStrings.php:525
 msgid ""
 "Mail sent from a connection's own From address always goes through that "
 "connection. Everything else goes through the Default, and if that fails, the"
@@ -4561,11 +5099,11 @@ msgstr ""
 " Verbindung. Alles andere läuft über die Standardverbindung und, falls diese"
 " fehlschlägt, über die Ausweichverbindung."
 
-#: app/Services/TransStrings.php:501
+#: app/Services/TransStrings.php:526
 msgid "Set up your first email connection"
 msgstr "Erste E-Mail-Verbindung einrichten"
 
-#: app/Services/TransStrings.php:502
+#: app/Services/TransStrings.php:527
 msgid ""
 "Connect WordPress to the email service you already use, so the mail your "
 "site sends actually arrives."
@@ -4573,7 +5111,7 @@ msgstr ""
 "WordPress mit dem bereits genutzten E-Mail-Anbieter verbinden, damit die "
 "Mails der Website auch ankommen."
 
-#: app/Services/TransStrings.php:503
+#: app/Services/TransStrings.php:528
 msgid "Welcome to FluentSMTP"
 msgstr "Willkommen bei FluentSMTP"
 
@@ -4581,78 +5119,78 @@ msgstr "Willkommen bei FluentSMTP"
 # und muss englisch bleiben
 # offen: Bot-Befehl: Der Text wird mit der PIN an den Telegram-Bot gesendet
 # und muss englisch bleiben
-#: app/Services/TransStrings.php:504
+#: app/Services/TransStrings.php:529
 msgid "activate "
 msgstr ""
 
-#: app/Services/TransStrings.php:505
+#: app/Services/TransStrings.php:530
 msgid "change"
 msgstr "Ändern"
 
-#: app/Services/TransStrings.php:506
+#: app/Services/TransStrings.php:531
 msgid "click here"
 msgstr "hier klicken"
 
-#: app/Services/TransStrings.php:507
+#: app/Services/TransStrings.php:532
 msgid "copy"
 msgstr "Kopieren"
 
-#: app/Services/TransStrings.php:508
+#: app/Services/TransStrings.php:533
 msgid "e.g. you@example.com"
 msgstr "z. B. you@example.com"
 
-#: app/Services/TransStrings.php:509
+#: app/Services/TransStrings.php:534
 msgid "failed"
 msgstr "fehlgeschlagen"
 
-#: app/Services/TransStrings.php:510
+#: app/Services/TransStrings.php:535
 msgid "inline"
 msgstr "eingebettet"
 
-#: app/Services/TransStrings.php:511
+#: app/Services/TransStrings.php:536
 msgid "leave a review for FluentSMTP"
 msgstr "eine Bewertung für FluentSMTP abgeben"
 
-#: app/Services/TransStrings.php:512
+#: app/Services/TransStrings.php:537
 msgid "open an issue on GitHub"
 msgstr "ein Issue auf GitHub eröffnen"
 
-#: app/Services/TransStrings.php:513
+#: app/Services/TransStrings.php:538
 msgid "optional"
 msgstr "optional"
 
-#: app/Services/TransStrings.php:514
+#: app/Services/TransStrings.php:539
 msgid "Please select your email service provider"
 msgstr "Bitte einen E-Mail-Anbieter auswählen"
 
-#: app/Services/TransStrings.php:515
+#: app/Services/TransStrings.php:540
 msgid "Could not verify these credentials. Please check the values above."
 msgstr ""
 "Diese Zugangsdaten ließen sich nicht verifizieren. Bitte die Werte oben "
 "prüfen."
 
 # offen: Beispielwert
-#: app/Services/TransStrings.php:516
+#: app/Services/TransStrings.php:541
 msgid "sender@yourdomain.com"
 msgstr ""
 
-#: app/Services/TransStrings.php:517
+#: app/Services/TransStrings.php:542
 msgid "senders"
 msgstr "Absender"
 
-#: app/Services/TransStrings.php:518
+#: app/Services/TransStrings.php:543
 msgid "to"
 msgstr "bis"
 
-#: app/Services/TransStrings.php:519
+#: app/Services/TransStrings.php:544
 msgid "{count} emails sent"
 msgstr "{count} E-Mails gesendet"
 
-#: app/Services/TransStrings.php:520
+#: app/Services/TransStrings.php:545
 msgid "{days} days"
 msgstr "{days} Tage"
 
-#: app/Services/TransStrings.php:521
+#: app/Services/TransStrings.php:546
 msgid "{day} at {time}, {count} emails sent"
 msgstr "{day} um {time}: {count} E-Mails gesendet"
 
@@ -4829,17 +5367,32 @@ msgstr "Verbrauch in diesem Monat"
 msgid "Sending left this month"
 msgstr "Verbleibend in diesem Monat"
 
-#: includes/Core/Application.php:67
+#. translators: %s: the connections, for example "Other SMTP
+#. (hello@example.com)"
+#: includes/Core/Application.php:73
+#, php-format
 msgid ""
-"FluentSMTP Plugin may not work properly. Looks like your Authentication "
-"unique keys and salts are changed."
+"FluentSMTP cannot read the saved password or API key of %s, because the "
+"security keys in wp-config.php changed."
 msgstr ""
-"Das FluentSMTP-Plugin funktioniert möglicherweise nicht richtig. Die "
-"Authentifizierungsschlüssel und Salts wurden offenbar geändert."
+"FluentSMTP kann das gespeicherte Passwort oder den API-Schlüssel von %s "
+"nicht lesen, weil sich die Sicherheitsschlüssel in der wp-config.php "
+"geändert haben."
 
-#: includes/Core/Application.php:67
-msgid "Reconfigure SMTP Settings"
-msgstr "SMTP-Einstellungen neu konfigurieren"
+#: includes/Core/Application.php:75
+msgid "Enter it again"
+msgstr "Neu eingeben"
+
+#: includes/Core/Application.php:78
+msgid ""
+"If this keeps happening, your host or a security plugin changes these keys. "
+"Add this to wp-config.php before you enter the password again. FluentSMTP "
+"then uses its own keys, which do not change:"
+msgstr ""
+"Passiert das immer wieder, ändert der Webhoster oder ein Sicherheits-Plugin "
+"diese Schlüssel. Dann vor der neuen Eingabe des Passworts Folgendes in die "
+"wp-config.php einfügen. FluentSMTP verwendet danach eigene Schlüssel, die "
+"sich nicht ändern:"
 
 #: includes/Core/CoreTrait.php:34
 msgid "Forbidden!"
@@ -4863,6 +5416,33 @@ msgid ""
 msgstr ""
 "Ungültige Antwort vom Autorisierungsserver. Es wurde kein Zugriffstoken "
 "zurückgegeben."
+
+#~ msgid "Pick an address, or type one"
+#~ msgstr "Adresse auswählen oder eingeben"
+
+#~ msgid ""
+#~ "Changing your WordPress SALT keys makes this credential unreadable. Enter it"
+#~ " again whenever the SALT keys change."
+#~ msgstr ""
+#~ "Werden die WordPress-SALT-Schlüssel geändert, sind diese Zugangsdaten nicht "
+#~ "mehr lesbar. Nach jeder Änderung der SALT-Schlüssel neu eingeben."
+
+#~ msgid ""
+#~ "Get told when an email fails, on Slack, Telegram, Discord or Pushover, "
+#~ "without watching the log."
+#~ msgstr ""
+#~ "Benachrichtigung über fehlgeschlagene E-Mails per Slack, Telegram, Discord "
+#~ "oder Pushover, ohne das Protokoll im Blick behalten zu müssen."
+
+#~ msgid ""
+#~ "FluentSMTP Plugin may not work properly. Looks like your Authentication "
+#~ "unique keys and salts are changed."
+#~ msgstr ""
+#~ "Das FluentSMTP-Plugin funktioniert möglicherweise nicht richtig. Die "
+#~ "Authentifizierungsschlüssel und Salts wurden offenbar geändert."
+
+#~ msgid "Reconfigure SMTP Settings"
+#~ msgstr "SMTP-Einstellungen neu konfigurieren"
 
 #~ msgid ""
 #~ "Cloudflare Email Sending requires a verified domain in your Cloudflare "

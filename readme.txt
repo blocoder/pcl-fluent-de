@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.43
+Stable tag: 2.6.44
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,11 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.44 =
+* FluentSMTP 2.6.0: 81 neue Texte übersetzt, in beiden Anreden. Neu sind vor allem die Hinweise, was bei einem fehlgeschlagenen SMTP-Versand zu prüfen ist, das automatische Wiederholen nach 5 Minuten und die Benachrichtigungen über Microsoft Teams, einen eigenen Webhook oder einen eigenen Slack-Webhook.
+* FluentCommunity: Der Nachtrag für zwei „Powered by“-Beschriftungen entfällt, FluentCommunity liefert sie seit 2.19.0 selbst.
+* Setzt **FluentSMTP 2.6.0** voraus, sonst wie 2.6.42. Mit FluentSMTP 2.5.0 stünden fünf Texte englisch da.
 
 = 2.6.43 =
 * FluentCRM: Die E-Mail-Vorschau ist im Dark Mode wieder lesbar. Sie bekommt einen weißen Hintergrund, die E-Mail selbst bleibt unverändert.
