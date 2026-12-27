@@ -89,7 +89,7 @@ function pcl_fluent_de_registry() {
             'titel'   => 'FluentAuth',
             'anreden' => array('de_DE'),
             'paket'   => 'sperren',
-            'extras'  => array('fluentauth-mail.php', 'fluentauth-map.php'),
+            'extras'  => array('fluentauth-mail.php'),
             'vorgaenger' => 'pcl-fluentauth-de/pcl-fluentauth-de.php',
         ),
 

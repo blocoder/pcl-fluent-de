@@ -4,7 +4,7 @@ Tags: fluentcommunity, fluentcrm, fluentauth, fluentsmtp, fluentsnippets, deutsc
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.6.44
+Stable tag: 2.6.45
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,11 @@ Für FluentCRM, FluentSMTP und FluentSnippets ja. Steht die Seite auf `de_DE_for
 Ja, jede für sich. Drei Zustände je Plugin: „Deutsche Übersetzung aktiv“ (Vorgabe, schaltet sich ein, sobald das Plugin da ist), „Fremde Übersetzung“ (unsere Fassung weg, das Sprachpaket von wordpress.org greift weiter) und „Keine Übersetzung zulassen“ (das Plugin bleibt englisch).
 
 == Changelog ==
+
+= 2.6.45 =
+* FluentAuth 3.2.2: 54 neue Texte übersetzt, darunter die vollständige Sperre der Datei xmlrpc.php, Registrierungen im Aktivitätsprotokoll und neu formulierte Hinweise zu Passkeys und Zwei-Faktor-Anmeldung.
+* FluentAuth: Der Nachtrag für vier fehlende Beschriftungen entfällt, FluentAuth liefert sie inzwischen selbst.
+* Setzt **FluentAuth 3.2.2** voraus, sonst wie 2.6.44. Mit FluentAuth 3.2.0 stünden 47 Texte englisch da.
 
 = 2.6.44 =
 * FluentSMTP 2.6.0: 81 neue Texte übersetzt, in beiden Anreden. Neu sind vor allem die Hinweise, was bei einem fehlgeschlagenen SMTP-Versand zu prüfen ist, das automatische Wiederholen nach 5 Minuten und die Benachrichtigungen über Microsoft Teams, einen eigenen Webhook oder einen eigenen Slack-Webhook.
